@@ -1,12 +1,13 @@
 Written by Philippe Massart
 
-Here is a step by step guide to install Frescobaldi on a Mac OS X system.
+Here is a step by step guide to installing Frescobaldi on a Mac OS X system.
 Frescobaldi has some known issues on a mac (see below) but after these steps
 you should be able to:
 - use Frescobaldi (of course)
 - launch Frescobaldi with a double clickable icon
 - play MIDI
 
+### Installing Frescobaldi and dependencies
 
 Install macports ( http://www.macports.org ).
 Using the Terminal, run these 2 commands to update macport :
@@ -17,7 +18,7 @@ sudo port -v upgrade outdated
 ```
 
 Once done, it's time to install the dependencies of frescobaldi 
-(depending to your computer, it may last some hours):
+(depending on your computer, it may last some hours):
 
 ```
 sudo port -v install py27-pyqt4
@@ -50,9 +51,12 @@ the complete python path:
 sudo /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 setup.py install
 ```
 
-Download Frescobaldi and place it in the Applications folder.
+Download Frescobaldi (see http://www.frescobaldi.org/) then move the tarball/archive file (named something like "frescobaldi-2.0.10.tar.gz") to your Applications folder and expand it there.  (Note that you do _not_ need to install Frescobaldi as described in the documentation included with the download.)  
 
-### Creation of a launcher:
+The path to the frescobaldi binary would then be something like: /Applications/frescobaldi/frescobaldi 
+(where the first "frescobaldi" is the folder name, and the second one is the binary itself).  
+
+### Creating a launcher
 
 * download the software Platypus (  http://sveinbjorn.org/software ) and launch it
 * choose a name in  App Name field 
