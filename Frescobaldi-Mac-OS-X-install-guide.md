@@ -95,6 +95,12 @@ sudo port -v install fluidsynth
 * soundfonts tab, choose a soundfont (the one included in Musescore or any other).
 * validate; in Frescobaldi go to Preferences, then MIDI settings, click refresh MIDI ports, then choose the fluidsynth virtual port that should appear as a new option
 
+### Upgrading to a new version of Frescobaldi
+
+Upgrading is much simpler than installing Frescobaldi for the first time. Just download Frescobaldi, move the tarball/archive into your Applications folder, and expand it there.  
+
+If you make the folder name the same as the previous installation (rename the previous one first) then your existing launcher should still work with the new version of Frescobaldi.  Or you could make a new launcher for the new version, and keep using the previous launcher for the previous version.
+
 I hope to have some time to make this easier to read (and, why not, include it to Frescobaldi website)
 
 Philippe 
