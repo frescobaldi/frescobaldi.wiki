@@ -24,25 +24,25 @@ sudo port -v install py27-pyqt4
 sudo port install poppler +quartz +qt4
 ```
 
-PyQt makes a link between python and qt4, but we need a library to link
-those with poppler (to have the PDF preview); Frescobali's author developped
-it. You have to download it here: 
+PyQt makes a link between python and qt4, but we need a library (Python-Poppler-Qt) to link
+them with poppler to have the PDF preview. (Frescobali's author developed
+Python-Poppler-Qt.) You have to download it here: 
 https://python-poppler-qt4.googlecode.com/files/python-poppler-qt4-0.16.3.tar.gz
 
 
-double click to unzip. In the Terminal you have to go to the folder where
+Double click to unzip. In the Terminal you have to go to the folder where
 it was unzipped (for instance cd Downloads/python-poppler-qt4-0.16.3 ).
 
-Run these 2 commands. The first one will compile the library, the other
-one will install is. The second one needs a admin access (password will be
-asked after the sudo... command)
+Run these 2 commands. The first one will compile the library, the second
+one will install it. The second one needs admin access (password will be
+asked after the sudo... command).
 
 ```
 python setup.py build
 sudo python setup.py install
 ```
 
-If you have some problems with these 2 steps, I can be necessary to specify
+If you have some problems with these 2 steps, it can be necessary to specify
 the complete python path:
 
 ```
@@ -50,7 +50,7 @@ the complete python path:
 sudo /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 setup.py install
 ```
 
-Download Frescobaldi and place it in the Applications folder
+Download Frescobaldi and place it in the Applications folder.
 
 ### Creation of a launcher:
 
@@ -73,8 +73,8 @@ cd /Applications/frescobaldi
 
 ### MIDI output
 
-Frescobaldi uses an external synthetizer that must be launched.
-That synthetizer uses soundfont. If you havn't any, you may use the one included
+Frescobaldi uses an external synthesizer that must be launched for Frescobaldi to use it.
+That synthesizer uses a soundfont. If you don't have a soundfont, you may use the one included
 in Musescore. (  http://musescore.org/  )
 
 * in the Terminal, install portmidi and fluidsynth :
@@ -89,7 +89,7 @@ sudo port -v install fluidsynth
 * Audio tab; choose "Coreaudio" in the "Audio driver" popup
 * under the same tab, set "buffer size" to 256 and choose "Default" for "Audio device"
 * soundfonts tab, choose a soundfont (the one included in Musescore or any other).
-* validate; in the MIDI settings of frescobaldi, click refresh MIDI ports, and choose fluidsynth virtual port
+* validate; in Frescobaldi go to Preferences, then MIDI settings, click refresh MIDI ports, then choose the fluidsynth virtual port that should appear as a new option
 
 I hope to have some time to make this easier to read (and, why not, include it to Frescobaldi website)
 
