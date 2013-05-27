@@ -1,3 +1,5 @@
+Written by Philippe Massart
+
 Here is a step by step guide to install Frescobaldi on a Mac OS X system.
 Frescobaldi has some known issues on a mac (see below) but after these steps
 you should be able to:
