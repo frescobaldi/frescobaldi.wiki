@@ -9,16 +9,18 @@ you should be able to:
 Install macports ( http://www.macports.org ).
 Using the Terminal, run these 2 commands to update macport :
 
-```sudo port -v selfupdate```
-
-```sudo port -v upgrade outdated```
+```
+sudo port -v selfupdate
+sudo port -v upgrade outdated
+```
 
 Once done, it's time to install the dependencies of frescobaldi 
 (depending to your computer, it may last some hours):
 
-```sudo port -v install py27-pyqt4```
-
-```sudo port install poppler +quartz +qt4```
+```
+sudo port -v install py27-pyqt4
+sudo port install poppler +quartz +qt4
+```
 
 PyQt makes a link between python and qt4, but we need a library to link
 those with poppler (to have the PDF preview); Frescobali's author developped
@@ -33,16 +35,18 @@ Run these 2 commands. The first one will compile the library, the other
 one will install is. The second one needs a admin access (password will be
 asked after the sudo... command)
 
-```python setup.py build```
-
-```sudo python setup.py install```
+```
+python setup.py build
+sudo python setup.py install
+```
 
 If you have some problems with these 2 steps, I can be necessary to specify
 the complete python path:
 
-```/opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7/setup.py build```
-
-```sudo /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 setup.py install```
+```
+/opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7/setup.py build
+sudo /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 setup.py install
+```
 
 Download Frescobaldi and place it in the Applications folder
 
