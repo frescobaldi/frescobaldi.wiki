@@ -47,7 +47,7 @@ If you have some problems with these 2 steps, it can be necessary to specify
 the complete python path:
 
 ```
-/opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7/setup.py build
+/opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 setup.py build
 sudo /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 setup.py install
 ```
 
