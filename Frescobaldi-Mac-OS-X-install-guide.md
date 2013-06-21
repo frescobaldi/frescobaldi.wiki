@@ -71,6 +71,8 @@ cd /Applications/frescobaldi
 /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 frescobaldi
 ```
 
+_make sure the frescobaldi path above matches the folder name in '/Applications/'. It may be postfixed with the version number is you use the auto Mac unzip_
+
 * show "Advanced options" and uncheck all boxes on the right, except "Runs in background"
 * you may choose a custom icon (by drag and drop)
 * click "Create"
