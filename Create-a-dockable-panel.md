@@ -1,3 +1,5 @@
+*[Contributor's Guide Home](https://github.com/wbsoft/frescobaldi/wiki/Contributor%27s-Guide)*
+
 This guide shows the *very first* things to do when adding
 a dockable panel to Frescobaldi.
 For any additional options please look at the code of the
