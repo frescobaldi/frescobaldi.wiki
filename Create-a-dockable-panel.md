@@ -71,6 +71,10 @@ class Widget(QWidget):
 
 Inside these files you can implement the whole functionality for
 your new dockable panel.
+Of course you can add more classes if you should need to.
+Some exisiting panels also use widgets that have been defined in the `widgets` directory.
+
+---
 
 To integrate the new panel in the Frescobaldi interface you have to
 open `panelmanager.py`, find the section where all panels are loaded
