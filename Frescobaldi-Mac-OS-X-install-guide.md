@@ -56,6 +56,13 @@ Download Frescobaldi (see http://www.frescobaldi.org/) then move the tarball/arc
 The path to the frescobaldi binary would then be something like: /Applications/frescobaldi/frescobaldi 
 (where the first "frescobaldi" is the folder name, and the second one is the binary itself).  
 
+### Telling Frescobaldi Where to Find LilyPond
+
+* Open Frescobaldi and go to Preferences > LilyPond Preferences
+* Under "LilyPond versions to use" click "Add" and under "LilyPond Command" enter the following path:
+<code>/Applications/LilyPond.app/Contents/Resources/bin/lilypond</code> 
+* If "LilyPond.app" is not located under "Applications" on your system, change this path accordingly.
+
 ### Creating a launcher
 
 * download the software Platypus (  http://sveinbjorn.org/software ) and launch it
