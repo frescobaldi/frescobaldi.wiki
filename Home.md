@@ -1,3 +1,3 @@
 - [Frescobaldi Home Page](http://www.frescobaldi.org)
-- [Mac OSX Installation Guide](https://github.com/wbsoft/frescobaldi/wiki/Frescobaldi-Mac-OS-X-install-guide)
-- [Contributor's Guide](https://github.com/wbsoft/frescobaldi/wiki/Contributor's-Guide)
+- [Mac OSX Installation Guide](Frescobaldi-Mac-OS-X-install-guide)
+- [Contributor's Guide](Contributor's-Guide)
