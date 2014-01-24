@@ -11,4 +11,5 @@ easier to 'get into the code' when one intends to add more
 functionality.
 
 ### Topics:
-- [Create a Dockable Panel](https://github.com/wbsoft/frescobaldi/wiki/Create-a-dockable-panel)
+- [Create a Dockable Panel](Create-a-dockable-panel)
+- [Notes about `ly.music`](Notes-about-ly.music)
