@@ -1,5 +1,9 @@
 Written by Philippe Massart
 
+***
+**WARNING: these instructions are currently deprecated in favor of [these](https://github.com/dliessi/ports/blob/master/INSTALL-Frescobaldi.md).**
+***
+
 Here is a step by step guide to installing Frescobaldi on a Mac OS X system.
 Frescobaldi has some known issues on a mac (see below) but after these steps
 you should be able to:
