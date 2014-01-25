@@ -1,3 +1,4 @@
 - [Frescobaldi Home Page](http://www.frescobaldi.org)
-- [Mac OSX Installation Guide](Frescobaldi-Mac-OS-X-install-guide)
+- [Mac OS X Installation Guide (deprecated version)](Frescobaldi-Mac-OS-X-install-guide)
+- [Mac OS X Installation Guide (current version)](https://github.com/dliessi/ports/blob/master/INSTALL-Frescobaldi.md)
 - [Contributor's Guide](Contributor's-Guide)
