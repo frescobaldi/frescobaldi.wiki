@@ -1,4 +1,3 @@
 - [Frescobaldi Home Page](http://www.frescobaldi.org)
-- [Mac OS X Installation Guide (deprecated version)](Frescobaldi-Mac-OS-X-install-guide)
-- [Mac OS X Installation Guide (current version)](https://github.com/dliessi/ports/blob/master/INSTALL-Frescobaldi.md)
+- Install Frescobaldi on Mac OS X: [English](How-to-install-Frescobaldi-on-Mac-OS-X), [français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X)
 - [Contributor's Guide](Contributor's-Guide)
