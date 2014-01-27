@@ -2,7 +2,7 @@
 
 *****
 **REMARQUE IMPORTANTE**  
-Si vous aviez précédemment installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide) de Philippe Massart ou le [Portfile repository](https://github.com/dliessi/ports) de Davide Liessi, veuillez suivre les [Instructions de migration](#instructions-de-migration).
+Si vous aviez précédemment installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) de Philippe Massart ou le [Portfile repository](https://github.com/dliessi/ports) de Davide Liessi, veuillez suivre les [Instructions de migration](#instructions-de-migration).
 *****
 
 
@@ -80,7 +80,7 @@ Avant d’entrer la seconde ligne, vous pouvez obtenir la liste des ports “pé
 Instructions de migration
 -----
 
-Vous avez déjà installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide) de Philippe Massart ou le [Portfile repository](https://github.com/dliessi/ports) de Davide Liessi?
+Vous avez déjà installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) de Philippe Massart ou le [Portfile repository](https://github.com/dliessi/ports) de Davide Liessi?
 Dans ce cas, vous pouvez ignorer la section [Préparer votre système pour l’installation](#preparer-votre-syst%C3%A8me-pour-linstallation) et continuer avec l’une des sections suivantes.
 
 Les réglages de Frescobaldi seront conservés malgré le processus de migration.
