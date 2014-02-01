@@ -100,9 +100,9 @@ Suite à plusieurs modifications dans les Portfiles soumis à MacPorts, vous dev
 
 2. Ouvrez le ficheir `sources.conf` dans votre éditeur de texte favori; j’utilise nano dans l’exemple suivant.
    1. Entrez `sudo nano /opt/local/etc/macports/sources.conf` dans le Terminal.
-   2. Effacez la ligne commençant par `file://` que vous aviez précédemment insérée (dans une installation MacPorts classique, c’est la seule ligne commençant par `file://` dans ce fichier).
+   2. Cherchez la ligne commençant par `file://` que vous aviez précédemment insérée (dans une installation MacPorts classique, c’est la seule ligne commençant par `file://` dans ce fichier). Prenez-en note pour l'étape 3 et effacez-la.
    3. Enregistrez le fichier et quitter l’éditeur (si vous utilisez nano: ctrl-O pour enregistrer, enter pour confirmer le nom de fichier, ctrl-X pour quitter).
 
-3. Vous pouvez supprimer le dossier du dépôt Portfile, bien qu’il n’interfère pas avec l’installation.
+3. Même si cela n'interfère pas avec l'installation, vous pouvez supprimer le dossier contenant le dépôt Portfile de Davide Liessi (qui était référencé dans la ligne du fichier `sources.conf`que vous venez d'effacer).
 
 4. Suivez les instructions dans la section [Installer Frescobaldi](#installer-frescobaldi).
