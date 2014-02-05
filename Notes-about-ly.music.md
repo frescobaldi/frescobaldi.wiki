@@ -17,6 +17,7 @@ This should provide the basis of:
 Other nice future possibilities:
 - convert Markup to HTML
 - basic scheme evaluation. Simple values are already understood (numeric, string, pair of ints)
+- detailed document statistics
 
 So please dive into ly.music!
 
