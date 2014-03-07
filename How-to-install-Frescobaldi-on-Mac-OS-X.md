@@ -12,7 +12,7 @@ Table of contents
 * [Prepare your machine for the installation](#prepare-your-machine-for-the-installation)
 * [Install Frescobaldi](#install-frescobaldi)
 * [Upgrade Frescobaldi](#upgrade-frescobaldi)
-* [Troubleshooting](#troubleshooting)
+* [Solve problems](#solve-problems)
 * [Migration instructions](#migration-instructions)
 
 
@@ -78,7 +78,7 @@ The first line updates MacPorts itself and the Portfile repository, the second u
 Before entering the second line, you can inspect the list of the outdated ports with `port outdated`.
 
 
-Troubleshooting
+Solve problems
 -----
 
 "`<user-account-name>` is not in the sudoers file.  This incident will be reported."
@@ -89,7 +89,7 @@ This message appears if you try to use the `sudo` command while logged in under 
 su <admin-account-name>
 ```
 
-and entering the admin account password.  This will allow you to use the `sudo` command.
+and entering the admin account password.  Then when you use the `sudo` command enter your admin account password again.
 
 
 Migration instructions
