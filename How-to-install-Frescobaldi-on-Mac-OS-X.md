@@ -5,7 +5,7 @@
 If you had a previous installation of Frescobaldi that you installed either following Philippe Massart’s [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) or using Davide Liessi’s [Portfile repository](https://github.com/dliessi/ports), please read the [Migration instructions](#migration-instructions).
 *****
 **Note**
-These instructions use MacPorts. It is often easier to install with Homebrew, following [these instructions](Mac-OS-X-installation-with-Homebrew).
+The instructions below use MacPorts. It is often easier to install with Homebrew, following the instructions [here](Mac-OS-X-installation-with-Homebrew).
 *****
 
 
