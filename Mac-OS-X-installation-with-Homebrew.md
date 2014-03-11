@@ -9,7 +9,7 @@ However, in my opinion, it's better to download your own copy of LilyPond.app fr
 
 # After installation
 
-By default, Frescobaldi generates Frescobaldi.app, which is a native Mac .app wrapper for the Frescobaldi program (you can do `brew install frescobaldi --without-launcher` if you don't want this). At the end of the Homebrew installation process, you'll see a couple of commands that you can copy and paste in order to link the application into your ~/Applications or /Applications directory.
+By default, the Homebrew installer generates Frescobaldi.app, which is a native Mac .app wrapper for the Frescobaldi program (you can do `brew install frescobaldi --without-launcher` if you don't want this). At the end of the Homebrew installation process, you'll see a couple of commands that you can copy and paste in order to link the application into your ~/Applications or /Applications directory.
 
 # MIDI
 
