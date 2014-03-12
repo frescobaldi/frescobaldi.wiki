@@ -9,9 +9,9 @@ However, in my opinion, it's better to download your own copy of LilyPond.app fr
 
 # Getting the latest version
 
-The Homebrew maintainers do a great job, but of course they're only human, and may not immediately incorporate updates into the master repository. If you want to make absolutely sure that you've got the latest version of the Frescobaldi formula, please use my tap at https://github.com/marnen/homebrew-extras.
+The Homebrew maintainers do a great job, but of course they're only human, and may not immediately incorporate updates into the master repository. If you want to make absolutely sure that you've got the latest version of the Frescobaldi formula, please use my tap at https://github.com/marnen/homebrew-extras. (For more about taps, see https://github.com/Homebrew/homebrew/wiki/brew-tap.)
 
-If you want to do this, then *before* you install Frescobaldi, type `[brew tap](https://github.com/Homebrew/homebrew/wiki/brew-tap) marnen/extras`. This will let Homebrew know about my tap (you'll only ever have to do this once).
+If you want to do this, then *before* you install Frescobaldi, type `brew tap marnen/extras`. This will let Homebrew know about my tap (you'll only ever have to do this once).
 
 When you do this, you may see a message like
 ```
