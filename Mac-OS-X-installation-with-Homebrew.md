@@ -7,6 +7,19 @@ However, in my opinion, it's better to download your own copy of LilyPond.app fr
 * `brew install frescobaldi --without-lilypond` (this will prevent another copy of Lilypond from being installed)
 * from within Frescobaldi, go to Frescobaldi | Preferences… | LilyPond Preferences, click "Add…", and supply the path to your LilyPond command (this will be something like /Applications/LilyPond.app/Contents/Resources/bin/lilypond ).
 
+# Getting the latest version
+
+The Homebrew maintainers do a great job, but of course they're only human, and may not immediately incorporate updates into the master repository. If you want to make absolutely sure that you've got the latest version of the Frescobaldi formula, please use my tap at https://github.com/marnen/homebrew-extras.
+
+If you want to do this, then *before* you install Frescobaldi, type `[brew tap](https://github.com/Homebrew/homebrew/wiki/brew-tap) marnen/extras`. This will let Homebrew know about my tap (you'll only ever have to do this once).
+
+When you do this, you may see a message like
+```
+Warning: Could not tap marnen/extras/frescobaldi over Homebrew/homebrew/frescobaldi
+```
+
+If you see that, it means that the official repository has a conflicting (likely older) version of the formula, so to get the new version, you'll need to do `brew install marnen/extras/frescobaldi`. If you don't see a message like that, then `brew install frescobaldi` will get you the version from my repository.
+
 # After installation
 
 By default, the Homebrew installer generates Frescobaldi.app, which is a native Mac .app wrapper for the Frescobaldi program (you can do `brew install frescobaldi --without-launcher` if you don't want this). At the end of the Homebrew installation process, you'll see a couple of commands that you can copy and paste in order to link the application into your ~/Applications or /Applications directory.
