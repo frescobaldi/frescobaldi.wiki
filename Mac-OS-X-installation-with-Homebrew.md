@@ -18,7 +18,7 @@ When you do this, you may see a message like
 Warning: Could not tap marnen/extras/frescobaldi over Homebrew/homebrew/frescobaldi
 ```
 
-If you see that, it means that the official repository has a conflicting (likely older) version of the formula, so to get the new version, you'll need to do `brew install marnen/extras/frescobaldi`. If you don't see a message like that, then `brew install frescobaldi` will get you the version from my repository.
+If you see that, it means that the official repository has a conflicting (likely older) version of the formula, so to get the new version, you'll need to do `brew install marnen/extras/frescobaldi`. If you don't see a message like that, then `brew install frescobaldi` will get you the version from my tap.
 
 # After installation
 
