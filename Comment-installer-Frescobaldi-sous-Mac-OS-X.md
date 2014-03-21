@@ -90,32 +90,35 @@ Le port correct est automatiquement sélectionné su vous démarrez SimpleSynth 
 Mettre à jour Frescobaldi
 -----
 
-Quand vous désirez mettre à jour Frescobaldi (ou, de façon générale, votre installation MacPorts), entrez dans le Terminal
+Pour mettre à jour Frescobaldi, suivez les instructions de mise à jour de paquets en fonction de votre gestionnaire de paquets ([Homebrew](https://github.com/Homebrew/homebrew/wiki/FAQ#how-do-i-update-my-local-packages), [MacPorts](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports)).
 
-```
-sudo port selfupdate
-sudo port upgrade outdated
-```
-
-La première ligne met à jour Macports lui-même ainsi que le dépôt de Portfile, la seconde met à jour les ports “périmés”.
-Avant d’entrer la seconde ligne, vous pouvez obtenir la liste des ports “périmés” avec `port outdated`.
 
 Dépannage
 -----
 
-"`<user-account-name>` is not in the sudoers file. This incident will be reported."
+Si vouez avec un problème lors de l'installation de Frescobaldi sous Mac OS X, vous pouvez ouvrir une requête [ici sur GitHub](https://github.com/wbsoft/frescobaldi/issues/new) ou poster un message sur la [liste de diffusion de Frescobaldi](https://groups.google.com/forum/#!forum/frescobaldi).
 
-Ce message apparaît si vous essayez d'utiliser la commande `sudo` en étant connecté sous un compte sans droit d'administration. Pour régler ce problème, vous pouvez soit vous connecter via un compte administrateur dans OS X, soit accéder à un compte d'administrateur via le Terminal en utilisant la commande:
+Vous devriez également lire la documentation de votre gestionnaire de paquets, en particulier [Homebrew’s troubleshooting page](https://github.com/Homebrew/homebrew/wiki/Troubleshooting) or [MacPorts’ FAQ](https://trac.macports.org/wiki/FAQ).
+
+### Problèmes connus
+
+#### MacPorts: <username> is not in the sudoers file
+
+Ci vous essayez d'utiliser la commande `sudo` en étant connecté sous un compte sans droit d'administration, vous obtiendrez le message
+```
+<username> is not in the sudoers file. This incident will be reported.
+```
+
+Pour régler ce problème, vous pouvez soit vous connecter via un compte administrateur dans OS X, soit accéder à un compte d'administrateur via le Terminal en utilisant la commande:
 
 ```
-su <admin-account-name>
+su <admin-username>
 ```
 
-et en entrant votre mot de passe administrateur. Ceci vous permettra d'utiliser la commande `sudo`.
+et en entrant votre mot de passe administrateur. Ensuite, lorsque vous utilisez la command `sudo`, entrez à nouveau votre mot de passe administrateur.
 
-Instructions de migration
+Sujets avancés
 -----
-
 Vous avez déjà installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) de Philippe Massart ou le [Portfile repository](https://github.com/dliessi/ports) de Davide Liessi?
 Dans ce cas, vous pouvez ignorer la section [Préparer votre système pour l’installation](#preparer-votre-syst%C3%A8me-pour-linstallation) et continuer avec l’une des sections suivantes.
 
