@@ -9,14 +9,18 @@ Si vous aviez précédemment installé Frescobaldi en suivant le [Frescobaldi Ma
 Table des matières
 -----
 
-* [Préparer votre système pour l’installation](#preparer-votre-syst%C3%A8me-pour-linstallation)
+* [Pré-requis](#prerequisites)
 * [Installer Frescobaldi](#installer-frescobaldi)
 * [Mettre à jour Frescobaldi](#mettre-%C3%A0-jour-frescobaldi)
-* [Instructions de migration](#instructions-de-migration)
+* [Dépannage](#depannage)
+* [Instructions avancées](#advanced-topics)
 
 
-Preparer votre système pour l’installation
+Pré-requis
 -----
+
+Frescobaldi peut être installé sous Mac OS X via les gestionnaires de paquets [Homebrew](http://brew.sh/) et [MacPorts](https://www.macports.org/).
+Si vous n'avez encore installé aucun des deux, vous devrez en choisir un et l'installer.
 
 1. Installez [MacPorts](http://www.macports.org/install.php).
 
@@ -37,30 +41,50 @@ Preparer votre système pour l’installation
       * onglet “Audio”: réglez “Audio Driver” sur “coreaudio”, “Buffer Size” sur “256” et “Audio Device” sur “default”
       * onglet “Soundfonts”: “Open...” un SoundFont de votre choix (vous pouvez par exemple télécharger un SoundFont proposé sur [cette page du manuel de MuseScore manual (en anglais)](http://musescore.org/en/handbook/soundfont))
 
++Vous devez également installer [LilyPond](http://lilypond.org/), le logiciel de gravure de partitions utilisé par Frescobaldi pour graver la musique que vous encodez.
 
 Installer Frescobaldi
 -----
 
-Choisissez un des profils suivants.
+Pour installer Frescobaldi, ouvrez le Terminal et entrez la commande suivante selon le gestionnaire de paquets que vous avez installé:
++* Homebrew: `brew install frescobaldi --without-lilypond` (si vous omettez `--without-lilypond`, Homebrew installera également une version de LilyPond)
++* MacPorts: `sudo port install frescobaldi`
 
-* **“Je voudrais la dernière version stable”**: entrez `sudo port install frescobaldi` dans le Terminal.  
-  Pour démarrer Frescobaldi, double-cliquez sur l’application `/Applications/MacPorts/Frescobaldi.app` ou entrez `/opt/local/bin/frescobaldi` dans le Terminal.
+Après l'installation, le lanceur de Frescobaldi sera réglé dans votre fichier `$PATH`, de sorte que vous pourrez démarrer Frescobaldi en entrant `frescobaldi` dans le Terminal.
 
-* **“Je voudrais profiter des nouvelles fonctions et corrections de bogues”**: entrez `sudo port install frescobaldi-devel` dans le Terminal.  
-  Pour démarrer Frescobaldi, double-cliquez sur l’application `/Applications/MacPorts/Frescobaldi.app` ou entrez `/opt/local/bin/frescobaldi` dans le Terminal.
+### Application bundle
 
-* **“Je voudrais contribuer à Frescobaldi”**: entrez `sudo port install depof:frescobaldi git-core` dans le Terminal.  
-  Maintenant, Git et les dépendances de Frescobaldi sont installées sur votre système; il ne vous reste qu’à cloner le [dépôt Git de Frescobaldi](https://github.com/wbsoft/frescobaldi) and commencer à y travailler!  
-  **N.B.** Les dépendances de Frescobaldi ont été installées via MacPorts; vous devez donc lancer Frescobaldi en utilisant la version de Python installée par MacPorts (`/opt/local/bin/python2.7`) et non celle qui est fournie avec Mac OS X (`/usr/bin/python`).
+Le processus d'installation génère une application `Frescobaldi.app`, qui peut être utilisée pour lancer Frescobaldi.
+* Homebrew: vous verrez une ensemble de commandes à la fin de l'instllation, que vous pouvez copier-coller pour créer un lien entre ce lanceur et votre dossier `~/Applications` ou `/Applications`.
+* MacPorts: vous trouverez le lanceur dans le dossier `/Applications/MacPorts`.
 
-Ce dernier type d’installation peu coexister avec l’une des deux précédentes.
+Si vous ne voulez pas de lanceur, vous devez ajouter  ` --without-launcher` (Homebrew) ou ` -app` (MacPorts) à la commande d'installation, ce qui donnera la commande d'installation suivante :
+* Homebrew: `brew install frescobaldi --without-lilypond --without-launcher`
+* MacPorts: `sudo port install frescobaldi -app`
 
-frescobaldi et frescobaldi-devel peuvent être installés sur le même système, mais ne peuvent être actifs en même temps.
-Si vous voulez les installer tous les deux, installez un des deux, désactivez le avec `sudo port deactivate frescobaldi(-devel)` puis installez l’autre.
-Quand vous désirez passer de l’un à l’autre, il vous suffit de désactiver la version active (vous pouvez vérifier de laquelle il s’agit avec la commande `port installed name:frescobaldi`) et activer l’autre (`sudo port activate frescobaldi(-devel)`).
+### LilyPond et Frescobaldi
 
-Si vous voulez que Frescobaldi puisse jouer du MIDI, vous devez démarrer Qsynth et sélectionner le port MIDI correspondant dans les réglages de Frescobaldi.
-Le port correct est automatiquement sélectionné si vous lancez Qsynth avant Frescobaldi.
+Si vous installez LilyPond à son emplacement habituel (auquel cas vous avez placé l'application `LilyPond.app` dans le dossier `/Applications`), Frescobaldi la reconnaîtra automatiquement et vous pourrez compiler des fichiers LilyPond directement.
+Si ce n'est pas le cas, vous devez indiquez le bon emplacement de LilyPond à Frescobaldi : dans les Préférences de Frescobaldi, choisissez “Préférences de LilyPond”, cliquez “Ajouter…” et cliquez sur l'icone de dossier et sélectionner l'application LilyPond, ou insérez directement son chemin (le chemin habituel est `/Applications/LilyPond.app`).
+
+### PlaybackMIDI
+
+Frescobaldi peut jouer les fichiers MIDI, mais uniquement en envoyer la sortie vers un synthétiseur.
+Si vous n'avez pas de synthétiseur matériel, vous aurez besoin d'un synthétiseur logiciel.
+
+La solution la plus simple est de télécharger et installer [SimpleSynth](http://notahat.com/simplesynth/) (malgré l'avertissement sur la page web, ceci fonctionne parfaitement sous OS X Mountain Lion).
+
+Une solution plus puissante est basée sur FluidSynth.
+
+1. Installez FluidSynth en entrant dans le Terminal `brew install fluid-synth` (Homebrew) ou `sudo port install fluidsynth` (MacPorts).
+2. Téléchargez et installez [Qsynth](http://sourceforge.net/projects/qsynth), une interface pour FluidSynth.
+3. Ouvrez Qsynth, cliquez sur “Setup...” et réglez les options suivantes :
+ * onglet “MIDI” : réglez “MIDI Driver” sur “coremidi”,
+ * onglet “Audio” : réglez “Audio Driver” sur “coreaudio”, “Buffer Size” sur “256” et “Audio Device” sur “default”,
+ * onglet “Soundfonts” : “Open...” un SoundFont de votre choix (p. ex. vous pouvez télécharger un des SoundFont listés sur [cette page du manuel de MuseScore](http://musescore.org/en/handbook/soundfont)).
+
+Lorsque vous voulez jouer le fichier MIDI depuis Frescobaldi, vous devez avoir démarré SimpleSynth ou Qsynth et sélectionner le port MIDI correspondant dans les réglages de Frescobaldi.
+Le port correct est automatiquement sélectionné su vous démarrez SimpleSynth ou Qsynth avant Frescobaldi.
 
 
 Mettre à jour Frescobaldi
@@ -76,6 +100,18 @@ sudo port upgrade outdated
 La première ligne met à jour Macports lui-même ainsi que le dépôt de Portfile, la seconde met à jour les ports “périmés”.
 Avant d’entrer la seconde ligne, vous pouvez obtenir la liste des ports “périmés” avec `port outdated`.
 
+Dépannage
+-----
+
+"`<user-account-name>` is not in the sudoers file. This incident will be reported."
+
+Ce message apparaît si vous essayez d'utiliser la commande `sudo` en étant connecté sous un compte sans droit d'administration. Pour régler ce problème, vous pouvez soit vous connecter via un compte administrateur dans OS X, soit accéder à un compte d'administrateur via le Terminal en utilisant la commande:
+
+```
+su <admin-account-name>
+```
+
+et en entrant votre mot de passe administrateur. Ceci vous permettra d'utiliser la commande `sudo`.
 
 Instructions de migration
 -----
@@ -84,7 +120,7 @@ Vous avez déjà installé Frescobaldi en suivant le [Frescobaldi Mac OS X insta
 Dans ce cas, vous pouvez ignorer la section [Préparer votre système pour l’installation](#preparer-votre-syst%C3%A8me-pour-linstallation) et continuer avec l’une des sections suivantes.
 
 Les réglages de Frescobaldi seront conservés malgré le processus de migration.
-Cependant, ils peuvent devenir inaccessible à *l’anciennent installation* si vous ne l’avez pas mise à jour dernièrement, suite à une modification dans la gestion des réglages de Frescobaldi.
+Cependant, ils peuvent devenir inaccessible à *l’ancienne installation* si vous ne l’avez pas mise à jour dernièrement, suite à une modification dans la gestion des réglages de Frescobaldi.
 
 ### Migrer depuis une installation basée sur le “Frescobaldi Mac OS X install guide” de Philippe Massart
 
