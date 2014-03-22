@@ -98,7 +98,7 @@ Vous devriez également lire la documentation de votre gestionnaire de paquets, 
 
 #### MacPorts: <username> is not in the sudoers file
 
-Ci vous essayez d'utiliser la commande `sudo` en étant connecté sous un compte sans droit d'administration, vous obtiendrez le message
+Si vous essayez d'utiliser la commande `sudo` en étant connecté sous un compte sans droit d'administration, vous obtiendrez le message
 ```
 <username> is not in the sudoers file. This incident will be reported.
 ```
