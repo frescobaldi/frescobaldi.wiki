@@ -41,14 +41,14 @@ Si vous n'avez encore installé aucun des deux, vous devrez en choisir un et l'i
       * onglet “Audio”: réglez “Audio Driver” sur “coreaudio”, “Buffer Size” sur “256” et “Audio Device” sur “default”
       * onglet “Soundfonts”: “Open...” un SoundFont de votre choix (vous pouvez par exemple télécharger un SoundFont proposé sur [cette page du manuel de MuseScore manual (en anglais)](http://musescore.org/en/handbook/soundfont))
 
-+Vous devez également installer [LilyPond](http://lilypond.org/), le logiciel de gravure de partitions utilisé par Frescobaldi pour graver la musique que vous encodez.
+Vous devez également installer [LilyPond](http://lilypond.org/), le logiciel de gravure de partitions utilisé par Frescobaldi pour graver la musique que vous encodez.
 
 Installer Frescobaldi
 -----
 
 Pour installer Frescobaldi, ouvrez le Terminal et entrez la commande suivante selon le gestionnaire de paquets que vous avez installé:
-+* Homebrew: `brew install frescobaldi --without-lilypond` (si vous omettez `--without-lilypond`, Homebrew installera également une version de LilyPond)
-+* MacPorts: `sudo port install frescobaldi`
+* Homebrew: `brew install frescobaldi --without-lilypond` (si vous omettez `--without-lilypond`, Homebrew installera également une version de LilyPond)
+* MacPorts: `sudo port install frescobaldi`
 
 Après l'installation, le lanceur de Frescobaldi sera réglé dans votre fichier `$PATH`, de sorte que vous pourrez démarrer Frescobaldi en entrant `frescobaldi` dans le Terminal.
 
@@ -119,8 +119,40 @@ et en entrant votre mot de passe administrateur. Ensuite, lorsque vous utilisez 
 
 Sujets avancés
 -----
-Vous avez déjà installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) de Philippe Massart ou le [Portfile repository](https://github.com/dliessi/ports) de Davide Liessi?
-Dans ce cas, vous pouvez ignorer la section [Préparer votre système pour l’installation](#preparer-votre-syst%C3%A8me-pour-linstallation) et continuer avec l’une des sections suivantes.
+### Dernière version avec Homebrew
+
+Les mises à jour d'une formule Homebrew peuvent être indisponibles sur le dépôt maître.
+Si vous voulez être absolument certain d'avoir la dernière version de Frescobaldi, vous pouvez utiliser [le "tap" Marnen Laibow-Koser](https://github.com/marnen/homebrew-extras).
+(Pour plus d'informations à ce sujet, voir [Homebrew’s documentation](https://github.com/Homebrew/homebrew/wiki/brew-tap).)
+
+Pour faire ceci, entrez `brew tap marnen/extras` dans le Terminal *avant* d'installer Frescobaldi.
+Cela indiquera le "tap" de Marnen à Frrescobaldi (vous ne devrez faire cette étape qu'une seule fois).
+
+Après cette étape, vous aurez probablement un message comme celui-ci :
+```
+Warning: Could not tap marnen/extras/frescobaldi over Homebrew/homebrew/frescobaldi
+```
+
+Dans ce cas, cela signifie que le dépôt officiel est en conflit (probablement une version plus ancienne); ainsi, pour obtenir la nouvelle version, vous devrez entrer `brew install marnen/extras/frescobaldi` dans le Terminal.
+Si vous n'avez aucun message de ce genre, entrez `brew install frescobaldi` dans le Terminal pour obtenir la version du "tap" de Marnen.
+
+### Versions de développement
+
++Quelquefois, une version de développement de Frescobaldi peut être publiée afin de permettre aux plus utilisateurs plus “aventureux” de tester de nouvelles fonctions.
+
+Dans ce cas, le port `frescobaldi-devel` dans MacPorts vous installera ce version de développement.
+L'installation se déroule exactement comme indiqué plus haut, en substituant `frescobaldi-devel` à `frescobaldi` dans les commandes.
+
+`frescobaldi` et `frescobaldi-devel` peuvent être installés sur le même système, mais ne peuvent être actifs simultanément.
+Si vous désirez les installer tous les deux, commencer par l'un des deux, désactivez le avec `sudo port deactivate frescobaldi(-devel)` puis installez l'autre.
+Lorsque vous désirez passer d'une version à l'autre, il vous suffit de désactiver la version active (vous pouvez vérifier la version active avec la commande `port installed name:frescobaldi`) puis activer l'autre (`sudo port activate frescobaldi(-devel)`).
+
+Dans tous les cas, vous pouvez tester les derniers changements de Frescobaldi en clonant le [dépôt Git de Frescobaldi](https://github.com/wbsoft/frescobaldi) et en démarrant Frescobaldi depuis le dépôt.
+
+### Migration depuis les méthodes d'installation précédentes
++
++If you had installed Frescobaldi following Philippe Massart’s [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) or using Davide Liessi’s [Portfile repository](https://github.com/dliessi/ports), you should migrate to one of the installation methods described before.
+
 
 Les réglages de Frescobaldi seront conservés malgré le processus de migration.
 Cependant, ils peuvent devenir inaccessible à *l’ancienne installation* si vous ne l’avez pas mise à jour dernièrement, suite à une modification dans la gestion des réglages de Frescobaldi.
