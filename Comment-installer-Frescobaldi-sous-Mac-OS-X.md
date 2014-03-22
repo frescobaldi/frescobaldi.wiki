@@ -6,7 +6,7 @@ Table des matières
 * [Pré-requis](#pré-requis)
 * [Installer Frescobaldi](#installer-frescobaldi)
 * [Mettre à jour Frescobaldi](#mettre-%C3%A0-jour-frescobaldi)
-* [Dépannage](#depannage)
+* [Dépannage](#dépannage)
 * [Instructions avancées](#instructions-avancées)
 
 
