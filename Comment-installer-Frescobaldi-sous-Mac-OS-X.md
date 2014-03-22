@@ -150,22 +150,24 @@ Lorsque vous désirez passer d'une version à l'autre, il vous suffit de désact
 Dans tous les cas, vous pouvez tester les derniers changements de Frescobaldi en clonant le [dépôt Git de Frescobaldi](https://github.com/wbsoft/frescobaldi) et en démarrant Frescobaldi depuis le dépôt.
 
 ### Migration depuis les méthodes d'installation précédentes
-+
-+If you had installed Frescobaldi following Philippe Massart’s [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) or using Davide Liessi’s [Portfile repository](https://github.com/dliessi/ports), you should migrate to one of the installation methods described before.
 
+Si vous avez installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) de Philippe Massart ou le [dépôt Portfile] de Davide Liessi (https://github.com/dliessi/ports), vous devez migrer vers une des méthodes d'installation décrite plus haut.
 
 Les réglages de Frescobaldi seront conservés malgré le processus de migration.
 Cependant, ils peuvent devenir inaccessible à *l’ancienne installation* si vous ne l’avez pas mise à jour dernièrement, suite à une modification dans la gestion des réglages de Frescobaldi.
 
+On part du principe que vous voulez migrer vers la nouvelle méthode d'installation via Macports, vu que vous avez déjà installer ce gestionnaire de paquet (Homebrew and MacPorts ne peuvent pas coexister sur le même système).
+Dans le cas contraire, il vous faudra [supprimer MacPorts](https://guide.macports.org/chunked/installing.macports.uninstalling.html) ainsi que les dossiers et fichiers renseignés dans les sections suivantes, après quoi vous pourrez suivre les instructions pour installer  Homebrew dans [Installer Frescobaldi](#install-frescobaldi).
+
 ### Migrer depuis une installation basée sur le “Frescobaldi Mac OS X install guide” de Philippe Massart
 
-Suivez les instructions de la section [Installer Frescobaldi](#installer-frescobaldi) à une différence près: vous devez insérer `-f` entre `sudo port` et `install` dans la commande choisie (ex.:  `sudo port install frescobaldi` devient `sudo port -f install frescobaldi`).
+Suivez les instructions pour Macports dans la section [Installer Frescobaldi](#installer-frescobaldi) à une différence près: vous devez insérer `-f` entre `sudo port` et `install`, ainsi `sudo port install frescobaldi` devient `sudo port -f install frescobaldi`.
 
 Le dossier `/Applications/frescobaldi` et le lanceur généré par Platypus ne devraient pas interférer avec la nouvelle configuration, mais vous pouvez les effacer pour éviter toute confusion.
 
 ### Migrer depuis une installation basée sur le dépôt Portfile de Davide Liessi
 
-Suite à plusieurs modifications dans les Portfiles soumis à MacPorts, vous devrez désinstaller et ré-installer py-python-poppler-qt4 et frescobaldi(-devel).
+Suite à plusieurs modifications dans les Portfiles soumis à MacPorts, vous devrez désinstaller et ré-installer `py-python-poppler-qt4` et `frescobaldi(-devel)`.
 
 1. Entrez `sudo port uninstall installed and \( name:frescobaldi name:python-poppler-qt4 \)` dans le Terminal.
 
@@ -176,4 +178,4 @@ Suite à plusieurs modifications dans les Portfiles soumis à MacPorts, vous dev
 
 3. Même si cela n'interfère pas avec l'installation, vous pouvez supprimer le dossier contenant le dépôt Portfile de Davide Liessi (qui était référencé dans la ligne du fichier `sources.conf`que vous venez d'effacer).
 
-4. Suivez les instructions dans la section [Installer Frescobaldi](#installer-frescobaldi).
+4. Suivez les instructions pour Macports dans la section [Installer Frescobaldi](#installer-frescobaldi).
