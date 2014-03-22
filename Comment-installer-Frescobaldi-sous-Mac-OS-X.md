@@ -3,11 +3,11 @@
 Table des matières
 -----
 
-* [Pré-requis](#prerequisites)
+* [Pré-requis](#pré-requis)
 * [Installer Frescobaldi](#installer-frescobaldi)
 * [Mettre à jour Frescobaldi](#mettre-%C3%A0-jour-frescobaldi)
 * [Dépannage](#depannage)
-* [Instructions avancées](#advanced-topics)
+* [Instructions avancées](#instructions-avancées)
 
 
 Pré-requis
