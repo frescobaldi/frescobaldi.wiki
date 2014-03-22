@@ -113,7 +113,7 @@ Si vous n'avez aucun message de ce genre, entrez `brew install frescobaldi` dans
 
 ### Versions de développement
 
-+Quelquefois, une version de développement de Frescobaldi peut être publiée afin de permettre aux plus utilisateurs plus “aventureux” de tester de nouvelles fonctions.
+Quelquefois, une version de développement de Frescobaldi peut être publiée afin de permettre aux plus utilisateurs plus “aventureux” de tester de nouvelles fonctions.
 
 Dans ce cas, le port `frescobaldi-devel` dans MacPorts vous installera ce version de développement.
 L'installation se déroule exactement comme indiqué plus haut, en substituant `frescobaldi-devel` à `frescobaldi` dans les commandes.
