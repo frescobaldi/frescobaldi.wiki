@@ -16,25 +16,6 @@ Pré-requis
 Frescobaldi peut être installé sous Mac OS X via les gestionnaires de paquets [Homebrew](http://brew.sh/) et [MacPorts](https://www.macports.org/).
 Si vous n'avez encore installé aucun des deux, vous devrez en choisir un et l'installer.
 
-1. Installez [MacPorts](http://www.macports.org/install.php).
-
-2. Ouvrir le Terminal et entrer les lignes suivantes.
-   
-   ```
-   sudo port selfupdate
-   sudo port upgrade outdated
-   ```
-   
-   La première ligne met à jour votre installation MacPorts, la seconde met à jour vos ports.
-
-3. Si vous désirez le support MIDI dans Frescobaldi
-   1. entrez `sudo port install fluidsynth` dans le Terminal pour installer FluidSynth (un synthétiseur utilisant les SoundFonts)
-   2. téléchargez et installez [Qsynth](http://sourceforge.net/projects/qsynth) (une interface pour FluidSynth)
-   3. ouvrez Qsynth, cliquez sur “Setup...” et réglez les options suivantes:
-      * onglet “MIDI”: réglez “MIDI Driver” sur “coremidi”
-      * onglet “Audio”: réglez “Audio Driver” sur “coreaudio”, “Buffer Size” sur “256” et “Audio Device” sur “default”
-      * onglet “Soundfonts”: “Open...” un SoundFont de votre choix (vous pouvez par exemple télécharger un SoundFont proposé sur [cette page du manuel de MuseScore manual (en anglais)](http://musescore.org/en/handbook/soundfont))
-
 Vous devez également installer [LilyPond](http://lilypond.org/), le logiciel de gravure de partitions utilisé par Frescobaldi pour graver la musique que vous encodez.
 
 Installer Frescobaldi
