@@ -61,7 +61,7 @@ Si vous ne voulez pas de lanceur, vous devez ajouter  ` --without-launcher` (Hom
 Si vous installez LilyPond à son emplacement habituel (auquel cas vous avez placé l'application `LilyPond.app` dans le dossier `/Applications`), Frescobaldi la reconnaîtra automatiquement et vous pourrez compiler des fichiers LilyPond directement.
 Si ce n'est pas le cas, vous devez indiquez le bon emplacement de LilyPond à Frescobaldi : dans les Préférences de Frescobaldi, choisissez “Préférences de LilyPond”, cliquez “Ajouter…” et cliquez sur l'icone de dossier et sélectionner l'application LilyPond, ou insérez directement son chemin (le chemin habituel est `/Applications/LilyPond.app`).
 
-### PlaybackMIDI
+### Playback MIDI
 
 Frescobaldi peut jouer les fichiers MIDI, mais uniquement en envoyer la sortie vers un synthétiseur.
 Si vous n'avez pas de synthétiseur matériel, vous aurez besoin d'un synthétiseur logiciel.
