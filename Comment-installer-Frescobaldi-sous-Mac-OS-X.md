@@ -1,11 +1,5 @@
 [[English](How-to-install-Frescobaldi-on-Mac-OS-X), [français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X)]
 
-*****
-**REMARQUE IMPORTANTE**  
-Si vous aviez précédemment installé Frescobaldi en suivant le [Frescobaldi Mac OS X install guide](Frescobaldi-Mac-OS-X-install-guide-%28deprecated%29) de Philippe Massart ou le [Portfile repository](https://github.com/dliessi/ports) de Davide Liessi, veuillez suivre les [Instructions de migration](#instructions-de-migration).
-*****
-
-
 Table des matières
 -----
 
