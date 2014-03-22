@@ -46,7 +46,7 @@ Pour installer Frescobaldi, ouvrez le Terminal et entrez la commande suivante se
 
 Après l'installation, le lanceur de Frescobaldi sera réglé dans votre fichier `$PATH`, de sorte que vous pourrez démarrer Frescobaldi en entrant `frescobaldi` dans le Terminal.
 
-### Application bundle
+### Lanceur
 
 Le processus d'installation génère une application `Frescobaldi.app`, qui peut être utilisée pour lancer Frescobaldi.
 * Homebrew: vous verrez une ensemble de commandes à la fin de l'instllation, que vous pouvez copier-coller pour créer un lien entre ce lanceur et votre dossier `~/Applications` ou `/Applications`.
