@@ -92,7 +92,7 @@ su <admin-username>
 
 et en entrant votre mot de passe administrateur. Ensuite, lorsque vous utilisez la command `sudo`, entrez à nouveau votre mot de passe administrateur.
 
-Sujets avancés
+Instructions avancées
 -----
 ### Dernière version avec Homebrew
 
