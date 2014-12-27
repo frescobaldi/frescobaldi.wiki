@@ -25,7 +25,7 @@ Installer Frescobaldi
 -----
 
 Pour installer Frescobaldi, ouvrez le Terminal et entrez la commande suivante selon le gestionnaire de paquets que vous avez installé :
-* Homebrew : `brew install frescobaldi --without-lilypond` (si vous omettez `--without-lilypond`, Homebrew installera également une version de LilyPond)
+* Homebrew : `brew install frescobaldi --without-lilypond` (si vous omettez `--without-lilypond`, Homebrew installera également une version de LilyPond, mais ceci est déconseillé)
 * MacPorts : `sudo port install frescobaldi`
 
 Après l'installation, le lanceur de Frescobaldi sera réglé dans votre `$PATH`, de sorte que vous pourrez démarrer Frescobaldi en entrant `frescobaldi` dans le Terminal.
