@@ -1,3 +1,4 @@
 - [Frescobaldi Home Page](http://www.frescobaldi.org)
-- Install Frescobaldi on Mac OS X: [English](How-to-install-Frescobaldi-on-Mac-OS-X), [français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X)
+- MIDI playback on Mac OS X: [English](MIDI-playback-on-Mac-OS-X), [français](Playback-MIDI-sous-Mac-OS-X), [italiano](Riproduzione-MIDI-in-Mac-OS-X)
+- Install Frescobaldi on Mac OS X via Homebrew or MacPorts: [English](How-to-install-Frescobaldi-on-Mac-OS-X), [français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X)
 - [Contributor's Guide](Contributor's-Guide)
