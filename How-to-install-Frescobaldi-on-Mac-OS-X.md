@@ -6,7 +6,7 @@ Table of contents
 
 * [Prerequisites](#prerequisites)
 * [Install Frescobaldi](#install-frescobaldi)
-* [Upgrade Frescobaldi](#upgrade-frescobaldi)
+* [Upgrade or uninstall Frescobaldi](#upgrade-or-uninstall-frescobaldi)
 * [Solving problems](#solving-problems)
 * [Advanced topics](#advanced-topics)
 
@@ -50,10 +50,12 @@ Frescobaldi will play MIDI files, but only by sending the output to a synthesize
 If you don’t have a hardware synthesizer, you’ll need a software synthesizer.
 See [MIDI playback on Mac OS X](MIDI-playback-on-Mac-OS-X).
 
-Upgrade Frescobaldi
+Upgrade or uninstall Frescobaldi
 -----
 
-To upgrade Frescobaldi, follow the instructions on updating installed packages for your package manager ([Homebrew](https://github.com/Homebrew/homebrew/wiki/FAQ#how-do-i-update-my-local-packages), [MacPorts](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports)).
+To upgrade or uninstall Frescobaldi, follow the relevant instructions for your package manager:
+- Homebrew: [upgrade](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-update-my-local-packages), [uninstall Frescobaldi](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-a-formula), [uninstall Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew);
+- MacPorts: [upgrade](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports), [uninstall Frescobaldi](https://guide.macports.org/#using.port.uninstall) (see also [Finding Leaves](https://guide.macports.org/#using.common-tasks.findleaves)), [uninstall MacPorts](https://guide.macports.org/#installing.macports.uninstalling).
 
 
 Solving problems
