@@ -52,10 +52,12 @@ Si vous n'avez pas de synthétiseur matériel, vous aurez besoin d'un synthétis
 Voir [Playback MIDI sous Mac OS X](Playback-MIDI-sous-Mac-OS-X).
 
 
-Mettre à jour Frescobaldi
+Mettre à jour ou désinstaller Frescobaldi
 -----
 
-Pour mettre à jour Frescobaldi, suivez les instructions de mise à jour de paquets en fonction de votre gestionnaire de paquets ([Homebrew](https://github.com/Homebrew/homebrew/wiki/FAQ#how-do-i-update-my-local-packages), [MacPorts](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports)).
+Pour mettre à jour ou désinstaller Frescobaldi, suivez les instructions correspondantes pour votre gestionnaire de paquets:
+- Homebrew: [mettre à jour](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-update-my-local-packages), [désinstaller Frescobaldi](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-a-formula), [désinstaller Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew);
+- MacPorts: [mettre à jour](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports), [désinstaller Frescobaldi](https://guide.macports.org/#using.port.uninstall) (voir également [Rechercher les paquets orphelins](https://guide.macports.org/#using.common-tasks.findleaves)), [désinstaller MacPorts](https://guide.macports.org/#installing.macports.uninstalling).
 
 
 Dépannage
