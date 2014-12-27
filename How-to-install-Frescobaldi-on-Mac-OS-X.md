@@ -48,21 +48,7 @@ If for some reasons this doesn’t happen, you need to point Frescobaldi to the 
 
 Frescobaldi will play MIDI files, but only by sending the output to a synthesizer.
 If you don’t have a hardware synthesizer, you’ll need a software synthesizer.
-
-The simplest solution is to download and install [SimpleSynth](http://notahat.com/simplesynth/) (despite the warning on the web page, it works perfectly on Mountain Lion).
-
-A more advanced solution is based on FluidSynth.
-
-1. Install FluidSynth by entering in the Terminal `brew install fluid-synth` (Homebrew) or `sudo port install fluidsynth` (MacPorts).
-2. Download and install [Qsynth](http://sourceforge.net/projects/qsynth), a GUI for FluidSynth.
-3. Open Qsynth, click on “Setup...” and set the following options:
-   * “MIDI” tab: set “MIDI Driver” to “coremidi”,
-   * “Audio” tab: set “Audio Driver” to “coreaudio”, “Buffer Size” to “256” and “Audio Device” to “default”,
-   * “Soundfonts” tab: “Open...” a SoundFont at your choice (e.g. you can download one of those listed in [this page from MuseScore’s manual](http://musescore.org/en/handbook/soundfont)).
-
-When you want to play a MIDI file from Frescobaldi, you must have SimpleSynth or Qsynth running and you must select the correct MIDI port in Frescobaldi’s settings.
-The correct port is automatically selected if you launch SimpleSynth or Qsynth before Frescobaldi.
-
+See [MIDI playback on Mac OS X](MIDI-playback-on-Mac-OS-X).
 
 Upgrade Frescobaldi
 -----
