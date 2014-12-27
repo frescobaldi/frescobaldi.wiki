@@ -1,5 +1,8 @@
 [[English](How-to-install-Frescobaldi-on-Mac-OS-X), [français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X)]
 
+Ces instructions expliquent comment installer Frescobaldi sous Mac OS X via les gestionnaires de paquets Homebrew et MacPorts.
+À partir de la version 2.17.1, l'application est disponible sous forme d'application indépendante disponible sur la [Page de téléchargement](https://github.com/wbsoft/frescobaldi/releases).
+
 Table des matières
 -----
 
