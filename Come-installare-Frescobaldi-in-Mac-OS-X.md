@@ -6,7 +6,7 @@ Table of contents
 
 * [Prerequisiti](#prerequisiti)
 * [Installare Frescobaldi](#installare-frescobaldi)
-* [Aggiornare Frescobaldi](#aggiornare-frescobaldi)
+* [Aggiornare o disinstallare Frescobaldi](#aggiornare-o-disinstallare-frescobaldi)
 * [Risoluzione dei problemi](#risoluzione-dei-problemi)
 * [Argomenti avanzati](#argomenti-avanzati)
 
@@ -51,10 +51,12 @@ Se non hai un sintetizzatore hardware, ti servirà un sintetizzatore software.
 Vedi [Riproduzione MIDI in Mac OS X](Riproduzione-MIDI-in-Mac-OS-X).
 
 
-Aggiornare Frescobaldi
+Aggiornare o disinstallare Frescobaldi
 -----
 
-Per aggiornare Frescobaldi, segui le istruzioni sull’aggiornamento dei pacchetti installati per il tuo gestore di pacchetti ([Homebrew](https://github.com/Homebrew/homebrew/wiki/FAQ#how-do-i-update-my-local-packages), [MacPorts](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports)).
+Per aggiornare o disinstallare Frescobaldi, segui le opportune istruzioni per il tuo gestore di pacchetti:
+- Homebrew: [aggiornare](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-update-my-local-packages), [disinstallare Frescobaldi](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-a-formula), [disinstallare Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew);
+- MacPorts: [aggiornare](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports), [disinstallare Frescobaldi](https://guide.macports.org/#using.port.uninstall) (vedi anche [Finding Leaves](https://guide.macports.org/#using.common-tasks.findleaves)), [disinstallare MacPorts](https://guide.macports.org/#installing.macports.uninstalling).
 
 
 Risoluzione dei problemi
