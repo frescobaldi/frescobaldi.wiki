@@ -8,7 +8,7 @@ Table des matières
 
 * [Pré-requis](#pré-requis)
 * [Installer Frescobaldi](#installer-frescobaldi)
-* [Mettre à jour ou désinstaller Frescobaldi](#mettre-a-jour-ou-desinstaller-frescobaldi)
+* [Mettre à jour ou désinstaller Frescobaldi](#mettre-à-jour-ou-désinstaller-frescobaldi)
 * [Dépannage](#dépannage)
 * [Instructions avancées](#instructions-avancées)
 
