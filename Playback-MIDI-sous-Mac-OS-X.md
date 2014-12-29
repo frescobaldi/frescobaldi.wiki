@@ -17,4 +17,4 @@ Il peut être installé sous Mac OS X via les gestionnaires de paquets [Homebrew
  * onglet “Soundfonts” : “Open...” un SoundFont de votre choix (p. ex. vous pouvez télécharger un des SoundFonts listés sur [cette page du manuel de MuseScore](http://musescore.org/en/handbook/soundfont)).
 
 Lorsque vous voulez jouer le fichier MIDI depuis Frescobaldi, vous devez avoir démarré SimpleSynth ou Qsynth et sélectionner le port MIDI correspondant dans les réglages de Frescobaldi.
-Le port correct est automatiquement sélectionné su vous démarrez SimpleSynth ou Qsynth avant Frescobaldi.
+Le port correct est automatiquement sélectionné si vous démarrez SimpleSynth ou Qsynth avant Frescobaldi.
