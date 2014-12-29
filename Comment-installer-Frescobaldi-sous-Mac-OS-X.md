@@ -6,14 +6,14 @@ Ces instructions expliquent comment installer Frescobaldi sous Mac OS X via les 
 Table des matières
 -----
 
-* [Pré-requis](#pré-requis)
+* [Pré-requis](#pre-requis)
 * [Installer Frescobaldi](#installer-frescobaldi)
-* [Mettre à jour ou désinstaller Frescobaldi](#mettre-à-jour-ou-désinstaller-frescobaldi)
-* [Dépannage](#dépannage)
-* [Instructions avancées](#instructions-avancées)
+* [Mettre à jour ou désinstaller Frescobaldi](#mettre-a-jour-ou-desinstaller-frescobaldi)
+* [Dépannage](#depannage)
+* [Instructions avancées](#instructions-avancees)
 
 
-Pré-requis
+<a name="pre-requis" id="pre-requis"></a>Pré-requis
 -----
 
 Frescobaldi peut être installé sous Mac OS X via les gestionnaires de paquets [Homebrew](http://brew.sh/) et [MacPorts](https://www.macports.org/).
@@ -52,7 +52,7 @@ Si vous n'avez pas de synthétiseur matériel, vous aurez besoin d'un synthétis
 Voir [Playback MIDI sous Mac OS X](Playback-MIDI-sous-Mac-OS-X).
 
 
-Mettre à jour ou désinstaller Frescobaldi
+<a name="mettre-a-jour-ou-desinstaller-frescobaldi" id="mettre-a-jour-ou-desinstaller-frescobaldi"></a>Mettre à jour ou désinstaller Frescobaldi
 -----
 
 Pour mettre à jour ou désinstaller Frescobaldi, suivez les instructions correspondantes pour votre gestionnaire de paquets:
@@ -60,7 +60,7 @@ Pour mettre à jour ou désinstaller Frescobaldi, suivez les instructions corres
 - MacPorts: [mettre à jour](https://trac.macports.org/wiki/UsingMacPortsQuickStart#Upgradingexistingports), [désinstaller Frescobaldi](https://guide.macports.org/#using.port.uninstall) (voir également [Rechercher les paquets orphelins](https://guide.macports.org/#using.common-tasks.findleaves)), [désinstaller MacPorts](https://guide.macports.org/#installing.macports.uninstalling).
 
 
-Dépannage
+<a name="depannage" id="depannage"></a>Dépannage
 -----
 
 Si vous rencontrez un problème lors de l'installation de Frescobaldi sous Mac OS X, vous pouvez ouvrir une requête [ici sur GitHub](https://github.com/wbsoft/frescobaldi/issues/new) ou poster un message sur la [liste de diffusion de Frescobaldi](https://groups.google.com/forum/#!forum/frescobaldi).
@@ -84,7 +84,7 @@ su <admin-username>
 
 et en entrant votre mot de passe administrateur. Ensuite, lorsque vous utilisez la command `sudo`, entrez à nouveau votre mot de passe administrateur.
 
-Instructions avancées
+<a name="instructions-avancees" id="instructions-avancees"></a>Instructions avancées
 -----
 ### Dernière version avec Homebrew
 
