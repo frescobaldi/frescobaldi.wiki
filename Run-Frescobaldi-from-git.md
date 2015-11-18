@@ -27,8 +27,18 @@ When you want to upgrade you enter frescobaldi source directory and pull the lat
     cd /path/to/frescobaldi
     git pull
 
+If Frescobaldi refuses to launch after this and complains about the `python-ly` version you
+have to update that as well:
+
+    cd /path/to/python-ly
+    git pull
+
 If you want to test a new feature, you must checkout the relevant branch, e.g.:
 
     cd /path/to/frescobaldi
     git branch -a
     git checkout manuscript-viewer
+
+Alternatively you can open the `Git` menu in Frescobaldi (which is only available if you
+run it from the Git repository). This lists all branches that are available locally, and
+you can select one to restart Frescobaldi from that branch.
