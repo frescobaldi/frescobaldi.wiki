@@ -1,0 +1,27 @@
+As Frescobaldi is written in Python (an [interpreted programming language](https://en.wikipedia.org/wiki/Interpreted_language)), you don't need to compile and install it in order to run it. You can just run it from source. This can be useful not only for developers but also for users, who can easily update to a new version or checkout a specific branch to test a new upcoming feature.
+
+**System dependencies**: Python and (optionally) Git.
+
+You must get the sources of both [python-ly](https://github.com/wbsoft/python-ly) and Frescobaldi, either by donwloading the zip archive through the Github interface or using `git clone`:
+
+```
+git clone git@github.com:wbsoft/python-ly.git
+git clone git@github.com:wbsoft/frescobaldi.git
+```
+
+Then you must let your system know the paths to these sources. In Linux and Mac you should add these lines in your `~/.bashrc` (replace `/path/to/` with the actual path you chose):
+
+```
+export PYTHONPATH=/path/to/python-ly
+alias frescobaldi='/path/to/frescobaldi/frescobaldi'
+```
+
+Now you can start Frescobaldi from the command line typing `frescobaldi`.
+
+Finally, you may want to add this application to the system menu. In Linux desktop environments which follow the Freedesktop standard this can be achieved by copying the desktop file to a proper location, e.g.:
+
+    cp /path/to/frescobaldi/frescobaldi.desktop ~/.local/share/applications/
+
+and change the Exec line to:
+
+    Exec=sh -c 'frescobaldi'
