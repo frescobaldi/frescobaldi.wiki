@@ -18,9 +18,9 @@ Finally, you may want to add this application to the system menu. In Linux deskt
 
     cp /path/to/frescobaldi/frescobaldi.desktop ~/.local/share/applications/
 
-and change the Exec line to:
+and change the Exec key to:
 
-    Exec=sh -c 'frescobaldi'
+    Exec=/path/to/frescobaldi/frescobaldi
 
 When you want to upgrade you enter frescobaldi source directory and pull the latest changes:
 
