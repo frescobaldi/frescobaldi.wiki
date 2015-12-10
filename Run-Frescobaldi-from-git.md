@@ -10,17 +10,13 @@ You must get the sources of both [python-ly](https://github.com/wbsoft/python-ly
 Then you must let your system know the paths to these sources. In Linux and Mac you should add these lines in your `~/.bashrc` (replace `/path/to/` with the actual path you chose):
 
     export PYTHONPATH=/path/to/python-ly
-    alias frescobaldi='/path/to/frescobaldi/frescobaldi'
+    export PATH=/path/to/frescobaldi:$PATH
 
 Now you can start Frescobaldi from the command line by typing `frescobaldi`.
 
 Finally, you may want to add this application to the system menu. In Linux desktop environments which follow the Freedesktop standard this can be achieved by copying the desktop file to a proper location, e.g.:
 
     cp /path/to/frescobaldi/frescobaldi.desktop ~/.local/share/applications/
-
-and change the Exec key to:
-
-    Exec=/path/to/frescobaldi/frescobaldi
 
 When you want to upgrade you enter frescobaldi source directory and pull the latest changes:
 
