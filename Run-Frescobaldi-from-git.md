@@ -38,3 +38,8 @@ If you want to test a new feature, you must checkout the relevant branch, e.g.:
 Alternatively you can open the `Git` menu in Frescobaldi (which is only available if you
 run it from the Git repository). This lists all branches that are available locally, and
 you can select one to restart Frescobaldi from that branch.
+
+If you are a translator, you can see the changes made after running these commands:
+
+    cd frescobaldi_app/po
+    make
