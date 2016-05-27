@@ -20,7 +20,7 @@ Description=TiMidity++ Daemon
 After=sound.target
 
 [Service]
-ExecStart=/usr/bin/timidity -iA -Os
+ExecStart=/usr/bin/timidity -iA
 
 [Install]
 WantedBy=default.target
