@@ -1,13 +1,13 @@
 ## TiMidity
 
 Install [TiMidity](http://timidity.sourceforge.net/) using your preferred package manager.
-In order to be available to Frescobaldi, run first TiMidity via the ALSA sequencer interface (option `-iA`):
+In order to make it available to Frescobaldi, run first TiMidity via the ALSA sequencer interface (option `-iA`):
 
     timidity -iA
 
 Then launch Frescobaldi.
 
-You may want to avoid the command line and start timidity automatically when you log in. If your distro is using systemd, you may use a service file for your user only.  Create the file in the proper location:
+You may want to avoid the command line and start timidity automatically when you log in. If your distro is using systemd, you may set up a service file for your user only.  Create the file in the proper location:
 
     mkdir -p ~/.config/systemd/user
     touch ~/.config/systemd/user/timidity.service
