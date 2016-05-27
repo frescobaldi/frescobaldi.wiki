@@ -25,6 +25,11 @@ ExecStart=/usr/bin/timidity -iA
 [Install]
 WantedBy=default.target
 ```
-Enable the service:
+
+Start the service and see if it works correctly:
+
+    systemctl --user start timidity.service
+
+Then enable the service to let it start at login:
 
     systemctl --user enable timidity.service
