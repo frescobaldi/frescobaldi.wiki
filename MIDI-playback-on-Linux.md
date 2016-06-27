@@ -23,7 +23,7 @@ You may want to avoid the command line and start the MIDI synth automatically wh
 ### Desktop autostart
 
 Add a .desktop file to `~/.config/autostart`.
-Here's an example of `~/.config/autostart/fluidsynth.service` (adjust the Exec value to your needs):
+Here's an example of `~/.config/autostart/fluidsynth.desktop` (adjust the Exec value to your needs):
 
 ```
 [Desktop Entry]
