@@ -33,6 +33,9 @@ cd ~/git/frescobaldi
 git clone https://github.com/wbsoft/frescobaldi
 git clone https://github.com/wbsoft/python-ly
 ```
+## “Installing” Frescobaldi
+
+### Command Line Invocation
 
 In order to make the python-ly library known to Frescobaldi (Python) you have to add it to the Python path. For command line usage it is sufficient to append 
 
@@ -48,7 +51,25 @@ python3 ~/git/frescobaldi/frescobaldi/frescobaldi
 ```
 (the first is our (arbitrary) root directory, then there is the repository and finally the entry script).
 
-**TODO: Describe "installation" for the whole desktop environment**
+In order to simplify the invocation you can create a wrapper script somewhere in your search path (in many distributions the place to look for is `~/bin`. If not please consult your distro's reference or community). A file `~/bin/frescobaldi` should have the content
+
+```
+#!/bin/bash
+PYTHONPATH=$PYTHONPATH:/path/to/python-ly python /path/to/frescobaldi/frescobaldi $@
+```
+
+Once this file is executable (run `chmod u+x frescobaldi` in the bin directory) typing
+`frescobaldi` from any working directory should launch Frescobaldi.
+
+### Menu or Desktop Starter
+
+Different Linux distributions and particularly Desktop Environments have different ways of creating
+desktop shortcuts or menu entries for custom programs (i.e. programs not installed through the native
+package manager). So details are not explained here.
+
+However, the file `~/.bashrc` is usually *only* evaluated when starting a terminal, so the environment
+variables set there are not applicable to desktop menus. The consequence of this is that `python-ly` is
+not added to Python's search path. In order to deal with this issue you can investigate which configuration script your Desktop Environment reads upon login. Or you can write the Frescobaldi wrapper script as shown above and simply invoke that from a desktop shortcut.
 
 ## Fix the SIP incompatibility
 
