@@ -2,5 +2,6 @@
 - MIDI playback on Mac OS X: [English](MIDI-playback-on-Mac-OS-X), [français](Playback-MIDI-sous-Mac-OS-X), [italiano](Riproduzione-MIDI-in-Mac-OS-X)
 - [MIDI playback on Linux](MIDI-playback-on-Linux)
 - Install Frescobaldi on Mac OS X via Homebrew or MacPorts: [English](How-to-install-Frescobaldi-on-Mac-OS-X), [français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X)
-- [Run Frescobaldi from git](Run-Frescobaldi-from-git)
+- [Run Frescobaldi 2 from Git](Run-Frescobaldi-from-git)
+  - [Run Frescobaldi 3 from Source / Git](https://github.com/wbsoft/frescobaldi/wiki/Running-Frescobaldi-3-From-Source-Git-(Linux))
 - [Contributor's Guide](Contributor's-Guide)
