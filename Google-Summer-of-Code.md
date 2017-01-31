@@ -65,11 +65,16 @@ The project should build on a new Add-on infrastructure in Frescobaldi (**Note:*
 
 #### Understanding of the Document Tree
 
-- design a tree structure that represents a document currently being
-  edited, preferable so that small changes to a document do not make it
-  necessary to build the whole tree again (as is currently the case)
+Frescobaldi builds an internal tree structure representing the document and uses this
+for many editing operations. We have several wishes how this can be significantly improved.
 
-- make building that tree structure (and other expensive operations 
+**TODO:** Add Github link to relevant code to inspect
+
+* The tree structure should be able to als *write* a LilyPond document from scratch.  
+  This will make it possible to implement ways to generate LilyPond music.
+* Small changes to the document, i.e. to individual notes, should trigger an update
+  to the document, without having to build the whole tree again.
+* Make building that tree structure (and other expensive operations, e.g.  
   for syntax highlighting and autocompletion) take place in a background thread.
 
 *Mentor(s):* **NN**
@@ -77,6 +82,8 @@ The project should build on a new Add-on infrastructure in Frescobaldi (**Note:*
 #### Improve/Extend Export to MusicXML
 
 There is experimental support for exporting scores to MusicXML. So far there is limited coverage that should be extended, and the export should become more robust with regard to unconventionally organized input files. Several strategies can be thought of in that regard.
+
+**TODO:** Add Github link to relevant code to inspect
 
 *Mentor:* **Peter Bjuhr (?)**
 
