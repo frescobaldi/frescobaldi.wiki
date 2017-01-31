@@ -53,6 +53,17 @@ The idea is to complete this tool as a standalone program and as a new tool in F
 
 *Mentor:* Joram Berger
 
+
+#### Implement a System to Handle Scores System by System
+
+One of the issues with working with LilyPond is the compilation time. One way to improve this is *partial compilation* and handle scores system by system instead of page by page. This project is very ambitious because it involves work on Frescobaldi, Frescobaldi's interaction with LilyPond, LilyPond user space programming, and maybe modifying LilyPond itself. But parts of the LilyPond-related work can also be deferred to the LilyPond community.
+
+The idea behind this project is the implementation of a music viewer that doesn't display pages but sees a scores as a continuous sequence of systems that are stitched together. LilyPond can produce such a sequence of files, and it can be made aware of the moments of each line break. That way only systems have to be recompiled that are affected by a modification, thus saving significant waiting times. Optionally there could be new engraving modes in LilyPond that don't try to optimize the line breaking, saving even more time, at least while in content editing mode.
+
+The project is fairly complex and has many more aspects than could be listed on this page. So if you are interested in this *please* get in touch with us as early as possible to evaluate options and discuss the topics *before* you write an application.
+
+*Mentors:* **NN** (, Urs Liska)
+
 #### Add a User Interface for (Selected) openLilyLib Tools
 
 [openLilyLIb](https://github.com/openlilylib) is a powerful package infrastructure for extending LilyPond functionality. There is a "snippets" repository but also a number of dedicated packages like [scholarLY](https://github.com/openlilylib/scholarly) (annotating scores), [page-layout](https://github.com/openlilylib/page-layout) (managing alternative line/page breaking) or the [edition-engraver](https://github.com/openlilylib/edition-engraver). More will certainly follow, adding convenient support for e.g. contemporary notation, stylesheet handling and many others.
