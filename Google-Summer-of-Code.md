@@ -51,7 +51,7 @@ A tool providing a visual comparison of a) different scores or b) scores compile
 
 The idea is to complete this tool as a standalone program and as a new tool in Frescobaldi. It may also be used to compare different versions (Git commits) of the same score to indicate the impact of introduced changes.
 
-*Mentor:* **Joram Berger (?)**
+*Mentor:* Joram Berger
 
 #### Add a User Interface for (Selected) openLilyLib Tools
 
