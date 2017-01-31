@@ -8,11 +8,28 @@ For our application as a mentoring organization we need to answer the following 
 
 #### Why does your org want to participate in Google Summer of Code?
 
+GSoC is a great program because it
+
+* makes it possible to get additional things done
+* is an opportunity to recruit new contributors
+* is an opportunity to (as a project) socialize with the Open Source world
+
+From our related project GNU LilyPond we have near-first-hand experience with the value of GSoC,
+and we hope that participating in it will bring our project forward, maybe even to a new level.
+
+On the other hand we think that working on Frescobaldi is a good opportunity for students because it is 
+quite accessible even for less experienced developers. Python and PyQt make for an easy learning curve, 
+and we believe that our code base is very well structured so new contributors can (and have in the past)
+quickly get to the point of producing satisfying results.
+
+
 #### How many potential mentors have agreed to mentor this year?
 
 We should list them by name here (it's a temporary page anyway that is to be deleted when the form is completed):
 
 * Urs Liska
+* Joram Berger
+* Peter Bjuhr **(?)**
 
 #### How will you keep mentors engaged with their students?
 
