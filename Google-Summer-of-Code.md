@@ -29,7 +29,7 @@ A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows 
 
 #### Add Support for Version Control (Git)
 
-LilyPond projects can benefit extremely from version control, and many power-users rely on managint their projects with Git or other systems. It has for quite some time been on Frescobaldi's wish list to support Git workflows, and initial support has been implemented in the development version (if you run Frescobaldi from its Git repository you'll have a `Git` menu allowing you to choose from which branch Frescobaldi is run).
+LilyPond projects can benefit extremely from version control, and many power-users rely on managing their projects with Git or other systems. It has for quite some time been on Frescobaldi's wish list to support Git workflows, and initial support has been implemented in the development version (if you run Frescobaldi from its Git repository you'll have a `Git` menu allowing you to choose from which branch Frescobaldi is run).
 
 The first task for this project is to review the started `vcs` module and make it more robust. From this support for using Git for *document* managing has to be added. We'd like to see features like:
 
