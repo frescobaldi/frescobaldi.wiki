@@ -8,19 +8,18 @@ For our application as a mentoring organization we need to answer the following 
 
 #### Why does your org want to participate in Google Summer of Code?
 
-GSoC is a great program because it
+Frescobaldi wants to become part of Google Summer of Code because GSoC
 
-* makes it possible to get additional things done
-* is an opportunity to recruit new contributors
 * is an opportunity to (as a project) socialize with the Open Source world
+* is an opportunity to recruit new contributors
+* makes it possible to get additional things done
 
 From our related project GNU LilyPond we have near-first-hand experience with the value of GSoC,
 and we hope that participating in it will bring our project forward, maybe even to a new level.
 
-On the other hand we think that working on Frescobaldi is a good opportunity for students because it is 
-quite accessible even for less experienced developers. Python and PyQt make for an easy learning curve, 
-and we believe that our code base is very well structured so new contributors can (and have in the past)
-quickly get to the point of producing satisfying results.
+On the other hand we think that working on Frescobaldi is a good opportunity for students because its code
+is quite accessible. Python and PyQt make for an easy learning curve, 
+and we believe that our code base is very well structured so new contributors can quickly get (and have got in the past) to the point of producing satisfying results.
 
 
 #### How many potential mentors have agreed to mentor this year?
@@ -73,6 +72,10 @@ Frescobaldi is a text editor for working on LilyPond sheet music. It aims to be 
 
 #### Long Description
 Max 2000 characters. Explain why students should apply for a Frescobaldi project.
+
+Frescobaldi is ab IDE for editing musical scores, or rather input files to be used with the [GNU LilyPond](http://lilypond.org) notation software. While it tries to provide the most convenient and "graphical" user interface for working with scores it essentially sticks to its core responsibility of being a *text editor*.
+
+Frescobaldi is written in Python 3 and PyQt5, which makes it very accessible for new contributors, the clean project architecture providing a comparably shallow learning curve. By engaging with Frescobaldi as a GSoC student you will also engage with the (user and developer) Communit yof GNU LilyPond, which is a very active and knowledgeable community.
 
 ### Technology Tags
 
