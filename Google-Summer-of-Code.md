@@ -2,6 +2,108 @@
 
 As a student you will work for three months on a specific task within Frescobaldi, with one dedicated mentor assigned to you and of course the user and developer community of both Frescobaldi and [LilyPond](http://lilypond.org) ready to assist you.
 
-Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. Frescobaldi and its underlying `python-ly` library are written in Python 3, the GUI application being built on PyQt5. Additionally there is the option to work in a web interface context, interacting with SVG elements using JavaScript.
-
 ## Project Ideas 2017
+
+**NOTE:** At the moment this page is still in **draft mode**. Nothing can be taken as-is.
+
+Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for talking.
+
+Frescobaldi and its underlying `python-ly` library are written in Python 3, the GUI application being built on PyQt5. Additionally there is the option to work in a web interface context, interacting with SVG elements using JavaScript.
+
+### New Features / Frontend Improvements
+
+#### Enhancing the Manuscript Viewer
+
+A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows to see the model from which the music is copied side by side with the engraved score. While already very useful for integrating workflows the tool can be massively extended, some of the desired features being:
+
+* Maintain alternative manuscripts for the same score (e.g. manuscript and printed edition)
+* Marking up the manuscripts to locate specific measures. This will allow
+    * synchronising the manuscript view with the input file and the view of the engraved score
+    * displaying variants for a given measure/region
+    * maintaining engravings that match the line/page breaking of the different manuscripts. 
+      Engraving can be done in the background, so switching the displayed manuscript immediately
+      switches to the corresponding score view
+      the background
+
+*Mentor:* Urs Liska
+
+#### Add Support for Version Control (Git)
+
+LilyPond projects can benefit extremely from version control, and many power-users rely on managint their projects with Git or other systems. It has for quite some time been on Frescobaldi's wish list to support Git workflows, and initial support has been implemented in the development version (if you run Frescobaldi from its Git repository you'll have a `Git` menu allowing you to choose from which branch Frescobaldi is run).
+
+The first task for this project is to review the started `vcs` module and make it more robust. From this support for using Git for *document* managing has to be added. We'd like to see features like:
+
+* Displaying a diff to visualize current edits (inline or in a separate dialog)
+* Support for basic Git commands (commit/merge/rebase/reset/pull/push)
+* Support for (partial) staging and discarding
+* A `git blame` interface
+* Managing branches
+* Maintaining versions of a PDF to quickly compare
+
+The actual list of features is of course open to negotiation
+
+*Mentors:* (Urs Liska), **NN**
+
+
+#### Add/Integrate a Score Comparison Viewer
+
+A tool providing a visual comparison of a) different scores or b) scores compiled with different LilyPond versions. It is currently under development and can be realized as a standalone tool or as a Python module to be used within applications.
+
+The idea is to complete this tool as a standalone program and as a new tool in Frescobaldi. It may also be used to compare different versions (Git commits) of the same score to indicate the impact of introduced changes.
+
+*Mentor:* **Joram Berger (?)**
+
+#### Add a User Interface for (Selected) openLilyLib Tools
+
+[openLilyLIb](https://github.com/openlilylib) is a powerful package infrastructure for extending LilyPond functionality. There is a "snippets" repository but also a number of dedicated packages like [scholarLY](https://github.com/openlilylib/scholarly) (annotating scores), [page-layout](https://github.com/openlilylib/page-layout) (managing alternative line/page breaking) or the [edition-engraver](https://github.com/openlilylib/edition-engraver). More will certainly follow, adding convenient support for e.g. contemporary notation, stylesheet handling and many others.
+
+The project should build on a new Add-on infrastructure in Frescobaldi (**Note:* this is not implemented yet, it's *essential* to check back with us before applying for this project) and add a new tool widget providing access to openLilyLib's functionality: First the package management (installing/updating and making available to LilyPond), then with configuration/editing interfaces for selected packages (e.g. "enabling the edition-engraver and configuring targest", "managing line breaks", "navigating and editing annotations" etc.)
+
+*Mentor:* Urs Liska
+
+### Backend Improvements
+
+#### Understanding of the Document Tree
+
+- design a tree structure that represents a document currently being
+  edited, preferable so that small changes to a document do not make it
+  necessary to build the whole tree again (as is currently the case)
+
+- make building that tree structure (and other expensive operations 
+  for syntax highlighting and autocompletion) take place in a background thread.
+
+*Mentor(s):* **NN**
+
+#### Improve/Extend Export to MusicXML
+
+There is experimental support for exporting scores to MusicXML. So far there is limited coverage that should be extended, and the export should become more robust with regard to unconventionally organized input files. Several strategies can be thought of in that regard.
+
+*Mentor:* **Peter Bjuhr (?)**
+
+#### Improve/Extend Syntax Highlighting
+
+- finish highlighting/parsing html, latex, docbook and build proper
+  lilypond-book support
+
+*Mentor:* **NN**
+
+### "Stash" (ideas to be sorted into the above sections)
+
+- design a PDF format showing the music and including the source files
+  so that that could become the preferred format for exchanging music,
+  handling files originating from a library intelligently (I.e. depend
+  on it, or include it). File extension would be .PDF of course, but
+  Frescobaldi could open it, and automatically extract all files in a
+  sentible place. Saving the document would run LilyPond in publish
+  mode and store everything (maybe even the point and click areas!)
+  in the PDF file.  
+  *Question:** Is this frontend, backend or "other"?  
+  * Question:** hasn't this partially been added to LilyPond itself recently?
+
+- move snippets over from current QSettings storage to a location on
+  disk, make it possible to have a web resource for snippets that can
+  be used by Frescobaldi automatically from a remote resource, e.g. a
+  githup repository, where users can add snippets (requires thinking
+  about a structure that promotes quality but also predictability).  
+  *Question:* this seems to be too small for a GSoC project
+
