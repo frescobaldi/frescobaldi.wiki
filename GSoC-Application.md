@@ -64,8 +64,12 @@ An 80 character eye-catcher.
 
 For information on the three description levels see https://developers.google.com/open-source/gsoc/help/org-profile#descriptions
 
+
 #### Short Description
 Max 180 characters
+
+Frescobaldi is a text editor for working on LilyPond sheet music. It aims to be powerful, yet lightweight and easy to use. 
+
 
 #### Long Description
 Max 2000 characters. Explain why students should apply for a Frescobaldi project.
