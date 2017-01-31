@@ -2,6 +2,8 @@
 
 We need a **second org admin** by Feb 9.
 
+### Organization questions
+
 For our application as a mentoring organization we need to answer the following questions **by Feb 9**:
 
 #### Why does your org want to participate in Google Summer of Code?
@@ -33,3 +35,46 @@ As part of the bonding period we will require the students not only to introduce
 #### Anything else we should know?
 
 Should we mention/discuss our relation to LilyPond here? Or better not?
+
+### Profile questions
+
+#### Website
+
+There seems to be only *one* field for website. Should this point to frescobaldi.org or rather to the Github site?
+
+#### Tagline
+An 80 character eye-catcher.
+
+For information on the three description levels see https://developers.google.com/open-source/gsoc/help/org-profile#descriptions
+
+#### Short Description
+Max 180 characters
+
+#### Long Description
+Max 2000 characters. Explain why students should apply for a Frescobaldi project.
+
+### Technology Tags
+
+* Python
+* PyQt
+* More? JavaScript (for SVG editing)?
+
+#### Proposal Guidelines
+
+"Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals."
+
+#### Proposal Tags
+
+"Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization."
+
+We should consider this while organizing the ideas list and then use the results for that list.
+
+#### Contact
+
+The Google Group is listed, do we have a "general email" to be used (optional)?
+
+#### Links
+
+I assume there are no Google+ or Twitter links for Frescobaldi?
+
+I added http://lilypondblog.org/?s=frescobaldi as "Blog", is that appropriate?
