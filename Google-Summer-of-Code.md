@@ -125,3 +125,11 @@ There is experimental support for exporting scores to MusicXML. So far there is 
   about a structure that promotes quality but also predictability).  
   *Question:* this seems to be too small for a GSoC project
 
+- Improve MIDI sound support. Output sound out-of-the-box. Select the
+  best MIDI player available (TiMidity or FluidSynth). Run it with the
+  arguments to use the best sound server available. Research ways to
+  improve sound quality. If Frescobaldi cannot make some adjustments
+  automatically (e.g. root permissions are needed, timidity needs to be
+  recompiled), document those limitations. Provide user interface to
+  allow choosing between the automatic and the manual MIDI settings.
+  *Mentor:* **Pavel Roskin**
