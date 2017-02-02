@@ -92,6 +92,10 @@ Frescobaldi is written in Python 3 and PyQt5, which makes it very accessible for
 
 "Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals."
 
+If you are interested in one of our suggested projects or if you have an idea for a project not listed on our [ideas page](https://github.com/wbsoft/frescobaldi/wiki/Google-Summer-of-Code) please contact us as early as possible, preferably through our [Forum/Mailing list](https://groups.google.com/forum/#!forum/frescobaldi). Mentor availability may change without notice, and so we may be forced to reject or ignore applications that are not discussed before.
+
+We don't impose specific formal requirements on an application but we expect you to communicate clearly before submitting an application. Depending on the project your potential mentor or the community may ask you to provide samples of work or other means to demonstrate your ability, for example through discussing actual questions about coding approaches. If you are interested in a specific project please prepare ideas how you would approach the task and what concretely you would intend to implement within the GSoC project.
+
 #### Proposal Tags
 
 "Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization."
