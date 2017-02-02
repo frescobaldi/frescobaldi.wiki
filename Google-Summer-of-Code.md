@@ -27,6 +27,26 @@ A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows 
 
 *Mentor:* Urs Liska
 
+#### Improve MIDI/Sound Support
+
+Although audio playback is not part of LilyPond's original design and use case it can be an
+important part of a toolchain. We have a lot of enhancements to playback support in mind for
+Frescobaldi. These include:
+
+* Make sure that sound can be played out-of-the-box. Select the
+  best MIDI player available (TiMidity or FluidSynth) and run it with the
+  arguments to use the best sound server available. 
+* Research ways to improve sound quality. If Frescobaldi cannot make some adjustments
+  automatically (e.g. root permissions are needed, TiMidity needs to be
+  recompiled), document those limitations. 
+* Provide a user interface to
+  allow choosing between the automatic and the manual MIDI settings.
+* Provide a user interface for managing MIDI players and soundfonts/libraries
+* Improve `articulate.ly`, the LilyPond package that improves the performance aspects
+  of MIDI output. 
+
+*Mentor:* **Pavel Roskin**
+
 #### Add Support for Version Control (Git)
 
 LilyPond projects can benefit extremely from version control, and many power-users rely on managing their projects with Git or other systems. It has for quite some time been on Frescobaldi's wish list to support Git workflows, and initial support has been implemented in the development version (if you run Frescobaldi from its Git repository you'll have a `Git` menu allowing you to choose from which branch Frescobaldi is run).
@@ -125,11 +145,3 @@ There is experimental support for exporting scores to MusicXML. So far there is 
   about a structure that promotes quality but also predictability).  
   *Question:* this seems to be too small for a GSoC project
 
-- Improve MIDI sound support. Output sound out-of-the-box. Select the
-  best MIDI player available (TiMidity or FluidSynth). Run it with the
-  arguments to use the best sound server available. Research ways to
-  improve sound quality. If Frescobaldi cannot make some adjustments
-  automatically (e.g. root permissions are needed, timidity needs to be
-  recompiled), document those limitations. Provide user interface to
-  allow choosing between the automatic and the manual MIDI settings.
-  *Mentor:* **Pavel Roskin**
