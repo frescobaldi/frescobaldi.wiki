@@ -8,11 +8,13 @@ For our application as a mentoring organization we need to answer the following 
 
 #### Why does your org want to participate in Google Summer of Code?
 
-Frescobaldi wants to become part of Google Summer of Code because GSoC
+*Frescobaldi* wants to become part of Google Summer of Code because GSoC
 
 * is an opportunity to (as a project) socialize with the Open Source world
 * is an opportunity to recruit new contributors
 * makes it possible to get additional things done
+
+Started in 2008, Frescobaldi was basically a single-developer project for several years, until a number of contributors started to work on it more or less regularly. With our participation in GSoC 2017, its additional "manpower" from the student(s) and increased commitment from the mentors and other developers we expect to boost development and to bring a number of roadmap items on the way that go beyond the actual student projects.
 
 From our related project GNU LilyPond we have near-first-hand experience with the value of GSoC,
 and we hope that participating in it will bring our project forward, maybe even to a new level.
@@ -28,6 +30,7 @@ We should list them by name here (it's a temporary page anyway that is to be del
 
 * Urs Liska
 * Joram Berger
+* Pavel Roskin
 * Peter Bjuhr **(?)**
 
 #### How will you keep mentors engaged with their students?
@@ -42,7 +45,11 @@ We will install a set of guidelines and rules requiring them to report back very
 
 As part of the bonding period we will require the students not only to introduce themselves but also to engage in general usage and development discussion. We will make explicit that this will be part of the student's evaluation. Also during the coding period we will require the students to open up the mentioned code review to the developer community *and* to engage in usage and development discussion on the mailing list and the Github issue tracker. The required frequency of communication that is unrelated to the project itself will be lower than in the bonding period but it will still be part of the student's explicit obligations.
 
+In addition we will ask students to publish blog posts before and after the project (and of course they are free to write in-between as well).
+
 #### How will you keep students involved with your community after GSoC?
+
+*This is a crucial question, but I don't know what we can **concretely** say ATM.
 
 #### What year was your project started?
 
@@ -50,7 +57,8 @@ As part of the bonding period we will require the students not only to introduce
 
 #### Anything else we should know?
 
-Should we mention/discuss our relation to LilyPond here? Or better not?
+*Frescobaldi* essentially is an IDE, not for something as generic as a programming language but rather as specific as the input language for the GNU LilyPond notation software. This means that our comparably small project (user/developer) community is tightly integrated with the much broader LilyPond community with whom we're in permanent exchange.
+
 
 ### Profile questions
 
