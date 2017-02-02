@@ -62,12 +62,10 @@ In addition we will ask students to publish blog posts before and after the proj
 
 ### Profile questions
 
-#### Website
-
-There seems to be only *one* field for website. Should this point to frescobaldi.org or rather to the Github site?
-
 #### Tagline
 An 80 character eye-catcher.
+
+Edit music scores with GNU LilyPond.
 
 For information on the three description levels see https://developers.google.com/open-source/gsoc/help/org-profile#descriptions
 
@@ -89,7 +87,6 @@ Frescobaldi is written in Python 3 and PyQt5, which makes it very accessible for
 
 * Python
 * PyQt
-* More? JavaScript (for SVG editing)?
 
 #### Proposal Guidelines
 
