@@ -1,7 +1,5 @@
 ## GSoC Application TODO List
 
-We need a **second org admin** by Feb 9.
-
 ### Organization questions
 
 For our application as a mentoring organization we need to answer the following questions **by Feb 9**:
