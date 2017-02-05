@@ -18,13 +18,17 @@ Started in 2008, Frescobaldi was basically a single-developer project for severa
 From our related project GNU LilyPond we have near-first-hand experience with the value of GSoC,
 and we hope that participating in it will bring our project forward, maybe even to a new level.
 
-//(j.s.) "maybe" conveys uncertainty, how about ".. will bring our project forward in exciting new ways" or something more positive/hopeful
+>> (j.s.) "maybe" conveys uncertainty, how about ".. will bring our project forward in exciting new ways" or something more positive/hopeful
+
+> (u.l.) In the actual application form I had already removed this paragraph completely already and introduced the following paragraph with "On the other hand we think". What do you think?)
 
 We think that working on Frescobaldi is a good opportunity for students because its code
 is quite accessible. Python and PyQt make for an easy learning curve, 
 and our code base is structured so new contributors can quickly get (and have gotten in the past) to the point of producing satisfying results.
 
-//(j.s.) we could add to the last sentence something about the community support for new contributors as well, maybe an estimate of the number of contributors who are regularly involved and available for newcomers to approach for advice etc.
+>> (j.s.) we could add to the last sentence something about the community support for new contributors as well, maybe an estimate of the number of contributors who are regularly involved and available for newcomers to approach for advice etc.
+
+> (u.l.) I wouldn't print numbers here because they are rather small :-( Maybe something like "A very welcoming and supportive communication culture in the developer community adds to that."? 
 
 #### How many potential mentors have agreed to mentor this year?
 
@@ -53,7 +57,9 @@ In addition we will ask students to publish blog posts before and after the proj
 
 *This is a crucial question, but I don't know what we can **concretely** say ATM.
 
-//(j.s.) I see this and will suggest something more specific tomorrow. But I think we could say probably something generic about how the tasks we choose are in general ones that are related to other current needs etc, so: since we encourage students especially interested in the specific tasks for which they are applying, their continued interest is expected (and encouraged) as well. Also we can clarify our intention of using GSoC as a starting point for new contributors (even if students don't become *core* contributors) and not simply one-off contributors.
+>> (j.s.) I see this and will suggest something more specific tomorrow. But I think we could say probably something generic about how the tasks we choose are in general ones that are related to other current needs etc, so: since we encourage students especially interested in the specific tasks for which they are applying, their continued interest is expected (and encouraged) as well. Also we can clarify our intention of using GSoC as a starting point for new contributors (even if students don't become *core* contributors) and not simply one-off contributors.
+
+> (u.l.) The problem with this approach is that it's maybe too generic. Doesn't this boil down to something like "our project is so great and the GSoC tasks are so interesting that people *will* stick to the project anyway"?
 
 #### What year was your project started?
 
@@ -61,9 +67,7 @@ In addition we will ask students to publish blog posts before and after the proj
 
 #### Anything else we should know?
 
-*Frescobaldi* essentially is an IDE, not for something as generic as a programming language but rather as specific as the input language for the GNU LilyPond notation software. This means that our comparably small project (user/developer) community is tightly integrated with the much broader LilyPond community with whom we're in permanent exchange.
-
-//(j.s.) I would cut this down to: ... *Frescobaldi* essentially is an IDE for projects written in the input language for the GNU LilyPond notation software. This means that our community is tightly integrated with the much broader LilyPond community with whom we're in permanent exchange. ... then maybe add another sentence or two.
+*Frescobaldi* essentially is an IDE for projects written in the input language for the GNU LilyPond notation software. This means that our comparably small project (user/developer) community is tightly integrated with the much broader LilyPond community with whom we're in permanent exchange. This also guarantees that the actual needs of *LilyPond* users stays in the focus of development.
 
 
 ### Profile questions
