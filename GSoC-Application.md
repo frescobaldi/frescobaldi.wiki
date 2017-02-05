@@ -6,21 +6,25 @@ For our application as a mentoring organization we need to answer the following 
 
 #### Why does your org want to participate in Google Summer of Code?
 
-*Frescobaldi* wants to become part of Google Summer of Code because GSoC
+*Frescobaldi* wants to become part of Google Summer of Code in order to:
 
-* is an opportunity to (as a project) socialize with the Open Source world
-* is an opportunity to recruit new contributors
-* makes it possible to get additional things done
+* add / extend important features
+* recruit new contributors
+* make it possible to get additional things done
+* socialize (as a project) with the Open Source world
 
-Started in 2008, Frescobaldi was basically a single-developer project for several years, until a number of contributors started to work on it more or less regularly. With our participation in GSoC 2017, its additional "manpower" from the student(s) and increased commitment from the mentors and other developers we expect to boost development and to bring a number of roadmap items on the way that go beyond the actual student projects.
+Started in 2008, Frescobaldi was basically a single-developer project for several years, until a number of contributors started to work on it more or less regularly. With our participation in GSoC 2017, its additional "manpower" from the student(s) and increased commitment from the mentors and other developers, we expect to boost development and to bring a number of roadmap items on the way that go beyond the actual student projects.
 
 From our related project GNU LilyPond we have near-first-hand experience with the value of GSoC,
 and we hope that participating in it will bring our project forward, maybe even to a new level.
 
-On the other hand we think that working on Frescobaldi is a good opportunity for students because its code
-is quite accessible. Python and PyQt make for an easy learning curve, 
-and we believe that our code base is very well structured so new contributors can quickly get (and have got in the past) to the point of producing satisfying results.
+//(j.s.) "maybe" conveys uncertainty, how about ".. will bring our project forward in exciting new ways" or something more positive/hopeful
 
+We think that working on Frescobaldi is a good opportunity for students because its code
+is quite accessible. Python and PyQt make for an easy learning curve, 
+and our code base is structured so new contributors can quickly get (and have gotten in the past) to the point of producing satisfying results.
+
+//(j.s.) we could add to the last sentence something about the community support for new contributors as well, maybe an estimate of the number of contributors who are regularly involved and available for newcomers to approach for advice etc.
 
 #### How many potential mentors have agreed to mentor this year?
 
@@ -49,6 +53,8 @@ In addition we will ask students to publish blog posts before and after the proj
 
 *This is a crucial question, but I don't know what we can **concretely** say ATM.
 
+//(j.s.) I see this and will suggest something more specific tomorrow. But I think we could say probably something generic about how the tasks we choose are in general ones that are related to other current needs etc, so: since we encourage students especially interested in the specific tasks for which they are applying, their continued interest is expected (and encouraged) as well. Also we can clarify our intention of using GSoC as a starting point for new contributors (even if students don't become *core* contributors) and not simply one-off contributors.
+
 #### What year was your project started?
 
 2008 **(?)**
@@ -56,6 +62,8 @@ In addition we will ask students to publish blog posts before and after the proj
 #### Anything else we should know?
 
 *Frescobaldi* essentially is an IDE, not for something as generic as a programming language but rather as specific as the input language for the GNU LilyPond notation software. This means that our comparably small project (user/developer) community is tightly integrated with the much broader LilyPond community with whom we're in permanent exchange.
+
+//(j.s.) I would cut this down to: ... *Frescobaldi* essentially is an IDE for projects written in the input language for the GNU LilyPond notation software. This means that our community is tightly integrated with the much broader LilyPond community with whom we're in permanent exchange. ... then maybe add another sentence or two.
 
 
 ### Profile questions
@@ -77,7 +85,7 @@ Frescobaldi is a text editor for working on LilyPond sheet music. It aims to be 
 #### Long Description
 Max 2000 characters. Explain why students should apply for a Frescobaldi project.
 
-Frescobaldi is ab IDE for editing musical scores, or rather input files to be used with the [GNU LilyPond](http://lilypond.org) notation software. While it tries to provide the most convenient and "graphical" user interface for working with scores it essentially sticks to its core responsibility of being a *text editor*.
+Frescobaldi is an IDE for editing musical scores, or rather input files to be used with the [GNU LilyPond](http://lilypond.org) notation software. While it tries to provide the most convenient and "graphical" user interface for working with scores it essentially sticks to its core responsibility of being a *text editor*.
 
 Frescobaldi is written in Python 3 and PyQt5, which makes it very accessible for new contributors, the clean project architecture providing a comparably shallow learning curve. By engaging with Frescobaldi as a GSoC student you will also engage with the (user and developer) Communit yof GNU LilyPond, which is a very active and knowledgeable community.
 
