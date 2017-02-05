@@ -8,27 +8,30 @@ For our application as a mentoring organization we need to answer the following 
 
 *Frescobaldi* wants to become part of Google Summer of Code in order to:
 
-* add / extend important features
+* add / extend important features (change this?)
 * recruit new contributors
-* make it possible to get additional things done
+* make it possible to get additional things done (remove this?)
 * socialize (as a project) with the Open Source world
+
+> (j.s.) In one of the other changes, I added "add / extend important features" which is basically the same as "make it possible ..." but a little less vague. Not sure if that wording exactly works though. In any case, the list of *functionality + socializing as a project + recruiting contributors* looks good to me.
 
 Started in 2008, Frescobaldi was basically a single-developer project for several years, until a number of contributors started to work on it more or less regularly. With our participation in GSoC 2017, its additional "manpower" from the student(s) and increased commitment from the mentors and other developers, we expect to boost development and to bring a number of roadmap items on the way that go beyond the actual student projects.
 
-From our related project GNU LilyPond we have near-first-hand experience with the value of GSoC,
-and we hope that participating in it will bring our project forward, maybe even to a new level.
+>>> (j.s.) "maybe" conveys uncertainty, how about ".. will bring our project forward in exciting new ways" or something more positive/hopeful
 
->> (j.s.) "maybe" conveys uncertainty, how about ".. will bring our project forward in exciting new ways" or something more positive/hopeful
+>> (u.l.) In the actual application form I had already removed this paragraph completely already and introduced the following paragraph with "On the other hand we think". What do you think?)
 
-> (u.l.) In the actual application form I had already removed this paragraph completely already and introduced the following paragraph with "On the other hand we think". What do you think?)
+> (j.s.) Ah, yes that reads better. I would be more assertive, too, and do without "we think that" - straight up "On the other hand, working on Frescobaldi ..." or perhaps "On the other hand, we see Frescobaldi as a ..."?
 
-We think that working on Frescobaldi is a good opportunity for students because its code
+On the other hand, working on Frescobaldi is a good opportunity for students because its code
 is quite accessible. Python and PyQt make for an easy learning curve, 
-and our code base is structured so new contributors can quickly get (and have gotten in the past) to the point of producing satisfying results.
+and our code base is structured so that new contributors can quickly get (and have gotten in the past) to the point of producing satisfying results. A very welcoming and supportive communication culture in our developer community adds to that.
 
->> (j.s.) we could add to the last sentence something about the community support for new contributors as well, maybe an estimate of the number of contributors who are regularly involved and available for newcomers to approach for advice etc.
+>>> (j.s.) we could add to the last sentence something about the community support for new contributors as well, maybe an estimate of the number of contributors who are regularly involved and available for newcomers to approach for advice etc.
 
-> (u.l.) I wouldn't print numbers here because they are rather small :-( Maybe something like "A very welcoming and supportive communication culture in the developer community adds to that."? 
+>> (u.l.) I wouldn't print numbers here because they are rather small :-( Maybe something like "A very welcoming and supportive communication culture in the developer community adds to that."? 
+
+> (j.s.) Yes, that works
 
 #### How many potential mentors have agreed to mentor this year?
 
@@ -55,11 +58,15 @@ In addition we will ask students to publish blog posts before and after the proj
 
 #### How will you keep students involved with your community after GSoC?
 
-*This is a crucial question, but I don't know what we can **concretely** say ATM.
+- by building strong relationships between students and their mentors, as well as with the larger community
+- reaching out to students for code review on future changes to their work
+- providing continued mentoring and inclusion (in new projects?) after GSoC
 
->> (j.s.) I see this and will suggest something more specific tomorrow. But I think we could say probably something generic about how the tasks we choose are in general ones that are related to other current needs etc, so: since we encourage students especially interested in the specific tasks for which they are applying, their continued interest is expected (and encouraged) as well. Also we can clarify our intention of using GSoC as a starting point for new contributors (even if students don't become *core* contributors) and not simply one-off contributors.
+>>> (j.s.) I see this and will suggest something more specific tomorrow. But I think we could say probably something generic about how the tasks we choose are in general ones that are related to other current needs etc, so: since we encourage students especially interested in the specific tasks for which they are applying, their continued interest is expected (and encouraged) as well. Also we can clarify our intention of using GSoC as a starting point for new contributors (even if students don't become *core* contributors) and not simply one-off contributors.
 
-> (u.l.) The problem with this approach is that it's maybe too generic. Doesn't this boil down to something like "our project is so great and the GSoC tasks are so interesting that people *will* stick to the project anyway"?
+>> (u.l.) The problem with this approach is that it's maybe too generic. Doesn't this boil down to something like "our project is so great and the GSoC tasks are so interesting that people *will* stick to the project anyway"?
+
+> (j.s.) True. It's tricky because there is not way to officially / formally *require* continued involvement. Um... how about some bullet points (wording isn't great though)
 
 #### What year was your project started?
 
