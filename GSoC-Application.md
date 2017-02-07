@@ -12,11 +12,13 @@ For our application as a mentoring organization we need to answer the following 
 * recruit new contributors
 * socialize (as a project) with the Open Source world
 
-Started in 2008, Frescobaldi was basically a single-developer project for several years, until a number of contributors started to work on it more or less regularly. With our participation in GSoC 2017, its additional "manpower" from the student(s) and increased commitment from the mentors and other developers, we expect to boost development and to bring a number of roadmap items on the way that go beyond the actual student projects.
+With our participation in GSoC 2017, its additional "manpower" from the student(s) and increased commitment from the mentors and other developers, we expect to boost development and to bring a number of roadmap items on the way that go beyond the actual student projects.
 
 On the other hand, we see working on Frescobaldi as a good opportunity for students because its code
 is easily accessible. Python and PyQt make for an easy learning curve, 
 and our code base is well-structured so that new contributors can quickly get (and have gotten in the past) to the point of producing satisfying and visible results. A very welcoming and supportive communication culture in our developer community adds to that.
+
+> (UL) I've removed one sentence because the text exceeded the 1000 characters limit. Compare through versions to see details
 
 #### How many potential mentors have agreed to mentor this year?
 
