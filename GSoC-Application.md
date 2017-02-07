@@ -8,30 +8,15 @@ For our application as a mentoring organization we need to answer the following 
 
 *Frescobaldi* wants to become part of Google Summer of Code in order to:
 
-* add / extend important features (change this?)
+* add / extend important features that might otherwise not get done
 * recruit new contributors
-* make it possible to get additional things done (remove this?)
 * socialize (as a project) with the Open Source world
-
-> (j.s.) In one of the other changes, I added "add / extend important features" which is basically the same as "make it possible ..." but a little less vague. Not sure if that wording exactly works though. In any case, the list of *functionality + socializing as a project + recruiting contributors* looks good to me.
 
 Started in 2008, Frescobaldi was basically a single-developer project for several years, until a number of contributors started to work on it more or less regularly. With our participation in GSoC 2017, its additional "manpower" from the student(s) and increased commitment from the mentors and other developers, we expect to boost development and to bring a number of roadmap items on the way that go beyond the actual student projects.
 
->>> (j.s.) "maybe" conveys uncertainty, how about ".. will bring our project forward in exciting new ways" or something more positive/hopeful
-
->> (u.l.) In the actual application form I had already removed this paragraph completely already and introduced the following paragraph with "On the other hand we think". What do you think?)
-
-> (j.s.) Ah, yes that reads better. I would be more assertive, too, and do without "we think that" - straight up "On the other hand, working on Frescobaldi ..." or perhaps "On the other hand, we see Frescobaldi as a ..."?
-
-On the other hand, working on Frescobaldi is a good opportunity for students because its code
-is quite accessible. Python and PyQt make for an easy learning curve, 
-and our code base is structured so that new contributors can quickly get (and have gotten in the past) to the point of producing satisfying results. A very welcoming and supportive communication culture in our developer community adds to that.
-
->>> (j.s.) we could add to the last sentence something about the community support for new contributors as well, maybe an estimate of the number of contributors who are regularly involved and available for newcomers to approach for advice etc.
-
->> (u.l.) I wouldn't print numbers here because they are rather small :-( Maybe something like "A very welcoming and supportive communication culture in the developer community adds to that."? 
-
-> (j.s.) Yes, that works
+On the other hand, we see working on Frescobaldi as a good opportunity for students because its code
+is easily accessible. Python and PyQt make for an easy learning curve, 
+and our code base is well-structured so that new contributors can quickly get (and have gotten in the past) to the point of producing satisfying and visible results. A very welcoming and supportive communication culture in our developer community adds to that.
 
 #### How many potential mentors have agreed to mentor this year?
 
