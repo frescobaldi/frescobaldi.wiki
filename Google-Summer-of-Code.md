@@ -2,6 +2,8 @@
 
 As a student you will work for three months on a specific task within Frescobaldi, with one dedicated mentor assigned to you and of course the user and developer community of both Frescobaldi and [LilyPond](http://lilypond.org) ready to assist you.
 
+See the section *Student Guidelines* below for specific details about our expectations from students.
+
 ## Project Ideas 2017
 
 **NOTE:** At the moment this page is still in **draft mode**. Nothing can be taken as-is.
@@ -145,3 +147,8 @@ There is experimental support for exporting scores to MusicXML. So far there is 
   about a structure that promotes quality but also predictability).  
   *Question:* this seems to be too small for a GSoC project
 
+## Student Guidelines
+
+If you are accepted to the program you will have one mentor explicitly assigned to your project. With this mentor you will have to agree upon a communication strategy, be it emails, chatrooms, issue trackers or voice/video chats. Regular communication is absolutely crucial for the success of a GSoC project so you are strictly required to keep talking to your mentor. But keep in mind that your mentor has explicitly taken over the responsibility for your project, and, while he or she isn’t paid for this activity like you are, you are still entitled to get regular attention from them.
+
+In order to get support from your mentor you have to give them a chance to follow your progress and efforts. Therefore it is important to regularly commit your changes to the versioning repository you are working on. Don’t hesitate making unfinished code available because you are afraid of criticism, and don’t suppress questions because you think they might be considered stupid. But ideally your code should at any time be accompanied by compatible testing code. Your mentor may not be able to properly assess your code by only reading it without the opportunity to apply it in a real example.
