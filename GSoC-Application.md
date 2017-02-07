@@ -57,6 +57,18 @@ In addition we will ask students to publish blog posts before and after the proj
 
 > (j.s.) True. It's tricky because there is not way to officially / formally *require* continued involvement. Um... how about some bullet points (wording isn't great though)
 
+*Alternative draft:*
+
+There are no formal means to be applied but we try to strengthen the student's ties to the project by:
+
+- integrating them to the community as closely as possible *during* the project (by means of
+  the students' guidelines),
+- providing continued (informal) mentoring for further development after GSoC,
+- reaching out to students for code review on future changes to their work, and
+- encouraging (requiring) the students to review and discuss others' code already during the project
+
+> (UL) I have entered this version in the application form, just to ensure there *is* something entered, in case we might miss the chance to update the application (formally the application is now complete)
+
 #### What year was your project started?
 
 2008 **(?)**
