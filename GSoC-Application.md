@@ -37,6 +37,8 @@ We will require them to report back regularly (bi-weekly **(?)**), both on actua
 
 We will install a set of guidelines and rules requiring them to report back very regularly with their mentors. Additionally we will encourage them to commit and push their code very often, even in draft state. Continuous peer review and discussion will be required to happen in our Github interface.
 
+**TODO:** These guidelines should possibly be online (at least in a drafted state) for the application. Presumably as a dedicated page on the Wiki, with a reference to it on the project proposals page.
+
 #### How will you get your students involved in your community during GSoC?
 
 As part of the bonding period we will require the students not only to introduce themselves but also to engage in general usage and development discussion. We will make explicit that this will be part of the student's evaluation. Also during the coding period we will require the students to open up the mentioned code review to the developer community *and* to engage in usage and development discussion on the mailing list and the Github issue tracker. The required frequency of communication that is unrelated to the project itself will be lower than in the bonding period but it will still be part of the student's explicit obligations.
