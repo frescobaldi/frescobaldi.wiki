@@ -1,14 +1,12 @@
-**Frescobaldi** is applying as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2017 (GSoC). If we are accepted (by February 27) eligible students may apply to work on a Frescobaldi project between March 20 and April 3, but we strongly recommend to get in touch with us before, by posting on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi).
+**Frescobaldi** is applying as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2017 (GSoC). If we are accepted (by February 27) eligible students may apply to work on a Frescobaldi project between March 20 and April 3, but we strongly recommend to get in touch with us before, by posting on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi) or writing to <info@frescobaldi.org>.
 
 As a student you will work for three months on a specific task within Frescobaldi, with one dedicated mentor assigned to you and of course the user and developer community of both Frescobaldi and [LilyPond](http://lilypond.org) ready to assist you.
 
-See the section *Student Guidelines* below for specific details about our expectations from students.
+See the section [Student Guidelines](#user-content-student-guidelines) below for specific details about our expectations from students.
 
 ## Project Ideas 2017
 
-**NOTE:** At the moment this page is still in **draft mode**. Nothing can be taken as-is.
-
-Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for talking.
+Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for individual suggestions and discussion.
 
 Frescobaldi and its underlying `python-ly` library are written in Python 3, the GUI application being built on PyQt5. Additionally there is the option to work in a web interface context, interacting with SVG elements using JavaScript.
 
@@ -101,8 +99,6 @@ The project should build on a new Add-on infrastructure in Frescobaldi (**Note:*
 Frescobaldi builds an internal tree structure representing the document and uses this
 for many editing operations. We have several wishes how this can be significantly improved.
 
-**TODO:** Add Github link to relevant code to inspect
-
 * The tree structure should be able to als *write* a LilyPond document from scratch.  
   This will make it possible to implement ways to generate LilyPond music.
 * Small changes to the document, i.e. to individual notes, should trigger an update
@@ -110,25 +106,18 @@ for many editing operations. We have several wishes how this can be significantl
 * Make building that tree structure (and other expensive operations, e.g.  
   for syntax highlighting and autocompletion) take place in a background thread.
 
-*Mentor(s):* **NN**
+*Mentor(s):* **NN**, (Wilbert Berendsen)
 
 #### Improve/Extend Export to MusicXML
 
 There is experimental support for exporting scores to MusicXML. So far there is limited coverage that should be extended, and the export should become more robust with regard to unconventionally organized input files. Several strategies can be thought of in that regard.
 
-**TODO:** Add Github link to relevant code to inspect
+*Mentor:* Peter Bjuhr
 
-*Mentor:* **Peter Bjuhr (?)**
+### "Stash" (potentially unmaintained but still interesting project ideas)
 
-#### Improve/Extend Syntax Highlighting
-
-- finish highlighting/parsing html, latex, docbook and build proper
+- finish syntax highlighting/parsing html, latex, docbook and build proper
   lilypond-book support
-
-*Mentor:* **NN**
-
-### "Stash" (ideas to be sorted into the above sections)
-
 - design a PDF format showing the music and including the source files
   so that that could become the preferred format for exchanging music,
   handling files originating from a library intelligently (I.e. depend
@@ -137,9 +126,6 @@ There is experimental support for exporting scores to MusicXML. So far there is 
   sentible place. Saving the document would run LilyPond in publish
   mode and store everything (maybe even the point and click areas!)
   in the PDF file.  
-  *Question:** Is this frontend, backend or "other"?  
-  * Question:** hasn't this partially been added to LilyPond itself recently?
-
 - move snippets over from current QSettings storage to a location on
   disk, make it possible to have a web resource for snippets that can
   be used by Frescobaldi automatically from a remote resource, e.g. a
