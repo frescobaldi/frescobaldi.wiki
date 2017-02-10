@@ -5,3 +5,4 @@
 - [Run Frescobaldi 2 from Git](Run-Frescobaldi-from-git)
   - [Run Frescobaldi 3 from Source / Git](https://github.com/wbsoft/frescobaldi/wiki/Running-Frescobaldi-3-From-Source-Git-(Linux))
 - [Contributor's Guide](Contributor's-Guide)
+- [Google Summer of Code 2017 (preliminary)](https://github.com/wbsoft/frescobaldi/wiki/Google-Summer-of-Code)
