@@ -1,4 +1,4 @@
-**Frescobaldi** is applying as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2017 (GSoC). If we are accepted (by February 27) eligible students may apply to work on a Frescobaldi project between March 20 and April 3, but we strongly recommend to get in touch with us before, by posting on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi) or writing to <info@frescobaldi.org>.
+**Frescobaldi** has been accepted as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2017 (GSoC). If you are a full-time student you may now apply to work on a Frescobaldi project between March 20 and April 3, but we strongly recommend to get in touch with us before, by posting on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi) or writing to <info@frescobaldi.org>.
 
 As a student you will work for three months on a specific task within Frescobaldi, with one dedicated mentor assigned to you and of course the user and developer community of both Frescobaldi and [LilyPond](http://lilypond.org) ready to assist you.
 
