@@ -8,7 +8,7 @@ See the section [Student Guidelines](#user-content-student-guidelines) below for
 
 Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for individual suggestions and discussion.
 
-Frescobaldi and its underlying `python-ly` library are written in Python 3, the GUI application being built on PyQt5. Additionally there is the option to work in a web interface context, interacting with SVG elements using JavaScript.
+Frescobaldi and its underlying `python-ly` library are written in Python 3, the GUI application being built on PyQt5. So these two tools are the basic requirement for *any* project. More specific requirements are listed with each project.
 
 ### New Features / Frontend Improvements
 
@@ -25,7 +25,14 @@ A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows 
       switches to the corresponding score view
       the background
 
-*Mentor:* Urs Liska
+---
+
+* *Difficulty:* medium/hard
+* *Requirements:* 
+    - Creating graphical tools to mark up an image
+    - Understanding point-and-click
+    - Understanding the document tree
+* *Mentor:* Urs Liska
 
 #### Improve MIDI/Sound Support
 
@@ -45,7 +52,13 @@ Frescobaldi. These include:
 * Improve `articulate.ly`, the LilyPond package that improves the performance aspects
   of MIDI output. 
 
-*Mentor:* **Pavel Roskin**
+---
+
+* *Difficulty:* medium
+* *Requirements:*
+    - MIDI/sound technology
+    - interaction with (the different) operating systems' tools
+* *Mentor:* **Pavel Roskin**
 
 #### Add Support for Version Control (Git)
 
@@ -62,7 +75,13 @@ The first task for this project is to review the started `vcs` module and make i
 
 The actual list of features is of course open to negotiation
 
-*Mentors:* (Urs Liska), **NN**
+---
+
+* *Difficulty:* medium
+* *Requirements:*
+    - Understanding of version control
+    - Creativity in understanding/imagining possible workflows
+* *Mentors:* (Urs Liska), **NN**
 
 
 #### Add/Integrate a Score Comparison Viewer
@@ -82,7 +101,13 @@ The idea behind this project is the implementation of a music viewer that doesn'
 
 The project is fairly complex and has many more aspects than could be listed on this page. So if you are interested in this *please* get in touch with us as early as possible to evaluate options and discuss the topics *before* you write an application.
 
-*Mentors:* **NN** (, Urs Liska)
+---
+
+* *Difficulty:* hard
+* *Requirements:*
+    - LilyPond/Scheme
+    - possibly C++ if it's necessary to modify LilyPond itself
+* *Mentors:* **NN** (, Urs Liska)
 
 #### Add a User Interface for (Selected) openLilyLib Tools
 
@@ -90,7 +115,14 @@ The project is fairly complex and has many more aspects than could be listed on 
 
 The project should build on a new Add-on infrastructure in Frescobaldi (**Note:* this is not implemented yet, it's *essential* to check back with us before applying for this project) and add a new tool widget providing access to openLilyLib's functionality: First the package management (installing/updating and making available to LilyPond), then with configuration/editing interfaces for selected packages (e.g. "enabling the edition-engraver and configuring targest", "managing line breaks", "navigating and editing annotations" etc.)
 
-*Mentor:* Urs Liska
+---
+
+* *Difficulty:* medium
+* *Requirements:* 
+    - Critical thinking about designing user interfaces
+    - Understanding of how LilyPond and Scheme interact
+* *Mentor:* Urs Liska
+
 
 ### Backend Improvements
 
@@ -106,13 +138,24 @@ for many editing operations. We have several wishes how this can be significantl
 * Make building that tree structure (and other expensive operations, e.g.  
   for syntax highlighting and autocompletion) take place in a background thread.
 
-*Mentor(s):* **NN**, (Wilbert Berendsen)
+---
+
+* *Difficulty:* hard
+* *Requirements:*
+    - Understanding of trees
+    - XML and related concepts
+* *Mentor(s):* **NN**, (Wilbert Berendsen)
 
 #### Improve/Extend Export to MusicXML
 
 There is experimental support for exporting scores to MusicXML. So far there is limited coverage that should be extended, and the export should become more robust with regard to unconventionally organized input files. Several strategies can be thought of in that regard.
 
-*Mentor:* Peter Bjuhr
+---
+
+* *Difficulty:* easy to hard (depending on the targeted improvements)
+* *Requirements:*
+    - MusicXML
+* *Mentor:* Peter Bjuhr
 
 ### "Stash" (potentially unmaintained but still interesting project ideas)
 
