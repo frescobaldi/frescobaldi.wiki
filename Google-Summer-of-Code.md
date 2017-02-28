@@ -25,7 +25,7 @@ A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows 
       switches to the corresponding score view
       the background
 
----
+*Other Details:*
 
 * *Difficulty:* medium/hard
 * *Requirements:* 
@@ -33,6 +33,8 @@ A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows 
     - Understanding point-and-click
     - Understanding the document tree
 * *Mentor:* Urs Liska
+
+---
 
 #### Improve MIDI/Sound Support
 
@@ -52,13 +54,15 @@ Frescobaldi. These include:
 * Improve `articulate.ly`, the LilyPond package that improves the performance aspects
   of MIDI output. 
 
----
+*Other Details:*
 
 * *Difficulty:* medium
 * *Requirements:*
     - MIDI/sound technology
     - interaction with (the different) operating systems' tools
 * *Mentor:* **Pavel Roskin**
+
+---
 
 #### Add Support for Version Control (Git)
 
@@ -75,7 +79,7 @@ The first task for this project is to review the started `vcs` module and make i
 
 The actual list of features is of course open to negotiation
 
----
+*Other Details:*
 
 * *Difficulty:* medium
 * *Requirements:*
@@ -83,6 +87,7 @@ The actual list of features is of course open to negotiation
     - Creativity in understanding/imagining possible workflows
 * *Mentors:* (Urs Liska), **NN**
 
+---
 
 #### Implement a System to Handle Scores System by System
 
@@ -92,7 +97,7 @@ The idea behind this project is the implementation of a music viewer that doesn'
 
 The project is fairly complex and has many more aspects than could be listed on this page. So if you are interested in this *please* get in touch with us as early as possible to evaluate options and discuss the topics *before* you write an application.
 
----
+*Other Details:*
 
 * *Difficulty:* hard
 * *Requirements:*
@@ -100,13 +105,15 @@ The project is fairly complex and has many more aspects than could be listed on 
     - possibly C++ if it's necessary to modify LilyPond itself
 * *Mentors:* **NN** (, Urs Liska)
 
+---
+
 #### Add a User Interface for (Selected) openLilyLib Tools
 
 [openLilyLIb](https://github.com/openlilylib) is a powerful package infrastructure for extending LilyPond functionality. There is a "snippets" repository but also a number of dedicated packages like [scholarLY](https://github.com/openlilylib/scholarly) (annotating scores), [page-layout](https://github.com/openlilylib/page-layout) (managing alternative line/page breaking) or the [edition-engraver](https://github.com/openlilylib/edition-engraver). More will certainly follow, adding convenient support for e.g. contemporary notation, stylesheet handling and many others.
 
 The project should build on a new Add-on infrastructure in Frescobaldi (**Note:* this is not implemented yet, it's *essential* to check back with us before applying for this project) and add a new tool widget providing access to openLilyLib's functionality: First the package management (installing/updating and making available to LilyPond), then with configuration/editing interfaces for selected packages (e.g. "enabling the edition-engraver and configuring targest", "managing line breaks", "navigating and editing annotations" etc.)
 
----
+*Other Details:*
 
 * *Difficulty:* medium
 * *Requirements:* 
@@ -114,6 +121,7 @@ The project should build on a new Add-on infrastructure in Frescobaldi (**Note:*
     - Understanding of how LilyPond and Scheme interact
 * *Mentor:* Urs Liska
 
+---
 
 ### Backend Improvements
 
@@ -129,7 +137,7 @@ for many editing operations. We have several wishes how this can be significantl
 * Make building that tree structure (and other expensive operations, e.g.  
   for syntax highlighting and autocompletion) take place in a background thread.
 
----
+*Other Details:*
 
 * *Difficulty:* hard
 * *Requirements:*
@@ -137,16 +145,20 @@ for many editing operations. We have several wishes how this can be significantl
     - XML and related concepts
 * *Mentor(s):* **NN**, (Wilbert Berendsen)
 
+---
+
 #### Improve/Extend Export to MusicXML
 
 There is experimental support for exporting scores to MusicXML. So far there is limited coverage that should be extended, and the export should become more robust with regard to unconventionally organized input files. Several strategies can be thought of in that regard.
 
----
+*Other Details:*
 
 * *Difficulty:* easy to hard (depending on the targeted improvements)
 * *Requirements:*
     - MusicXML
 * *Mentor:* Peter Bjuhr
+
+---
 
 ### "Stash" (potentially unmaintained but still interesting project ideas)
 
