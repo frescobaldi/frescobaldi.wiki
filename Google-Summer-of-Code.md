@@ -84,15 +84,6 @@ The actual list of features is of course open to negotiation
 * *Mentors:* (Urs Liska), **NN**
 
 
-#### Add/Integrate a Score Comparison Viewer
-
-A tool providing a visual comparison of a) different scores or b) scores compiled with different LilyPond versions. It is currently under development and can be realized as a standalone tool or as a Python module to be used within applications.
-
-The idea is to complete this tool as a standalone program and as a new tool in Frescobaldi. It may also be used to compare different versions (Git commits) of the same score to indicate the impact of introduced changes.
-
-*Mentor:* Joram Berger
-
-
 #### Implement a System to Handle Scores System by System
 
 One of the issues with working with LilyPond is the compilation time. One way to improve this is *partial compilation* and handle scores system by system instead of page by page. This project is very ambitious because it involves work on Frescobaldi, Frescobaldi's interaction with LilyPond, LilyPond user space programming, and maybe modifying LilyPond itself. But parts of the LilyPond-related work can also be deferred to the LilyPond community.
