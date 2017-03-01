@@ -181,6 +181,35 @@ There is experimental support for exporting scores to MusicXML. So far there is 
 
 ## Student Guidelines
 
+### Before You Apply
+
+If you are interested in participating in GSoC working on a *Frescobaldi* project you have to submit a good
+application through the GSoC web interface. But it is strongly recommended to get in touch with us beforehand.
+We are ready to help you with any questions you may have, but it is part of the program that you do the heavy
+lifting in that stage yourself.
+
+First of all you need a working knowledge of the Frescobaldi program, so you have to install it first,
+preferrably from the Git directory. For this you have to clone both Frescobaldi's Git repository and that
+of [python-ly](https://github.com/wbsoft/python-ly) and then follow the directions for Frescobaldi 3 on http://www.frescobaldi.org/download. In case you experience problems with the Python-Poppler-Qt5 package you
+may have to compile that from [source](https://github.com/wbsoft/python-poppler-qt5) as well.  
+**TODO: Question:** Can development be done (i.e. installed from Git) on Mac as well? I think so, but I'm not
+sure if that needs special indications.
+
+From this working knowledge and the project ideas above you should make up your mind about what functionality
+you're interested to work on. Approaching us with messages indicating a general interest in GSoC participation
+without any signs of specific interest are not too helpful for us.
+
+For a first investigation in how the code is organized you should investigate the
+[README-development](https://github.com/wbsoft/frescobaldi/blob/master/README-development) file, which gives
+quite a lot of information and should get you started, at least to the point where you can ask specific
+questions.
+
+With that in mind you should then write a message to the mailing list or email address stated at the top of this
+page. As said, you are expected to do most of the work independently, even at this stage, but we're always there
+to assist you.
+
+### If You're Accepted
+
 If you are accepted to the program you will have one mentor explicitly assigned to your project. With this mentor you will have to agree upon a communication strategy, be it emails, chatrooms, issue trackers or voice/video chats. Regular communication is absolutely crucial for the success of a GSoC project so you are strictly required to keep talking to your mentor. But keep in mind that your mentor has explicitly taken over the responsibility for your project, and, while he or she isn’t paid for this activity like you are, you are still entitled to get regular attention from them.
 
 In order to get support from your mentor you have to give them a chance to follow your progress and efforts. Therefore it is important to regularly commit your changes to the versioning repository you are working on. Don’t hesitate making unfinished code available because you are afraid of criticism, and don’t suppress questions because you think they might be considered stupid. But ideally your code should at any time be accompanied by compatible testing code. Your mentor may not be able to properly assess your code by only reading it without the opportunity to apply it in a real example.
