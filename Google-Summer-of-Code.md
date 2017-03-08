@@ -189,9 +189,7 @@ We are ready to help you with any questions you may have, but it is part of the 
 lifting in that stage yourself.
 
 First of all you need a working knowledge of the Frescobaldi program, so you have to install it first,
-preferrably from the Git directory. For this you have to clone both Frescobaldi's Git repository and that
-of [python-ly](https://github.com/wbsoft/python-ly) and then follow the directions for Frescobaldi 3 on http://www.frescobaldi.org/download. In case you experience problems with the Python-Poppler-Qt5 package you
-may have to compile that from [source](https://github.com/wbsoft/python-poppler-qt5) as well.  
+preferrably from the Git directory. Please follow the direction on the corresponding [Wiki page](https://github.com/wbsoft/frescobaldi/wiki/Running-Frescobaldi-3-From-Source-Git-%28Linux%29). (An additional source of information may be http://www.frescobaldi.org/download.  
 **TODO: Question:** Can development be done (i.e. installed from Git) on Mac as well? I think so, but I'm not
 sure if that needs special indications.
 
