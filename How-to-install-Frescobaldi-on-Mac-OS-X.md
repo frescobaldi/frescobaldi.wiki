@@ -8,7 +8,7 @@ Please use MacPorts or the [prebuilt application bundles](https://github.com/wbs
 ---
 
 These instructions explain how to install Frescobaldi on Mac OS X using the package managers Homebrew and MacPorts.
-Starting with version 2.17.1 prebuilt application bundles are also provided in the [Releases page](https://github.com/wbsoft/frescobaldi/releases).
+Starting with version 2.17.1, prebuilt application bundles are also provided in the [Releases page](https://github.com/wbsoft/frescobaldi/releases), so these instructions are mostly a matter of historical interest. The prebuilt releases should be completely sufficient for most users.
 
 
 Table of contents
