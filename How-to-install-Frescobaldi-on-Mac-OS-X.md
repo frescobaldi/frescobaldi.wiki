@@ -2,7 +2,7 @@
 
 ---
 
-**IMPORTANT!!!** At the moment Frescobaldi **cannot be installed using Homebrew**, as its formula is unavailable.
+**IMPORTANT!!!** At the moment Frescobaldi **cannot be installed using Homebrew**, as its formula is unavailable (though it's still available in the unofficial tap as described [below](#advanced-topics)).
 Please use MacPorts or the [prebuilt application bundles](https://github.com/wbsoft/frescobaldi/releases) until the issue is solved.
 
 ---
