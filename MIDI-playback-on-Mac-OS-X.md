@@ -4,7 +4,7 @@
 Frescobaldi will play MIDI files, but only by sending the output to a synthesizer.
 If you don’t have a hardware synthesizer, you’ll need a software synthesizer.
 
-The simplest solution is to download and install [SimpleSynth](http://notahat.com/simplesynth/) (despite the warning on the web page, it works perfectly on Mountain Lion).
+The simplest solution is to download and install [SimpleSynth](http://notahat.com/simplesynth/) (despite the warning on the web page, it works perfectly on all versions of Mac OS X up through Sierra).
 
 A more advanced solution is based on FluidSynth.
 It can be installed on Mac OS X via the package managers [Homebrew](http://brew.sh/) and [MacPorts](https://www.macports.org/): if you haven’t already installed any of them, you should choose one of them and install it.
