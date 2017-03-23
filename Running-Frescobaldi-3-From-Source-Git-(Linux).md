@@ -49,7 +49,8 @@ Now it should be possible to invoke Frescobaldi from the command line with
 ```
 python3 ~/git/frescobaldi/frescobaldi/frescobaldi
 ```
-(the first is our (arbitrary) root directory, then there is the repository and finally the entry script).
+(the first "frescobaldi" is our (arbitrary) root directory, then there is the repository itself, and finally
+the entry script).
 
 In order to simplify the invocation you can create a wrapper script somewhere in your search path (in many distributions the place to look for is `~/bin`. If not please consult your distro's reference or community). A file `~/bin/frescobaldi` should have the content
 
