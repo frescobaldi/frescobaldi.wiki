@@ -56,8 +56,10 @@ In order to simplify the invocation you can create a wrapper script somewhere in
 
 ```
 #!/bin/bash
-PYTHONPATH=$PYTHONPATH:/path/to/python-ly python /path/to/frescobaldi/frescobaldi $@
+PYTHONPATH=$PYTHONPATH:/path/to/python-ly python3 /path/to/frescobaldi/frescobaldi $@
 ```
+
+(If this is used for starting Frescobaldi it's not necessary to separately add python-ly to $PYTHONPATH.)
 
 Once this file is executable (run `chmod u+x frescobaldi` in the bin directory) typing
 `frescobaldi` from any working directory should launch Frescobaldi.
