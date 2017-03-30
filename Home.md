@@ -8,4 +8,4 @@
 - [Contributor's Guide](Contributor's-Guide)
   - [Notes on ly.music](https://github.com/wbsoft/frescobaldi/wiki/Notes-about-ly.music)
   - [Creating a dockable panel](https://github.com/wbsoft/frescobaldi/wiki/Create-a-dockable-panel)
-- [Google Summer of Code 2017 (preliminary)](https://github.com/wbsoft/frescobaldi/wiki/Google-Summer-of-Code)
+- [Google Summer of Code 2017](https://github.com/wbsoft/frescobaldi/wiki/Google-Summer-of-Code)
