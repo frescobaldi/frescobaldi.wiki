@@ -68,11 +68,25 @@ Once this file is executable (run `chmod u+x frescobaldi` in the bin directory) 
 
 Different Linux distributions and particularly Desktop Environments have different ways of creating
 desktop shortcuts or menu entries for custom programs (i.e. programs not installed through the native
-package manager). So details are not explained here.
+package manager). However, the most popular desktop environments (such as GNOME, KDE, LxQT and others) follow the [Freedesktop spec](https://standards.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html), a standard which defines a `.desktop` file which works the same in all of them.
 
-However, the file `~/.bashrc` is usually *only* evaluated when starting a terminal, so the environment
-variables set there are not applicable to desktop menus. The consequence of this is that `python-ly` is
-not added to Python's search path. In order to deal with this issue you can investigate which configuration script your Desktop Environment reads upon login. Or you can write the Frescobaldi wrapper script as shown above and simply invoke that from a desktop shortcut.
+**Note**: *As the desktop file will not read the PYTHONPATH environment variable defined in `.bashrc`, the easiest solution is installing python-ly through the package manager (it should be called `python3-ly` in most distributions); or pip (`sudo pip3 install python-ly`), in case you need the latest version.*
+
+Pay attention to replace all the uppercase words in below paths with your real paths.
+First copy `frescobaldi.desktop` file from source directory to the correct path:
+
+    cp /PATH/TO/frescobaldi/frescobaldi.desktop ~/.local/share/applications/
+
+Then edit the Exec key in `~/.local/share/applications/frescobaldi.desktop`:
+
+    Exec=python3 /home/USER/FOLDER/frescobaldi/frescobaldi
+
+The path must be absolute and without any reserved character, such as `~`.
+
+Finally copy the icon file from source directory to the correct path:
+
+    cp /PATH/TO/frescobaldi/frescobaldi_app/icons/frescobaldi.svg ~/.local/share/icons/
+
 
 ## Fix the SIP incompatibility
 
