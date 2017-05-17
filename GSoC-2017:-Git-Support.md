@@ -8,16 +8,25 @@ I can imagine the picture. I didn't find this package on my Atom (Linux).  Could
 
 I made a frame for this wiki below. Then my work is to fill it step by step. Any advice is welcome!
 
-
 ## Intro
- Introduction of this wiki: its purpose and content.
+
+> Introduction of this wiki: its purpose and content.
 
 This wiki introduces the motivation, design and assumed technical solutions of the GSoC project *Adding Git Support*. Related timeline and the student's (Wen Xin) contact information are included. The major purpose of this wiki is to introduce the project *Adding Git Support* to developer community and users to gather possible ideas and advice. It will also work as a record of the roadmap that we may reference and revise in future discussion.
 
 ## Project Purpose
- Aiming to explain why we chose this idea as an GSoC project. 
 
- Introducing how will this project help users.
+> Aiming to explain why we chose this idea as an GSoC project.
+
+> Introducing how will this project help users.
+
+Applying version control for Lilypond files has been discussed in Lilypond community for several years. No matter you are working on yourself or working cooperatively with others, using version control would benefit you. There are detailed reasons in this blogpost [*Why Use Version Control for Engraving Scores?*](http://lilypondblog.org/2014/01/why-use-version-control-for-engraving-scores/).
+
+Frescobaldi is positioned as a Lilypond editor. It is natural to think about bring version control support into Frescobaldi. There has been discussions about which version control system should be supported (Git, Mercurial...), how we should integrate these version systems (shell-out and reparse, integrate a library or write it ourselves), what specific functionalities should be support in Frescobaldi (stage, commit, pull, checkout...).
+
+Finally we agreed on a plan which shell-out Git prints, reparses and displays them in Frescobaldi to help users. We decided on Git because it is the most widely used version control system. After the investigation on Sublime's Git package, we find that shell-out prints from Git's binary executive file is a common solution. Git defines a set of formats of its output result and remains consistent among different distributions. This also gives us the confidence of overcoming the possible adapting problems.
+
+There are a bunch of operations in Git. Only part of them should be integrated into Frescobaldi. We imagine a version control workflow. And based on the workflow we select several functionalities: Users will get hints of which lines are modified, deleted or new added on the sidebar while editing files from a Git initialized root. They can stage, unstage, discard changes partially or totally in Frescobaldi. They will  be able to check a file's three states "HEAD, Index and Working" through several clicks. Basic commit operation will be supported too. With help of this support, users can finish most of their Git operations inside Frescobaldi while the more complicated are left to specialized Git tools.
 
 ## Project Intro
 
