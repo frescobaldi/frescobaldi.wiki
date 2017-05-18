@@ -8,21 +8,20 @@ I can imagine the picture. I didn't find this package on my Atom (Linux).  Could
 
 I made a frame for this wiki below. Then my work is to fill it step by step. Any advice is welcome!
 
-## Intro
 
+## Intro
 > Introduction of this wiki: its purpose and content.
 
 This wiki introduces the motivation, design and assumed technical solutions of the GSoC project *Adding Git Support*. Related timeline and the student's (Wen Xin) contact information are included. The major purpose of this wiki is to introduce the project *Adding Git Support* to developer community and users to gather possible ideas and advice. It will also work as a record of the roadmap that we may reference and revise in future discussion.
 
 ## Project Purpose
+ > Aiming to explain why we chose this idea as an GSoC project.
 
-> Aiming to explain why we chose this idea as an GSoC project.
-
-> Introducing how will this project help users.
+ > Introducing how will this project help users.
 
 Applying version control for Lilypond files has been discussed in Lilypond community for several years. No matter you are working on yourself or working cooperatively with others, using version control would benefit you. There are detailed reasons in this blogpost [*Why Use Version Control for Engraving Scores?*](http://lilypondblog.org/2014/01/why-use-version-control-for-engraving-scores/).
 
-Frescobaldi is positioned as a Lilypond editor. It is natural to think about bringing version control support into Frescobaldi. There has been discussions about which version control system should be supported (Git, Mercurial...), how we should integrate these version systems (shell-out and reparse, integrate a library or write it ourselves), what specific functionalities should be support in Frescobaldi (stage, commit, pull, checkout...).
+Frescobaldi is positioned as a Lilypond editor. It is natural to think about bring version control support into Frescobaldi. There has been discussions about which version control system should be supported (Git, Mercurial...), how we should integrate these version systems (shell-out and reparse, integrate a library or write it ourselves), what specific functionalities should be support in Frescobaldi (stage, commit, pull, checkout...).
 
 Finally we agreed on a plan which shell-out Git prints, reparses and displays them in Frescobaldi to help users. We decided on Git because it is the most widely used version control system. After the investigation on Sublime's Git package, we find that shell-out prints from Git's binary executive file is a common solution. Git defines a set of formats of its output result and remains consistent among different distributions. This also gives us the confidence of overcoming the possible adapting problems.
 
@@ -36,7 +35,28 @@ The GSoC 2017 project *Adding Git Support* is designed based on a Git workflow. 
 
 ### The Git Workflow
 
-The project is based on a git workflow. We should introduce the workflow first.
+> The project is based on a git workflow. We should introduce the workflow first.
+
+According to Git's [*official book*](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics), a file can have three states: committed, modified and staged. They are stored accordingly in the .git directory, working directory(the working tree), and the staging area.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/fres%20%284%29.png)
+
+Around the three states of a file. A work-flow can be constructed by adding operations on them. These operations are considered should be supported in Frescobaldi.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/fres%20%283%29.png)
+
+*unstaged* can be a state of a file which represents the same state of a file as the term *modified*.  But here *unstage* is used to describe the operation of discard the changes that has been staged into a staged file.
+
+Consider a scenario bellow may help you understand the Git work-flow:
+
+A musician opens a LilyPond file (Git initialized) in Frescobaldi which he has been work on it for a while. He writes a few bars of music and changes some scores. The lines he edited are shown clearly in different colors in the gutter. He reviews these edited lines. There are some unsatisfying changes. And some lines are marked as modified because of a few unintentionally added spaces. He clicks at the gutter to call an inline editor out and then discard these changes. Now he is satisfied with the edited file.  With a click in context menu, he stages the whole file. He switches into `staged view` to see what is going to be committed. It seems that modifications and new added lines should be committed separately. The gutter in `staged view` also shows changed lines. He opens the inline editor in `stage view` and do “unstaging” (discarding actually) operations on new added lines. After that there are only modified changes in `staged view`. He engraves the staged code. It looks great in music view. So he commits it. Back to `modified view`, the new added lines are still here. He stages these lines and then commits the new staged file. He finishes his work today with two commits added.
+
+
+
+
+
+
+
 
 ### Specific Features and Technical solutions
 
