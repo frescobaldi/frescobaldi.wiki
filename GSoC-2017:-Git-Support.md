@@ -30,11 +30,17 @@ There are a bunch of operations in Git. Only part of them should be integrated i
 
 ## Project Intro
 
-It is divided into four parts. 
+> It is divided into four parts.
+
+The GSoC 2017 project *Adding Git Support* is designed based on a Git workflow. Through the workflow we extract the required functionalities. Most of these functionalities will appear as new added widgets. We give our design drawings here. Since most of the design drawings are not decided, there are also pictures of other editors which we take as references. Concerns of the possible problems are also included in this section.
 
 ### The Git Workflow
 
 The project is based on a git workflow. We should introduce the workflow first.
+
+### Specific Features and Technical solutions
+
+Specific functionalities I will implement (mostly the same in my proposal). What techniques are needed.
 
 ### The GUI Design
 
@@ -42,16 +48,12 @@ Giving a visual impression of what we will build. It will consist of several dia
 
 I will also provide some pictures of similar functionalities in other editor (Atom, Sublime) for comparing and choosing.
 
-### Specific Features and Technical solutions
-
-Specific functionalities I will implement (mostly the same in my proposal). What techniques are needed.
-
 ### Problems and Concerns
 
 My concerns about the problems I will meet. The problems I'm facing.
 
 ## Time Plan
- 
+
 Nearly the same as the timeline in my proposal. But we should discuss it then.
 
 ## Contact Information
