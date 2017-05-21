@@ -51,37 +51,163 @@ Consider a scenario below may help you understand the Git work-flow:
 
 > A musician opens a LilyPond file (Git initialized) in Frescobaldi which he has been work on it for a while. He writes a few bars of music and changes some scores. The lines he edited are shown clearly in different colors in the gutter. He reviews these edited lines. There are some unsatisfying changes. And some lines are marked as modified because of a few unintentionally added spaces. He clicks at the gutter to call an inline editor out and then discard these changes. Now he is satisfied with the edited file.  With a click in context menu, he stages the whole file. He switches into `staged view` to see what is going to be committed. It seems that modifications and new added lines should be committed separately. The gutter in `staged view` also shows changed lines. He opens the inline editor in `stage view` and do “unstage” (discarding actually) operations on new added lines. After that there are only modified changes in `staged view`. He engraves the staged code. It looks great in music view. So he commits it. Back to `modified view`, the new added lines are still here. He stages these lines and then commits the new staged file. He finishes his work today with two commits added.
 
-
-
-
-
-
-
-
 ### Specific Features and Technical solutions
 
-Specific functionalities I will implement (mostly the same in my proposal). What techniques are needed.
+> Specific functionalities I will implement (mostly the same in my proposal). What techniques are needed.
+
+**Terminology**: HEAD / committed, Index / staged, Working / modified are not decided yet.
+
+Git command module. A module providing the git command interface for other modules. Including the following functionalities.
+- a pure git command function.
+    - cross-platform support
+    - encode-decode support
+    - asynchronous execution support
+- basic git operations
+    - get current branch
+    - get current working file's git status
+    - git diff (working vs Index, working vs HEAD, Index vs HEAD)
+    - git commit
+    - ...
+
+Working view, Index view and HEAD view
+- three views of current file and corresponding music views.
+- optional: HEAD view and Index view will be shown from new created temp files. A caching system to cache LilyPond files and pdfs is considered.
+
+Git info
+- display current file's git status: *untracked*, *unmodified*, *modified*, *staged*, *staged modified*
+- display current branch
+
+Git diff in gutter (Working vs. Index, Working vs. HEAD, Index vs. Working)
+- Working vs. Index, Working vs. HEAD in Working view.
+- Index vs. Working in Index view
+- implement a new widget in sidebar rather than changing the numberarea module
+
+Git diff inline
+- extract the modified and deleted lines from "git diff" output and display them inline in the editor
+
+Git diff inline editor (Working view)
+- users can partially (in line or hunk) stage changes in Working view
+- users can partially (in line or hunk) discard changes in Working view
+- "Ctrl + z" undo operation support
+
+Git diff inline editor (Index view)
+- users can partially (in line or hunk) unstage changes in Working view
+- "Ctrl + z" undo operation support
+
+Git commit
+- provide a pop out window listing the staged files and asking for commit message for commit operation
+- optional: display git diff in a meaningful way
+
 
 ### The GUI Design
 
-Giving a visual impression of what we will build. It will consist of several diagrams of the imagine GUI.
+> Giving a visual impression of what we will build. It will consist of several diagrams of the imagine GUI.
 
-I will also provide some pictures of similar functionalities in other editor (Atom, Sublime) for comparing and choosing.
+> I will also provide some pictures of similar functionalities in other editor (Atom, Sublime) for comparing and choosing.
+
+**Git info**  
+`Master` is the branch we are working on. The file's state is `modified`. Five lines have been modified.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/git-info.png)
+
+**Git diff in gutter**
+I collect three styles for choosing.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/11.jpg)
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/12.jpg)
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/13.jpg)
+
+**Git diff inline editor**
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r2.png)
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r1.jpg)
+
+
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d1.jpg)
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d2.jpg)
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d3.jpg)
+
 
 ### Problems and Concerns
 
-My concerns about the problems I will meet. The problems I'm facing.
+> My concerns about the problems I will meet. The problems I'm facing.
 
 ## Time Plan
 
-Nearly the same as the timeline in my proposal. But we should discuss it then.
+> Nearly the same as the timeline in my proposal. But we should discuss it then.
+
+**May 4 - May 21**
+- Read and tweak the code in *main.py mainwindow.py, layoutcontrol, musicview, vcs, sidebar, widgets*.
+- Understand the structure of Frescobaldi. Learn to integrate a new module gracefully.
+- Collect and discuss the details in implementing plan
+
+**May 21 - May 29** Finalize on a work plan
+
+There must not be any ambiguity relating to implementation details at this point of time
+
+**May 30 - Jun. 11** Implement the "Git command module"
+
+**Jun. 12 - Jun. 13** Test "Git command module" in different platforms.
+
+By this time, it can provide following functions:
+- check whether the working directory is git initialized
+- get current branch
+- get current file's git status (untracked, unmodified, modified, staged, modified staged)
+- get current file's corresponding Index file and HEAD file
+- get diff results of Working vs. Index, Working vs. HEAD, Index vs HEAD
+- execute "git commit" command
+- execute "git stage" command
+
+**Jun. 14 - Jun. 15** Implement "Git info"
+
+**Jun. 16 - Jun. 25** Implement "Git diff in gutter"
+
+**Jun. 26 - Jun. 28** Phase 1 Evaluation
+
+**Jun. 29 - Jun. 30** Buffer time
+
+**Jun. 30 - Jul. 2** Implement the information extraction function of “Git diff inline”
+
+By this time, we can extract new added, deleted, modified lines from "git diff" output. And we can get exactly which word is modified in modified lines.
+
+**Jul. 3 - Jul. 5** Implement "Git diff inline" display
+
+**Jul. 6 - Jul. 16** Implement  "Git diff inline editor (Working view)"
+
+**Jul. 17 - Jul. 23** Implement "Git diff inline editor (Index view)"
+
+By this time, we can call inline editors out in Working view and Index view.
+
+**Jul. 24 - Jul. 26** Phase 2 Evaluation
+
+**Jul. 27 - Jul. 28** Buffer time
+
+**Jul. 29 - Aug. 2** Implement "Git commit"
+
+**Aug. 3 - Aug. 13** Release test version to developers. Test functionalities in different environments.
+
+**Aug. 14 - Aug. 20** Revise the code and bug fixes
+
+**Aug. 21 - Aug. 29 Final Week** Buffer time
 
 ## Contact Information
 
-My name, email, work time.
+> My name, email, work time.
+
+**Student Name** Wen Xin
+
+**Student Email** wx@whensean.com
+
+**Student Location**  Beijing, China GMT/UTC+08:00
 
 ## Related Links
 
-Discussion links in our forum.
+> Discussion links in our forum.
 
-Related issues in this repo's issue track.
+> Related issues in this repo's issue track.
