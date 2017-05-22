@@ -106,17 +106,7 @@ Only colored symbols aside
 
 We intend to implement an inline editor inside Frescobaldi. It divides the changes by hunk of code. When you've called out an inline editor, you are operating directly on a hunk of several lines. For example, in Working view, you can stage or discard a certain hunk.  
 
-There are several different designs for this functionality that we can find on internet.
-
-1  Split the window to show Git diff.
-
-![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r2.png)
-
-2 Pop out a dialog show the previous code here.
-
-![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r1.jpg)
-
-3 My design in the proposal.
+1 My design in the proposal.
 
 It displays a inline editor inside the editing area. In Working view, you will see two buttons on the bottom: `Discard` and `Stage`. You can discard or stage this hunk.
 
@@ -134,21 +124,42 @@ If we deleted original *line 13* and *line 14*. We can check deleted lines throu
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d4.jpg)
 
+There are several different designs for this functionality that we can find on internet.
+
+2  Split the window to show Git diff.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r2.png)
+
+3 Pop out a dialog show the previous code here.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r1.jpg)
+
+
 
 ### Problems and Concerns
 
-> My concerns about the problems I will meet. The problems I'm facing.
+1. For inline editor, I haven't find a feasible way to implement the inline editor exactly as the design I made. Currently I prefer to pop out a dialog, just like what the above picture describes.  
+
+
 
 ## Schedule
 
-**May 4 - May 21**
-- Read and tweak the code in *main.py mainwindow.py, layoutcontrol, musicview, vcs, sidebar, widgets*.
+**May 4 - May 29**
+- Read and tweak the code in *main.py mainwindow.py, layoutcontrol, musicview, vcs, sidebar, widgets*.  
+
+
 - Understand the structure of Frescobaldi. Learn to integrate a new module gracefully.
+
+    >I'm learning Python and Python design pattern.
+
+    >Through working on [PR #941](https://github.com/wbsoft/frescobaldi/pull/941), I've learnt the related code.
+
 - Collect and discuss the details in implementing plan
+    >Still in progress
 
-**May 21 - May 29** Finalize on a work plan
+- Finalize on a work plan
 
-There must not be any ambiguity relating to implementation details at this point of time
+   There must not be any ambiguity relating to implementation details at this point of time
 
 **May 30 - Jun. 11** Implement the "Git command module"
 
@@ -204,3 +215,15 @@ By this time, we can call inline editors out in Working view and Index view.
 **Student Location**  Beijing, China GMT/UTC+08:00
 
 ## Related Links
+
+Discussion thread during application period:
+
+[Interested in contributing to Frescobaldi in GSoC 2017](https://groups.google.com/forum/#!topic/frescobaldi/EOkNL1yHCWo)
+
+Issues in Fresocbaldi's github issue list:
+
+[Issue 102](https://github.com/wbsoft/frescobaldi/issues/102), [Issue 216](https://github.com/wbsoft/frescobaldi/issues/216),  [Issue 938](https://github.com/wbsoft/frescobaldi/issues/938),  [Issue 939](https://github.com/wbsoft/frescobaldi/issues/939), [Issue 940](https://github.com/wbsoft/frescobaldi/issues/940)
+
+Blogs on *Scores of Beauty*
+
+[Why Use Version Control for Engraving Scores?](http://lilypondblog.org/2014/01/why-use-version-control-for-engraving-scores/)
