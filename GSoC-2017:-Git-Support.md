@@ -18,23 +18,26 @@ The GSoC 2017 project *Adding Git Support* is designed based on a Git workflow. 
 
 ### The Git Workflow
 
-According to Git's [*official book*](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics), a file can have three states: committed, modified and staged. They are stored accordingly in the .git directory, working directory(the working tree), and the staging area.
+According to Git's [*official book*](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics), a file can have three states: committed, modified and staged. They are stored accordingly in the .git directory(HEAD), working directory, and the staging area(Index).
 
-![](http://oq5gcgc8d.bkt.gdipper.com/fres%20%284%29.png)
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/file-status.png)
+
+And we name a file's three view `HEAD`, `Index`, `Working`.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/view-name.png)
+
 
 Around the three states of a file. A work-flow can be constructed by adding operations on them. These operations are considered should be supported in Frescobaldi.
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/fres%20%283%29.png)
 
-*`unstaged`* can be a state of a file which represents the same state of a file as the term *modified*.  But here *`unstage`* is used to describe the operation of discard the changes that has been staged into a staged file.
+**Note** `unstaged` can be a state of a file which represents the same state of a file as the term *modified*.  But here `unstage` is used to describe the operation of discarding the changes that has been staged into Index.
 
 Consider a scenario below may help you understand the Git work-flow:
 
-> A musician opens a LilyPond file (Git initialized) in Frescobaldi which he has been work on it for a while. He writes a few bars of music and changes some scores. The lines he edited are shown clearly in different colors in the gutter. He reviews these edited lines. There are some unsatisfying changes. And some lines are marked as modified because of a few unintentionally added spaces. He clicks at the gutter to call an inline editor out and then discard these changes. Now he is satisfied with the edited file.  With a click in context menu, he stages the whole file. He switches into `staged view` to see what is going to be committed. It seems that modifications and new added lines should be committed separately. The gutter in `staged view` also shows changed lines. He opens the inline editor in `stage view` and do “unstage” (discarding actually) operations on new added lines. After that there are only modified changes in `staged view`. He engraves the staged code. It looks great in music view. So he commits it. Back to `modified view`, the new added lines are still here. He stages these lines and then commits the new staged file. He finishes his work today with two commits added.
+A musician opens a LilyPond file (git initialized) in Frescobaldi which he has been work on it for a while. He writes a few bars of music and changes some scores. The lines he edited are shown clearly in different colors in the gutter. He reviews these edited lines. There are some unsatisfying changes. And some lines are marked as modified because of a few unintentionally added spaces. He clicks at the gutter to call an inline editor out and then discard these changes. Now he is satisfied with the edited file.  With a click in context menu, he stages the whole file. He switches into Index view to see what is going to be committed. It seems that modifications and new added lines should be committed separately. The gutter in Index view also shows changed lines. He opens the inline editor in Index view and do “unstaging” (discarding actually) operations on new added lines. After that there are only modified changes in Index view. He engraves the Index code. It looks great in music view. So he commits it. Back to Working view, the new added lines are still here. He stages these lines and then commits the new Index file. He finishes his work today with two commits added.
 
 ### Features and Technical solutions
-
-**Terminology**: HEAD / committed, Index / staged, Working / modified are not decided yet.
 
 Git command module. A module providing the git command interface for other modules. Including the following functionalities.
 - a pure git command function.
@@ -81,7 +84,7 @@ Git commit
 ### The GUI Design
 
 **Git info**  
-11
+
 `Master` is the branch we are working on. The file's state is `modified`. Five lines have been modified.
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/git-info.png)
@@ -138,7 +141,7 @@ There are several different designs for this functionality that we can find on i
 
 ### Problems and Concerns
 
-1. For inline editor, I haven't find a feasible way to implement the inline editor exactly as the design I made. Currently I prefer to pop out a dialog, just like what the above picture describes.  
+1. For the inline editor, I haven't find a feasible way to implement the inline editor exactly as the design I made. Currently I prefer to pop out a dialog, just like what the above picture describes.  
 
 
 
