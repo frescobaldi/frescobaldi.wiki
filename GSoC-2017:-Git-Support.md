@@ -1,23 +1,15 @@
 ## Adding Git Support - Wen Xin
 
-
->*Just an idea:*  
->I don't know which package is responsible for it, but in my Atom installation the Git state of each line is indicated not through some extra object (like a dot or a bar) but by coloring the line numbers. This may be a very elegant and space-saving solution that may even be easier to implement.
-
 I can imagine the picture. I didn't find this package on my Atom (Linux).  Could you please provide me a picture of it?
 
 I made a frame for this wiki below. Then my work is to fill it step by step. Any advice is welcome!
 
 
 ## Intro
-> Introduction of this wiki: its purpose and content.
 
 This wiki introduces the motivation, design and assumed technical solutions of the GSoC project *Adding Git Support*. Related timeline and the student's (Wen Xin) contact information are included. The major purpose of this wiki is to introduce the project *Adding Git Support* to developer community and users to gather possible ideas and advice. It will also work as a record of the roadmap that we may reference and revise in future discussion.
 
 ## Project Purpose
- > Aiming to explain why we chose this idea as an GSoC project.
-
- > Introducing how will this project help users.
 
 Applying version control for Lilypond files has been discussed in Lilypond community for several years. No matter you are working on yourself or working cooperatively with others, using version control would benefit you. There are detailed reasons in this blogpost [*Why Use Version Control for Engraving Scores?*](http://lilypondblog.org/2014/01/why-use-version-control-for-engraving-scores/).
 
@@ -29,13 +21,9 @@ There are a bunch of operations in Git. Only part of them should be integrated i
 
 ## Project Intro
 
-> It is divided into four parts.
-
 The GSoC 2017 project *Adding Git Support* is designed based on a Git workflow. Through the workflow we extract the required functionalities. Most of these functionalities will appear as new added widgets. We give our design drawings here. Since most of the design drawings are not decided, there are also pictures of other editors which we take as references. Concerns of the possible problems are also included in this section.
 
 ### The Git Workflow
-
-> The project is based on a git workflow. We should introduce the workflow first.
 
 According to Git's [*official book*](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics), a file can have three states: committed, modified and staged. They are stored accordingly in the .git directory, working directory(the working tree), and the staging area.
 
@@ -51,9 +39,7 @@ Consider a scenario below may help you understand the Git work-flow:
 
 > A musician opens a LilyPond file (Git initialized) in Frescobaldi which he has been work on it for a while. He writes a few bars of music and changes some scores. The lines he edited are shown clearly in different colors in the gutter. He reviews these edited lines. There are some unsatisfying changes. And some lines are marked as modified because of a few unintentionally added spaces. He clicks at the gutter to call an inline editor out and then discard these changes. Now he is satisfied with the edited file.  With a click in context menu, he stages the whole file. He switches into `staged view` to see what is going to be committed. It seems that modifications and new added lines should be committed separately. The gutter in `staged view` also shows changed lines. He opens the inline editor in `stage view` and do “unstage” (discarding actually) operations on new added lines. After that there are only modified changes in `staged view`. He engraves the staged code. It looks great in music view. So he commits it. Back to `modified view`, the new added lines are still here. He stages these lines and then commits the new staged file. He finishes his work today with two commits added.
 
-### Specific Features and Technical solutions
-
-> Specific functionalities I will implement (mostly the same in my proposal). What techniques are needed.
+### Features and Technical solutions
 
 **Terminology**: HEAD / committed, Index / staged, Working / modified are not decided yet.
 
@@ -101,46 +87,66 @@ Git commit
 
 ### The GUI Design
 
-> Giving a visual impression of what we will build. It will consist of several diagrams of the imagine GUI.
-
-> I will also provide some pictures of similar functionalities in other editor (Atom, Sublime) for comparing and choosing.
-
 **Git info**  
+11
 `Master` is the branch we are working on. The file's state is `modified`. Five lines have been modified.
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/git-info.png)
 
 **Git diff in gutter**
+
 I collect three styles for choosing.
+
+Indicate a line's Git status through coloring the line number and a colored bar aside.
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/11.jpg)
 
+Only colored bar aside
+
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/12.jpg)
+
+Only colored symbols aside
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/13.jpg)
 
 **Git diff inline editor**
 
+We intend to implement an inline editor inside Frescobaldi. It divides the changes by hunk of code. When you've called out an inline editor, you are operating directly on a hunk of several lines. For example, in Working view, you can stage or discard a certain hunk.  
+
+There are several different designs for this functionality that we can find on internet.
+
+1  Split the window to show Git diff.
+
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r2.png)
+
+2 Pop out a dialog show the previous code here.
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/r1.jpg)
 
+3 My design in the proposal.
 
+It displays a inline editor inside the editing area. In Working view, you will see two buttons on the bottom: `Discard` and `Stage`. You can discard or stage this hunk.
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d1.jpg)
 
+If you select some lines inside the editor. When you click the `Discard` or `Stage` then only the selected lines are discarded or staged.
+
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d2.jpg)
 
+When *line 14* has been changed, it displays the previous code under current code. And it marks the changed part in different color.
+
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d3.jpg)
+
+If we deleted original *line 13* and *line 14*. We can check deleted lines through inline editor.
+
+![](http://oq5gcgc8d.bkt.gdipper.com/GSOC/wiki/d4.jpg)
 
 
 ### Problems and Concerns
 
 > My concerns about the problems I will meet. The problems I'm facing.
 
-## Time Plan
-
-> Nearly the same as the timeline in my proposal. But we should discuss it then.
+## Schedule
 
 **May 4 - May 21**
 - Read and tweak the code in *main.py mainwindow.py, layoutcontrol, musicview, vcs, sidebar, widgets*.
@@ -198,8 +204,6 @@ By this time, we can call inline editors out in Working view and Index view.
 
 ## Contact Information
 
-> My name, email, work time.
-
 **Student Name** Wen Xin
 
 **Student Email** wx@whensean.com
@@ -207,7 +211,3 @@ By this time, we can call inline editors out in Working view and Index view.
 **Student Location**  Beijing, China GMT/UTC+08:00
 
 ## Related Links
-
-> Discussion links in our forum.
-
-> Related issues in this repo's issue track.
