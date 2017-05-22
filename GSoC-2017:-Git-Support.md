@@ -1,10 +1,3 @@
-## Adding Git Support - Wen Xin
-
-I can imagine the picture. I didn't find this package on my Atom (Linux).  Could you please provide me a picture of it?
-
-I made a frame for this wiki below. Then my work is to fill it step by step. Any advice is welcome!
-
-
 ## Intro
 
 This wiki introduces the motivation, design and assumed technical solutions of the GSoC project *Adding Git Support*. Related timeline and the student's (Wen Xin) contact information are included. The major purpose of this wiki is to introduce the project *Adding Git Support* to developer community and users to gather possible ideas and advice. It will also work as a record of the roadmap that we may reference and revise in future discussion.
