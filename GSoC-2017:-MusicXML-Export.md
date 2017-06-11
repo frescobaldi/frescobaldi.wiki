@@ -22,9 +22,14 @@ This project aims to improve the export to MusicXML feature. In order to specify
 + Mapping unsupported features;
 + Understand how Frescobaldi works to implement the desired changes.
 
-##### May 30 - June 30
+##### May 30 - June 10
 + Fixing bugs and errors;
-+ Increasing coverage (implement unsupported features);
++ Increasing coverage : implement \break, \breathe, \partial, \dorian.
+
+##### June 11 - June 24
++ Export \markup to MusicXML.
+
+##### June 25 - June 30
 + Discussion about how to make it smarter.
 
 ##### July 01 - July 31
