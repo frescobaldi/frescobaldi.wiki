@@ -14,7 +14,7 @@ It can be installed on Mac OS X via the package managers [Homebrew](http://brew.
 3. Open Qsynth, click on “Setup...” and set the following options:
    * “MIDI” tab: set “MIDI Driver” to “coremidi”,
    * “Audio” tab: set “Audio Driver” to “coreaudio”, “Buffer Size” to “256” and “Audio Device” to “default”,
-   * “Soundfonts” tab: “Open...” a SoundFont at your choice (e.g. you can download one of those listed in [this page from MuseScore’s manual](http://musescore.org/en/handbook/soundfont)).
+   * “Soundfonts” tab: “Open...” a SoundFont at your choice (e.g. you can download one of those listed in [this page from MuseScore’s manual](http://musescore.org/en/handbook/soundfonts)).
 
 When you want to play a MIDI file from Frescobaldi, you must have SimpleSynth or Qsynth running and you must select the correct MIDI port in Frescobaldi’s settings.
 The correct port is automatically selected if you launch SimpleSynth or Qsynth before Frescobaldi.
