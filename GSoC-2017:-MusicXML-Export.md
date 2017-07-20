@@ -46,21 +46,154 @@ This project aims to improve the export to MusicXML feature. In order to specify
 
 ## Results
 
+To give a better visualization, the implemented features will be exemplified with a LilyPond test code, the Frescobaldi rendered preview and a screenshot of the result obtained by importing the generated MusicXML in the MuseScore 2 software.
+
 The implemented features are listed below:
 
 + [#97](https://github.com/wbsoft/python-ly/pull/97) \break support: \break is a LilyPond command that allows to manually force a line break.
 
+LyliPond code:
+```
+\relative c'' {
+  c4 c c c | \break
+  c4 c c c |
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_muse.png]]
+
 + [#100](https://github.com/wbsoft/python-ly/pull/100) \dorian support: LilyPond allows to specify the mode as \major and \minor, regarding to the key signature pitch. Is also possible to specify *church modes* by using the following commands: \ionian, \dorian, \phrygian, \lydian, \mixolydian, \aeolian, and \locrian. Only \dorian command is implemented, but the same logic can be extended to other modes.
+
+LyliPond code:
+```
+\version "2.18.2"
+
+\score {
+  \relative c' {
+  \key d \major
+  a b c d |
+
+  \key d \dorian
+  a b c d
+  }
+  \layout {}
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_muse.png]]
 
 + [#101](https://github.com/wbsoft/python-ly/pull/101) \breathe support: \breathe is a command used to insert a breath mark.
 
+LyliPond code:
+```
+\version "2.18.2"
+
+\score {
+  { f2. \breathe g4 }
+  \layout {}
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_muse.png]]
+
 + [#103](https://github.com/wbsoft/python-ly/pull/103) \markup support: LilyPond allows using markup syntax to typeset text.
+
+LyliPond code:
+```
+\version "2.18.2"
+
+\score {
+  \relative {
+    a'1-\markup intenso |
+    a1-\markup intenso |
+    a2^\markup { poco più forte  }
+  }
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_muse.png]]
 
 + [#104](https://github.com/wbsoft/python-ly/pull/104) \mark support: To add a rehearsal mark in LilyPond \mark command is used. The mark is incremented automatically if you use \mark \default (skipping the letter 'I'), but you can also use an integer argument to set the mark manually.
 
+LyliPond code:
+```
+\version "2.18.2"
+
+\score {
+  \relative c' {
+    c1 \mark \default |
+    d1 \mark #8 |
+    c1 \mark \default |
+    d1 \mark #25 |
+    c1 \mark \default |
+    d1 \mark #50 |
+    c1 \mark \default |
+  }
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_muse.png]]
+
 + [#108](https://github.com/wbsoft/python-ly/pull/108) \compressFullBarRests support: This command allows writing full-measure rests.
+
+LyliPond code:
+```
+\version "2.18.2"
+
+\score {
+  {
+  \compressFullBarRests
+  R1*6 |
+  R1*4 |
+  b2^"Tutti" b4 a4
+  }
+  \layout {}
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_muse.png]]
 
 + [#109](https://github.com/wbsoft/python-ly/pull/109) Improve Mediator.scale_rest(): A proposed solution for [#107](https://github.com/wbsoft/python-ly/issues/107).
 
 + [#111](https://github.com/wbsoft/python-ly/pull/111) Stem direction support: Specifying the direction of the note stems is possible through the commands \stemUp, \stemDown and \stemNeutral.
+
+LyliPond code:
+```
+\version "2.18.2"
+
+\score {
+  { 
+    \stemUp g4
+    f4
+    \stemDown g4
+    f4 |
+    \stemNeutral g4
+    f4
+  }
+  \layout {}
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_muse.png]]
 
