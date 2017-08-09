@@ -46,7 +46,10 @@ This project aims to improve the export to MusicXML feature. In order to specify
 
 ## Results
 
-To give a better visualization, the implemented features will be exemplified with a LilyPond test code, the Frescobaldi rendered preview and a screenshot of the result obtained by importing the generated MusicXML in the MuseScore 2 software.
+All Issues and Pull Requests related to this project can be accessed by the following link:
+(https://github.com/wbsoft/python-ly/issues?utf8=%E2%9C%93&q=label%3Agsoc-2017%20)
+
+To give a better visualization, the implemented features will be exemplified with a LilyPond test code, the Frescobaldi rendered preview and a screenshot of the result obtained by importing the generated MusicXML in the software MuseScore 2.
 
 The implemented features are listed below:
 
@@ -196,4 +199,29 @@ Resulting sheet:
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_muse.png]]
+
++ [#112](https://github.com/wbsoft/python-ly/pull/112) Fix barcheck need: In LilyPond syntax, a vertical bar `|` is responsible to end the current measure. Although is a good practice, using it is not mandatory. This Pull Request contains the proposed implementation to make the Frescobaldi able to export MusicXML without the help of explicit barchecks.
+
+LyliPond code:
+```
+\version "2.18.2"
+ 
+\score {
+  \relative c'{ 
+    c4 d2 r4 
+    d1
+    f2. d4
+    \time 2/4 c2
+    \time 4/4 c1
+  }
+  \layout {}
+}
+```
+Resulting sheet:
+
+Frescobaldi             |  Musescore
+:-------------------------:|:-------------------------:
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_fresc.PNG]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_muse.PNG]]
+
+
 
