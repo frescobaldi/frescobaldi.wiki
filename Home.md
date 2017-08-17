@@ -11,5 +11,5 @@
 - Google Summer of Code
   - [Introduction 2017](https://github.com/wbsoft/frescobaldi/wiki/Google-Summer-of-Code)
   - [Students/Mentors' Guidelines](https://github.com/wbsoft/frescobaldi/wiki/GSoC-Guidelines)
-  - [Git Support Project](https://github.com/wbsoft/frescobaldi/wiki/GSoC-2017:-Git-Support)
+  - [Git Support Project (original plan)](https://github.com/wbsoft/frescobaldi/wiki/GSoC-2017:-Git-Support-(original-project-plan))
   - [MusicXML Export Project](https://github.com/wbsoft/frescobaldi/wiki/GSoC-2017:-MusicXML-Export)
