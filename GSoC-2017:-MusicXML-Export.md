@@ -1,5 +1,5 @@
 ## Intro
-This wiki introduces the GSoC project Improving MusicXML Export. As the title suggests, this project aims to improve the export to MusicXML feature.
+This wiki introduces the GSoC project **Improving MusicXML Export**, shows the proposed schedule and the obtained results.
 
 ## Motivation
 [MusicXML](http://www.musicxml.com/) is a XML-based format adopted for many score writing programs, music OCR and sequencers, making it a viable format to import and export scores through different softwares.
@@ -46,8 +46,8 @@ This project aims to improve the export to MusicXML feature. In order to specify
 
 ## Results
 
-All Issues and Pull Requests related to this project can be accessed by the following link:
-(https://github.com/wbsoft/python-ly/issues?utf8=%E2%9C%93&q=label%3Agsoc-2017%20)
+All Issues and Pull Requests related to this project can be accessed by the following link:                          
+https://github.com/wbsoft/python-ly/issues?utf8=%E2%9C%93&q=label%3Agsoc-2017%20
 
 To give a better visualization, the implemented features will be exemplified with a LilyPond test code, the Frescobaldi rendered preview and a screenshot of the result obtained by importing the generated MusicXML in the software MuseScore 2.
 
