@@ -66,7 +66,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_muse.jpg]]
 
 + [#100](https://github.com/wbsoft/python-ly/pull/100) \dorian support: LilyPond allows to specify the mode as \major and \minor, regarding to the key signature pitch. Is also possible to specify *church modes* by using the following commands: \ionian, \dorian, \phrygian, \lydian, \mixolydian, \aeolian, and \locrian. Only \dorian command is implemented, but the same logic can be extended to other modes.
 
