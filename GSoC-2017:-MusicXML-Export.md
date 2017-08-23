@@ -221,7 +221,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_fresc.PNG]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_muse.PNG]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_muse.png]]
 
 
 
