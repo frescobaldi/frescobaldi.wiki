@@ -66,7 +66,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_muse.jpg]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_muse.jpg]]
 
 + [#100](https://github.com/wbsoft/python-ly/pull/100) \dorian support: LilyPond allows to specify the mode as \major and \minor, regarding to the key signature pitch. Is also possible to specify *church modes* by using the following commands: \ionian, \dorian, \phrygian, \lydian, \mixolydian, \aeolian, and \locrian. Only \dorian command is implemented, but the same logic can be extended to other modes.
 
@@ -89,7 +89,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_muse.jpg]]
 
 + [#101](https://github.com/wbsoft/python-ly/pull/101) \breathe support: \breathe is a command used to insert a breath mark.
 
@@ -106,7 +106,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_muse.jpg]]
 
 + [#103](https://github.com/wbsoft/python-ly/pull/103) \markup support: LilyPond allows using markup syntax to typeset text.
 
@@ -126,7 +126,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_muse.jpg]]
 
 + [#104](https://github.com/wbsoft/python-ly/pull/104) \mark support: To add a rehearsal mark in LilyPond \mark command is used. The mark is incremented automatically if you use \mark \default (skipping the letter 'I'), but you can also use an integer argument to set the mark manually.
 
@@ -150,7 +150,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_muse.jpg]]
 
 + [#108](https://github.com/wbsoft/python-ly/pull/108) \compressFullBarRests support: This command allows writing full-measure rests.
 
@@ -172,7 +172,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_muse.jpg]]
 
 + [#109](https://github.com/wbsoft/python-ly/pull/109) Improve Mediator.scale_rest(): A proposed solution for [#107](https://github.com/wbsoft/python-ly/issues/107).
 
@@ -198,7 +198,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_muse.jpg]]
 
 + [#112](https://github.com/wbsoft/python-ly/pull/112) Fix barcheck need: In LilyPond syntax, a vertical bar `|` is responsible to end the current measure. Although is a good practice, using it is not mandatory. This Pull Request contains the proposed implementation to make the Frescobaldi able to export MusicXML without the help of explicit barchecks.
 
@@ -221,7 +221,7 @@ Resulting sheet:
 
 Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
-[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_fresc.png]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_muse.png]]
+[[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/barcheck_muse.jpg]]
 
 
 
