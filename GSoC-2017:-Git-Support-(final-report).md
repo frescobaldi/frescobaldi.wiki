@@ -8,7 +8,7 @@ Wen Xin (@wenxin-bupt) contributes 195 commits for Frescobaldi during GSoC. You 
 
 ## What you can see now 
 
-The accomplished features of this project bring basic Git diff functionalities into Frescobaldi. You can check all these features by checking out into `rewrite-vcs` branch. 
+The accomplished features of this project bring basic Git diff functionalities into Frescobaldi. To experience these new features, run Frescobaldi from Git (follow this [guide](https://github.com/wbsoft/frescobaldi/wiki/Running-Frescobaldi-3-From-Source-Git-(Linux)), only Linux is supported) and then check out into `rewrite-vcs` branch. 
 
 When editing an already committed file in Frescobaldi, you will find all the added lines are marked by a green "✚" symbol and orange "◆" for modified lines, red "━" for deleted lines. 
 
@@ -27,9 +27,8 @@ The file's git status is displayed in bottom and it gets updated in real time wh
 ## How the code is organized 
 
 ![](http://oq5gcgc8d.bkt.gdipper.com/GSoC/sum/call_structure.png)
-You can click [here](http://oq5gcgc8d.bkt.gdipper.com/GSoC/sum/call_structure.png) to check for the original picture.
 
-This is the call structure of the major related classes. 
+This is the call structure of the major related classes (*click [here](http://oq5gcgc8d.bkt.gdipper.com/GSoC/sum/call_structure.png) to check for the original picture*). The blocks with green background color are implemented during GSoC. 
 
 Functionalities of the new modules
 
@@ -89,9 +88,13 @@ Here are the features listed in original plan. Those marked by **√** have been
     - [ ] provide a pop out window listing the staged files and asking for commit message for commit operation
     - [ ] optional: display git diff in a meaningful way
 
+**Note** 
+
+Wen Xin (@wenxin-bupt) has been in close contact with his mentor Urs Liska (@uliska) about the still unfinished features. Urs Liska (@uliska) is completely fine with it. 
+
 ## Summary and prospect
 
-More than half of the features in original plan have been implemented in GSoC period. On GUI, Git diff in line and the popup diff window have been implemented and tested.  To accomplish this project's original purpose, the rest of features will be implemented after the GSoC's end. Wen Xin (@wenxin-bupt) is willing to continue working on this project until it's able to merge into the master branch.
+More than half of the features in original plan have been implemented in GSoC period. On GUI, Git diff in line and the popup diff window have been implemented and tested. And current work will be merged soon in future. To accomplish this project's original purpose, the rest of features will be implemented after the GSoC's end. Wen Xin (@wenxin-bupt) is willing to continue working on this project.
 
 
 
