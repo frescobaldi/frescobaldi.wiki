@@ -53,7 +53,7 @@ To give a better visualization, the implemented features will be exemplified wit
 
 The implemented features are listed below:
 
-+ [#97](https://github.com/wbsoft/python-ly/pull/97) \break support: \break is a LilyPond command that allows to manually force a line break.
++ [#97](https://github.com/wbsoft/python-ly/pull/97/commits) \break support: \break is a LilyPond command that allows to manually force a line break.
 
 LyliPond code:
 ```
@@ -68,7 +68,7 @@ Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/break_muse.jpg]]
 
-+ [#100](https://github.com/wbsoft/python-ly/pull/100) \dorian support: LilyPond allows to specify the mode as \major and \minor, regarding to the key signature pitch. Is also possible to specify *church modes* by using the following commands: \ionian, \dorian, \phrygian, \lydian, \mixolydian, \aeolian, and \locrian. Only \dorian command is implemented, but the same logic can be extended to other modes.
++ [#100](https://github.com/wbsoft/python-ly/pull/100/commits) \dorian support: LilyPond allows to specify the mode as \major and \minor, regarding to the key signature pitch. Is also possible to specify *church modes* by using the following commands: \ionian, \dorian, \phrygian, \lydian, \mixolydian, \aeolian, and \locrian. Only \dorian command is implemented, but the same logic can be extended to other modes.
 
 LyliPond code:
 ```
@@ -91,7 +91,7 @@ Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/dorian_muse.jpg]]
 
-+ [#101](https://github.com/wbsoft/python-ly/pull/101) \breathe support: \breathe is a command used to insert a breath mark.
++ [#101](https://github.com/wbsoft/python-ly/pull/101/commits) \breathe support: \breathe is a command used to insert a breath mark.
 
 LyliPond code:
 ```
@@ -108,7 +108,7 @@ Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/breathe_muse.jpg]]
 
-+ [#103](https://github.com/wbsoft/python-ly/pull/103) \markup support: LilyPond allows using markup syntax to typeset text.
++ [#103](https://github.com/wbsoft/python-ly/pull/103/commits) \markup support: LilyPond allows using markup syntax to typeset text.
 
 LyliPond code:
 ```
@@ -128,7 +128,7 @@ Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/markup_muse.jpg]]
 
-+ [#104](https://github.com/wbsoft/python-ly/pull/104) \mark support: To add a rehearsal mark in LilyPond \mark command is used. The mark is incremented automatically if you use \mark \default (skipping the letter 'I'), but you can also use an integer argument to set the mark manually.
++ [#104](https://github.com/wbsoft/python-ly/pull/104/commits) \mark support: To add a rehearsal mark in LilyPond \mark command is used. The mark is incremented automatically if you use \mark \default (skipping the letter 'I'), but you can also use an integer argument to set the mark manually.
 
 LyliPond code:
 ```
@@ -152,7 +152,7 @@ Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/mark_muse.jpg]]
 
-+ [#108](https://github.com/wbsoft/python-ly/pull/108) \compressFullBarRests support: This command allows writing full-measure rests.
++ [#108](https://github.com/wbsoft/python-ly/pull/108/commits) \compressFullBarRests support: This command allows writing full-measure rests.
 
 LyliPond code:
 ```
@@ -174,9 +174,9 @@ Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/fullbar_muse.jpg]]
 
-+ [#109](https://github.com/wbsoft/python-ly/pull/109) Improve Mediator.scale_rest(): A proposed solution for [#107](https://github.com/wbsoft/python-ly/issues/107).
++ [#109](https://github.com/wbsoft/python-ly/pull/109/commits) Improve Mediator.scale_rest(): A proposed solution for [#107](https://github.com/wbsoft/python-ly/issues/107).
 
-+ [#111](https://github.com/wbsoft/python-ly/pull/111) Stem direction support: Specifying the direction of the note stems is possible through the commands \stemUp, \stemDown and \stemNeutral.
++ [#111](https://github.com/wbsoft/python-ly/pull/111/commits) Stem direction support: Specifying the direction of the note stems is possible through the commands \stemUp, \stemDown and \stemNeutral.
 
 LyliPond code:
 ```
@@ -200,7 +200,7 @@ Frescobaldi             |  Musescore
 :-------------------------:|:-------------------------:
 [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_fresc.jpg]]  |  [[https://github.com/FelippeRoza/frescobaldi-images/blob/master/stem_muse.jpg]]
 
-+ [#112](https://github.com/wbsoft/python-ly/pull/112) Fix barcheck need: In LilyPond syntax, a vertical bar `|` is responsible to end the current measure. Although is a good practice, using it is not mandatory. This Pull Request contains the proposed implementation to make the Frescobaldi able to export MusicXML without the help of explicit barchecks.
++ [#112](https://github.com/wbsoft/python-ly/pull/112/commits) Fix barcheck need: In LilyPond syntax, a vertical bar `|` is responsible to end the current measure. Although is a good practice, using it is not mandatory. This Pull Request contains the proposed implementation to make the Frescobaldi able to export MusicXML without the help of explicit barchecks.
 
 LyliPond code:
 ```
