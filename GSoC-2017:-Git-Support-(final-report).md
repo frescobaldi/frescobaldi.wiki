@@ -4,7 +4,8 @@ Google Summer of Code (GSoC) is an international annual program held by Google, 
 
 This year (2017),  Frescobaldi participates in it and decides to set ***Add Support for Version Control (Git)*** as one of the topics of the two projects.  ***Wen Xin***(@wenxin-bupt), a student from Beijing University of Posts and Telecommunications(China) is selected to work in full time to implement the features in his proposal.  ***Urs Liska***(@uliska) mentors him during this period. 
 
-Wen Xin (@wenxin-bupt) contributes 195 commits for Frescobaldi during GSoC. You can find the all the commits and most of the discussions of this project in [PR #974 WIP: Rewrite vcs ](https://github.com/wbsoft/frescobaldi/pull/974)
+Wen Xin (@wenxin-bupt) contributes 195 commits for Frescobaldi during GSoC. You can find the all the commits and most of the discussions of this project in [PR #974 WIP: Rewrite vcs ](https://github.com/wbsoft/frescobaldi/pull/974).
+*(Edit by Urs Liska: the concrete state at the time of submission can be seen by the tag [GSoC-2017-Git-submission](https://github.com/wbsoft/frescobaldi/tree/GSoC-2017-Git-submission).*
 
 ## What you can see now 
 
