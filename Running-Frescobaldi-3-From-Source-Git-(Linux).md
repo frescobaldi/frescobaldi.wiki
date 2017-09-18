@@ -10,29 +10,21 @@ Compatibility matrix (choice of desktop should be less critical than distributio
 
 Please let us know about successes or problems on these and other systems as well.
 
-## Python and PyQt
+## Prerequisites: Python, PyQt, Poppler
 
 Frescobaldi 3 runs on Python3 and PyQt 5 exclusively, so these are the fundamental requirements.
 
-Python 3 should be available on any current Linux distribution so this is not explained here. However, PyQt is not regularly installed nowadays. The following steps are required:
+Python 3 should be available on any current Linux distribution so this is not explained here. However, PyQt is not regularly installed nowadays. PDF scores are displayed using the Poppler library with a custom Python binding.
+
+The following command (as root or with `sudo` should install the dependencies:
 
 ```bash
-sudo apt-get install git
-sudo apt-get install python3-pyqt5
-sudo apt-get install python3-pyqt5.qtsvg
+apt install git python3-pyqt5 python3-pyqt5.qtsvg python3-poppler-qt5
 ```
 
 to get the basics going. (The latter is necessary because in PyQt5 the SVG module is not included in the core packages.
 
-## Poppler for the PDF Viewer
-
-PDF scores are displayed using the Poppler library and a custom binding. In general this *should* be installable with
-
-```
-sudo apt-get install python3-poppler-qt5
-```
-
-However, currently there is an incompatibility between this and the packages it binds to. So if you experience any errors that resemble those described in [this issue report](https://github.com/wbsoft/frescobaldi/issues/838) please refer to the section for manual rebuilding this package at the end of this document.
+However, depending on the distribution there may be an incompatibility between Poppler and the packages it binds to. So if you experience any errors that resemble those described in [this issue report](https://github.com/wbsoft/frescobaldi/issues/838) please refer to the section for manually rebuilding this package at the end of this document.
 
 ## Getting the Repositories
 
