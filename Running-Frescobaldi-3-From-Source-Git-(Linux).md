@@ -1,4 +1,14 @@
-Frescobaldi updated the underlying frameworks when switching from version 2 to 3, therefore installation from source has changed as well. This page gives a detailed report of what was necessary to install Frescobaldi 3 on a clean installation of Ubuntu MATE 16.04. Time of writing is October 2016.
+Frescobaldi updated the underlying frameworks when switching from version 2 to 3, therefore installation from source has changed as well. This page gives a detailed report of what should be necessary to install Frescobaldi 3 to run from its Git repository on Linux. Last update: September 2017
+
+Compatibility matrix (choice of desktop should be less critical than distribution and version):
+
+| Distribution | Version    | Desktop  | Comments |
+---------------|------------|----------|----------|
+| Ubuntu       | 16.04      | Mate     | This was the base for initially writing this page, but it is not clear (from recollection) whether the SIP incompatibility section at the bottom of the page is (still?) applicable. Anyway, the python3-poppler-qt packages on Ubuntu are known to not be completely reliable yet. |
+| Debian       | 9/Stretch  | Cinnamon | Should work as described by installing the packages with APT and the two repositories through Git |
+| Debian       | 10/Buster  | LxQt | Should work as described by installing the packages with APT and the two repositories through Git |
+
+Please let us know about successes or problems on these and other systems as well.
 
 ## Python and PyQt
 
