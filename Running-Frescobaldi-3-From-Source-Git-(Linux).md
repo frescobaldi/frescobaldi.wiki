@@ -5,6 +5,7 @@ Compatibility matrix (choice of desktop should be less critical than distributio
 | Distribution | Version    | Desktop  | Comments |
 ---------------|------------|----------|----------|
 | Ubuntu       | 16.04      | Mate     | This was the base for initially writing this page, but it is not clear (from recollection) whether the SIP incompatibility section at the bottom of the page is (still?) applicable. Anyway, the python3-poppler-qt packages on Ubuntu are known to not be completely reliable yet. |
+| Ubuntu       | 17.10      | Mate     | Should work as described by installing the packages with APT and the two repositories through Git |
 | Debian       | 9/Stretch  | Cinnamon | Should work as described by installing the packages with APT and the two repositories through Git |
 | Debian       | 10/Buster  | LxQt | Should work as described by installing the packages with APT and the two repositories through Git |
 
@@ -19,7 +20,7 @@ Python 3 should be available on any current Linux distribution so this is not ex
 The following command (as root or with `sudo` should install the dependencies:
 
 ```bash
-apt install git python3-pyqt5 python3-pyqt5.qtsvg python3-poppler-qt5
+apt install git python3-pyqt5 python3-pyqt5.qtsvg python3-poppler-qt5 python3-pyqt5.qtwebkit
 ```
 
 to get the basics going. (The latter is necessary because in PyQt5 the SVG module is not included in the core packages.
