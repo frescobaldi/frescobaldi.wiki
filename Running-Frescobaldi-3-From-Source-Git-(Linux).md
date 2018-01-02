@@ -73,6 +73,7 @@ The Python interpreter running Frescobaldi has to know where to find the `python
 
 However, if you want to use `python-ly` directly from its Git repository (which we assume you want when you read this page) you have to explicitly tell Python3 where it can find `python-ly`
 
+**TO BE CONTINUED after https://github.com/wbsoft/frescobaldi/pull/1049 has been handled.**
 
 ```
 export PYTHONPATH=/path/to/python-ly:$PYTHONPATH
