@@ -1,6 +1,9 @@
-Frescobaldi updated the underlying frameworks when switching from version 2 to 3, therefore installation from source has changed as well. This page gives a detailed report of what should be necessary to install Frescobaldi 3 to run from its Git repository on Linux. Last update: September 2017
+Frescobaldi updated the underlying frameworks when switching from version 2 to 3, therefore installation from source has changed as well. This page gives a detailed report of what should be necessary to install Frescobaldi 3 to run from its Git repository on Linux.  
+*(Last update: January 2018)*
 
-Compatibility matrix (choice of desktop should be less critical than distribution and version):
+*Note:* “Running from Git” refers to running both the *Frescobaldi* application and the *python-ly* core module from the code in their Github repositories. There are a number of dependencies that can still be installed in different ways, which will be described in detail below.
+
+These instructions are known to work on the following Linux distributions (the choice of desktop should be irrelevant):
 
 | Distribution | Version    | Desktop  | Comments |
 ---------------|------------|----------|----------|
@@ -11,36 +14,65 @@ Compatibility matrix (choice of desktop should be less critical than distributio
 
 Please let us know about successes or problems on these and other systems as well.
 
-## Prerequisites: Python, PyQt, Poppler
+## Dependencies
 
-Frescobaldi 3 runs on Python3 and PyQt 5 exclusively, so these are the fundamental requirements.
+Frescobaldi requires several packages/modules to be present on the machine, which can be installed in several ways: through the distribution's package manager, from PyPi, or directly from source. Below are instructions for all variants.
 
-Python 3 should be available on any current Linux distribution so this is not explained here. However, PyQt is not regularly installed nowadays. PDF scores are displayed using the Poppler library with a custom Python binding.
+*Note:* If your distribution's package repository contains a `frescobaldi` package `>= 3.0` you should be able to install all dependencies at once by installing this package. These will be available for Frescobaldi run from its Git repository too.
 
-The following command (as root or with `sudo` should install the dependencies:
+### Python3
 
-```bash
-apt install git python3-pyqt5 python3-pyqt5.qtsvg python3-poppler-qt5 python3-pyqt5.qtwebkit
-```
+Python3 should be available on any current Linux distribution. If it isn't already installed by default the package `python3` can be installed through the distribution's package manager.
 
-to get the basics going. (The latter is necessary because in PyQt5 the SVG module is not included in the core packages.
+Frescobaldi requires Python3 `>= 3.4`
 
-However, depending on the distribution there may be an incompatibility between Poppler and the packages it binds to. So if you experience any errors that resemble those described in [this issue report](https://github.com/wbsoft/frescobaldi/issues/838) please refer to the section for manually rebuilding this package at the end of this document.
+### PyQt5
 
-## Getting the Repositories
+PyQt5 is the application infrastructure Frescobaldi is built upon, and it has to be installed through the distribution's package manager. The following packages are required:
 
-For running Frescobaldi from source you need both the program itself and the `python-ly` library. So in a directory of your choice (e.g. `~/git/frescobaldi`) clone both with
+* python3-pyqt5 
+* python3-pyqt5.qtsvg
+* python3-pyqt5.qtwebkit
+
+The PyQt version has to be compiled against the installed version of Python, but when using the distribution packages this should never be an issue.
+
+It is possible to install PyQt5 manually by compiling from source, but this is out of scope for this document.
+
+Frescobaldi requires PyQt5 `>= TO-BE-ADDED!`
+
+### Poppler
+
+Generated scores are displayed using the Poppler library with a custom Python binding, which has to be installed too. In many distributions this is available as the package `python3-poppler-qt5` and can be installed as such.
+
+However, in some distributions it may not be available, and it has been reported that some distributions provide incompatible versions (the package has to be compiled exactly against the installed version of PyQt). If you can't find the package or if you experience any errors that resemble those described in [this issue report](https://github.com/wbsoft/frescobaldi/issues/838) please refer to the section for manually rebuilding this package [at the end of this document](#user-content-workaround-building-python-poppler-qt5-from-source).
+
+
+## Getting the Main Code
+
+Running Frescobaldi from source requires two repositories to be downloaded, [Frescobaldi](https://github.com/wbsoft/frescobaldi) and [python-ly](https://github.com/wbsoft/python-ly). The latter can also be installed through the distribution package `python3-ly` or pip, but when "running from source" anyway it is preferable to use the repository directly.
+
+Download both repository to directories of your choice. This can be done by downloading the source package from the [Frescobaldi](https://github.com/wbsoft/frescobaldi/releases) and [python-ly](https://github.com/wbsoft/python-ly/releases) release pages. However, it is preferable to clone the repositories directly with Git (if it is installed). Assuming a base directory `~/git/frescobaldi`
 
 ```
 cd ~/git/frescobaldi
 git clone https://github.com/wbsoft/frescobaldi
 git clone https://github.com/wbsoft/python-ly
 ```
+
+will download everything needed.
+
 ## “Installing” Frescobaldi
+
+Running Frescobaldi from source essentially means invoking Python3, pointing it to the Frescobaldi entry file and providing the right Python environment for it. We strongly recommend to *first* make that work from the command line and *then* integrate it into your desktop's menu mechanism.
 
 ### Command Line Invocation
 
-In order to make the python-ly library known to Frescobaldi (Python) you have to add it to the Python path. For command line usage it is sufficient to append 
+#### python-ly
+
+The Python interpreter running Frescobaldi has to know where to find the `python-ly` module. If this has been installed as a distribution package or through pip you don't have to take care of that yourself. To check if this is the case you can call `python3` in a terminal and enter `import ly` at the Python prompt. If this doesn't trigger an error you are good to go (type `exit()` to leave the Python shell).
+
+However, if you want to use `python-ly` directly from its Git repository (which we assume you want when you read this page) you have to explicitly tell Python3 where it can find `python-ly`
+
 
 ```
 export PYTHONPATH=/path/to/python-ly:$PYTHONPATH
@@ -91,7 +123,7 @@ Finally copy the icon file from source directory to the correct path:
     cp /PATH/TO/frescobaldi/frescobaldi_app/icons/frescobaldi.svg ~/.local/share/icons/
 
 
-## Fix the SIP incompatibility
+## Workaround: Building python-poppler-qt5 From Source
 
 If you experience strange internal errors that prevent using Frescobaldi you may be affected by [this problem](https://github.com/wbsoft/frescobaldi/issues/838). In this case you will currently have to rebuild the Poppler bindings, which is a more involved process:
 
