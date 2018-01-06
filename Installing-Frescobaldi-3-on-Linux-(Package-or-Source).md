@@ -31,9 +31,9 @@ Please let us know about successes or problems on these and other systems as wel
 
 ## Dependencies
 
-Frescobaldi requires several packages/modules to be present on the machine, which can be installed in several ways: through the distribution's package manager, from PyPi, or directly from source. Below are instructions for all variants.
+Frescobaldi requires several packages/modules to be present on the machine, which can be installed in several ways: through the distribution's package manager, from PyPi, or directly from source. As mentioned above we strongly recommend using the distribution's package manager, therefore only this approach is described here.
 
-*Note:* If your distribution's package repository contains a `frescobaldi` package `>= 3.0` you should be able to install all dependencies at once by installing this package. These will be available for Frescobaldi run from its Git repository too.
+*Note:* If your distribution's package repository contains a `frescobaldi` package `>= 3.0` you should be able to install all dependencies at once by installing this package. These will be available for Frescobaldi to run from its Git repository too.
 
 ### PyQt5
 
@@ -63,7 +63,7 @@ However, in some distributions it may not be available, and it has been reported
 
 ## The Main Code Repositories
 
-When running Frescobaldi “froum source” both the [Frescobaldi](https://github.com/wbsoft/frescobaldi) and the [python-ly](https://github.com/wbsoft/python-ly) packages have to be used from their source repositories. python-ly may or may not be present or even installed as the `python3-ly` package on your system but it is advisable to use *both* from their actual code repositories in order to avoid version conflicts.
+When running Frescobaldi “from source” both the [Frescobaldi](https://github.com/wbsoft/frescobaldi) and the [python-ly](https://github.com/wbsoft/python-ly) packages have to be used from their source repositories. python-ly may or may not be present or even installed as the `python3-ly` package on your system but it is advisable to use *both* from their actual code repositories in order to avoid version conflicts.
 
 On the Github project pages the repositories provide links to download as ZIP file or to clone with Git, using both SSH and HTTPS addresses. Save/clone both repositories anywhere to your disk, for this guide we assume a common base directory `$HOME/git`.
 
