@@ -29,6 +29,8 @@ These instructions are known to work on the following Linux distributions (the c
 
 Please let us know about successes or problems on these and other systems as well. Especially there are no clear reports about any distributions *not* based on Ubuntu or Debian yet.
 
+The following explanations are rather verbose to explain some of the pitfalls. Towards the [bottom of this page](https://github.com/wbsoft/frescobaldi/wiki/Installing-Frescobaldi-3-on-Linux-%28Package-or-Source%29/_edit#step-by-step-instructions) there is a condensed set of instructions that has worked on a number of computers and that can be tried out (before or after reading the explanations).
+
 ## Dependencies
 
 Frescobaldi requires several packages/modules to be present on the machine, which can be installed in several ways: through the distribution's package manager, from PyPi, or directly from source. As mentioned above we strongly recommend using the distribution's package manager, therefore only this approach is described here.
@@ -162,6 +164,29 @@ Finally copy the icon file from source directory to the correct path:
 
     cp /PATH/TO/frescobaldi/frescobaldi_app/icons/frescobaldi.svg ~/.local/share/icons/
 
+## Step-by-step Instructions
+
+The following sequence has worked on a number of computers with pristine installations of Ubuntu 17.10, Debian 9/10 and Linux Mint 18.3 (= Ubuntu 16.04). a base directory `$HOME/git` is assumed.
+
+```
+# make sure everything is up-to-date
+sudo apt update && sudo apt upgrade 
+
+# install dependencies
+sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-popller-qt5 git
+
+TO-BE-CONTINUED here:
+
+# clone repositories
+
+# create wrapper script
+# (make sure it is executable and in the search path)
+
+# copy desktop starter files
+
+# check invocation through command line and desktop menu
+
+```
 
 ## Workaround: Building python-poppler-qt5 From Source
 
