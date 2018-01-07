@@ -54,7 +54,7 @@ On Debian-based distributions:
 `sudo apt install python3-poppler-qt5`
 
 Or, in a single step together with the other packages:  
-`sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-popller-qt5`
+`sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-poppler-qt5`
 
 
 However, there have been reports about problems with this package in some distributions. If you can't find the package or if you experience any errors that resemble those described in [this issue report](https://github.com/wbsoft/frescobaldi/issues/838) please refer to the section for manually rebuilding this package [at the end of this document](#user-content-workaround-building-python-poppler-qt5-from-source).
@@ -138,7 +138,7 @@ The following sequence has worked on a number of computers with pristine install
 sudo apt update && sudo apt upgrade
 
 # install dependencies
-sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-popller-qt5 git
+sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-poppler-qt5 git
 
 # ensure Git is available
 sudo apt install git
