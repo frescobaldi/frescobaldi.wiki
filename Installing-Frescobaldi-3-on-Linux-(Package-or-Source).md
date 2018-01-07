@@ -131,7 +131,7 @@ Now Frescobaldi should be present in your applications menu in a range of catego
 
 ## Step-by-step Instructions
 
-The following sequence has worked on a number of computers with pristine installations of Ubuntu 17.10, Debian 9/10 and Linux Mint 18.3 (= Ubuntu 16.04). a base directory `$HOME/git` is assumed. For distributions that don't use `apt` you have to adapt the commands.
+The following sequence has worked on a number of computers with pristine installations of Ubuntu 17.10, Debian 9/10 and Linux Mint 18.3 (= Ubuntu 16.04). A base directory `$HOME/git` is assumed. For distributions that don't use `apt` you have to adapt the commands.
 
 ```
 # make sure everything is up-to-date
@@ -155,6 +155,9 @@ echo "#!/bin/bash" > ~/bin/frescobaldi
 echo "PYTHONPATH=~/git/python-ly:$PYTHONPATH python3 ~/git/frescobaldi/frescobaldi $@" >> ~/bin/frescobaldi
 chmod +x ~/bin/frescobaldi
 
+# check invocation through command line
+frescobaldi
+
 # copy desktop starter files
 cp ~/git/frescobaldi/frescobaldi.desktop ~/.local/share/applications
 cp ~/git/frescobaldi/frescobaldi_app/icons/frescobaldi.svg ~/.local/share/icons
@@ -163,7 +166,7 @@ cp ~/git/frescobaldi/frescobaldi_app/icons/frescobaldi.svg ~/.local/share/icons
 # to Exec=/home/USER/bin/frescobaldi
 # (replace USER with your actual username)
 
-# check invocation through command line and desktop menu
+# check invocation through desktop menu
 
 ```
 
