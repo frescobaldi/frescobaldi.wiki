@@ -27,7 +27,7 @@ The scope of this project is *not* to implement graphical *tweaking*, i.e. fine-
     - Understanding PyQt's menu and signal/slot infrastructure
     - Understanding point-and-click
     - Learning how Frescobaldi's document model interacts with the input files
-* *Mentor:* NN
+* *Mentors:* Peter Bjuhr, Urs Liska
 
 
 #### Enhancing the Manuscript Viewer
