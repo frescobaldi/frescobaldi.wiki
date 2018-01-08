@@ -12,6 +12,24 @@ Frescobaldi and its underlying `python-ly` library are written in Python 3, the 
 
 ### New Features / Frontend Improvements
 
+#### Graphical Editing Features
+
+Although LilyPond is a text based tool and Frescobaldi is and will remain a *text* editor at its core interacting with the score via a pointing device such as a mouse can be very convenient. While it is very practical to *write* LilyPond music, fixing things while proof-reading will become significantly easier with mouse access.
+
+There is substantial potential in Frescobaldi to be exploited through its existing point-and-click functionality. When clicking on a score element Fresocbaldi “knows” its cause in the input file and can position the cursor beside it. From there it is pretty straightforward to have the program actually *edit* the element.
+
+The scope of this project is *not* to implement graphical *tweaking*, i.e. fine-tuning the elements' *positioning* or *shape*, as this does not work with the regular PDF based music viewer and is more complex anyway. What we think of are functions like adding/removing elements (e.g. dynamics, articulations, text elements) or flipping directions and choosing styles (e.g. making a slur dashed). A general feature could be the integration of all the features of the Quick Insert Tool into the Music View's context menu. A slightly more challenging but very useful task is to insert or re-attach *spanners* such as dynamics hairpins or slurs.
+
+*Other Details:*
+
+* *Difficulty:* medium/average
+* *Requirements:*
+    - Understanding PyQt's menu and signal/slot infrastructure
+    - Understanding point-and-click
+    - Learning how Frescobaldi's document model interacts with the input files
+* *Mentor:* NN
+
+
 #### Enhancing the Manuscript Viewer
 
 A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows to see the model from which the music is copied side by side with the engraved score. While already very useful for integrating workflows the tool can be massively extended, some of the desired features being:
