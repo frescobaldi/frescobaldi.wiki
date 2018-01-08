@@ -56,31 +56,23 @@ Manuscript( set)s will be encoded in [MEI](http://music-encoding.org), and a gra
 
 ---
 
-#### Improve MIDI/Sound Support
+#### Improve/Extend Export to MusicXML
 
-Although audio playback is not part of LilyPond's original design and use case it can be an
-important part of a toolchain. We have a lot of enhancements to playback support in mind for
-Frescobaldi. These include:
+There is experimental support for exporting scores to MusicXML. So far
+there is limited coverage that should be extended, and the export should
+become more robust with regard to unconventionally organized input files.
+Several strategies can be thought of in that regard.
 
-* Make sure that sound can be played out-of-the-box. Select the
-  best MIDI player available (TiMidity or FluidSynth) and run it with the
-  arguments to use the best sound server available.
-* Research ways to improve sound quality. If Frescobaldi cannot make some adjustments
-  automatically (e.g. root permissions are needed, TiMidity needs to be
-  recompiled), document those limitations.
-* Provide a user interface to
-  allow choosing between the automatic and the manual MIDI settings.
-* Provide a user interface for managing MIDI players and soundfonts/libraries
-* Improve `articulate.ly`, the LilyPond package that improves the performance aspects
-  of MIDI output.
+In 2017 significant progress in coverage has been made by our GSoC
+student Felippe Roza, but there is still much to be done that could make
+a nice GSoC project.
 
 *Other Details:*
 
-* *Difficulty:* medium
+* *Difficulty:* easy to hard (depending on the targeted improvements)
 * *Requirements:*
-    - MIDI/sound technology
-    - interaction with (the different) operating systems' tools
-* *Mentor:* **Pavel Roskin**
+    - MusicXML
+* *Mentor:* Peter Bjuhr
 
 ---
 
