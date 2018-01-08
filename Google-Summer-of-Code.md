@@ -1,10 +1,10 @@
-**Frescobaldi** has been accepted as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2017 (GSoC). If you are a full-time student you may now apply to work on a Frescobaldi project between March 20 and April 3, but we strongly recommend to get in touch with us before, by posting on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi) or writing to <info@frescobaldi.org>.
+**Frescobaldi** is applying as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2018 (GSoC). We'll keep you informed about our success on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi).
 
-As a student you will work for three months on a specific task within Frescobaldi, with one dedicated mentor assigned to you and of course the user and developer community of both Frescobaldi and [LilyPond](http://lilypond.org) ready to assist you.
+As a student this is a chance for you to work for three months on a specific task within Frescobaldi, with one dedicated mentor assigned to you and of course the user and developer community of both Frescobaldi and [LilyPond](http://lilypond.org) ready to assist you.
 
 See the section [Student Guidelines](#user-content-student-guidelines) below for specific details about our expectations from students.
 
-## Project Ideas 2017
+## Project Ideas 2018
 
 Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for individual suggestions and discussion.
 
@@ -20,18 +20,20 @@ A relatively new feature in Frescobaldi is the *Manuscript Viewer* which allows 
 * Marking up the manuscripts to locate specific measures. This will allow
     * synchronising the manuscript view with the input file and the view of the engraved score
     * displaying variants for a given measure/region
-    * maintaining engravings that match the line/page breaking of the different manuscripts. 
+    * maintaining engravings that match the line/page breaking of the different manuscripts.
       Engraving can be done in the background, so switching the displayed manuscript immediately
       switches to the corresponding score view
       the background
 
+Manuscript( set)s will be encoded in [MEI](http://music-encoding.org), and a graphical tool has to be created to write that encoding. On the other side of things LilyPond has to be talked into providing the data about the layout of the resulting score.
+
 *Other Details:*
 
 * *Difficulty:* medium/hard
-* *Requirements:* 
+* *Requirements:*
     - Creating graphical tools to mark up an image
     - Understanding point-and-click
-    - Understanding the document tree
+    - Scheme knowledge to make LilyPond know about the positions of the measures in the resulting score
 * *Mentor:* Urs Liska
 
 ---
@@ -44,15 +46,15 @@ Frescobaldi. These include:
 
 * Make sure that sound can be played out-of-the-box. Select the
   best MIDI player available (TiMidity or FluidSynth) and run it with the
-  arguments to use the best sound server available. 
+  arguments to use the best sound server available.
 * Research ways to improve sound quality. If Frescobaldi cannot make some adjustments
   automatically (e.g. root permissions are needed, TiMidity needs to be
-  recompiled), document those limitations. 
+  recompiled), document those limitations.
 * Provide a user interface to
   allow choosing between the automatic and the manual MIDI settings.
 * Provide a user interface for managing MIDI players and soundfonts/libraries
 * Improve `articulate.ly`, the LilyPond package that improves the performance aspects
-  of MIDI output. 
+  of MIDI output.
 
 *Other Details:*
 
@@ -61,31 +63,6 @@ Frescobaldi. These include:
     - MIDI/sound technology
     - interaction with (the different) operating systems' tools
 * *Mentor:* **Pavel Roskin**
-
----
-
-#### Add Support for Version Control (Git)
-
-LilyPond projects can benefit extremely from version control, and many power-users rely on managing their projects with Git or other systems. It has for quite some time been on Frescobaldi's wish list to support Git workflows, and initial support has been implemented in the development version (if you run Frescobaldi from its Git repository you'll have a `Git` menu allowing you to choose from which branch Frescobaldi is run).
-
-The first task for this project is to review the started `vcs` module and make it more robust. From this support for using Git for *document* managing has to be added. We'd like to see features like:
-
-* Displaying a diff to visualize current edits (inline or in a separate dialog)
-* Support for basic Git commands (commit/merge/rebase/reset/pull/push)
-* Support for (partial) staging and discarding
-* A `git blame` interface
-* Managing branches
-* Maintaining versions of a PDF to quickly compare
-
-The actual list of features is of course open to negotiation
-
-*Other Details:*
-
-* *Difficulty:* medium
-* *Requirements:*
-    - Understanding of version control
-    - Creativity in understanding/imagining possible workflows
-* *Mentors:* (Urs Liska), **NN**
 
 ---
 
@@ -116,7 +93,7 @@ The project should build on a new Add-on infrastructure in Frescobaldi (**Note:*
 *Other Details:*
 
 * *Difficulty:* medium
-* *Requirements:* 
+* *Requirements:*
     - Critical thinking about designing user interfaces
     - Understanding of how LilyPond and Scheme interact
 * *Mentor:* Urs Liska
