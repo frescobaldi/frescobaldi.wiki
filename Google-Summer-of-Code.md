@@ -134,19 +134,6 @@ for many editing operations. We have several wishes how this can be significantl
 
 ---
 
-#### Improve/Extend Export to MusicXML
-
-There is experimental support for exporting scores to MusicXML. So far there is limited coverage that should be extended, and the export should become more robust with regard to unconventionally organized input files. Several strategies can be thought of in that regard.
-
-*Other Details:*
-
-* *Difficulty:* easy to hard (depending on the targeted improvements)
-* *Requirements:*
-    - MusicXML
-* *Mentor:* Peter Bjuhr
-
----
-
 ### "Stash" (potentially unmaintained but still interesting project ideas)
 
 - finish syntax highlighting/parsing html, latex, docbook and build proper
@@ -165,6 +152,27 @@ There is experimental support for exporting scores to MusicXML. So far there is 
   githup repository, where users can add snippets (requires thinking
   about a structure that promotes quality but also predictability).  
   *Question:* this seems to be too small for a GSoC project
+- Improve MIDI/Sound Support. Although audio playback is not part of
+  LilyPond's original design and use case it can be an important part
+  of a toolchain. We have a lot of enhancements to playback support in
+  mind for Frescobaldi. These include
+  * making sure that sound can be played out-of-the-box. Select the
+  best MIDI player available (TiMidity or FluidSynth) and run it with the
+  arguments to use the best sound server available.
+  * Research ways to improve sound quality. If Frescobaldi cannot make
+    some adjustments automatically (e.g. root permissions are needed,
+    TiMidity needs to be recompiled), document those limitations.
+  * Provide a user interface to allow choosing between the automatic and
+    the manual MIDI settings.
+  * Provide a user interface for managing MIDI players and
+    soundfonts/libraries
+  * Improve `articulate.ly`, the LilyPond package that improves the
+    performance aspects of MIDI output.
+
+
+---
+
+
 
 ## Student Guidelines
 
