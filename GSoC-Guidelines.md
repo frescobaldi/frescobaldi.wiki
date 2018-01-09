@@ -23,27 +23,41 @@ The appropriate places are
 
 * The [lilypond-devel mailing list](https://lists.gnu.org/mailman/listinfo/lilypond-devel)  
   is the main discussion forum for topics related to LilyPond development
-* Depending on the scope of the question the lilypond-user or the 
+* Depending on the scope of the question the lilypond-user or the
   [bug-lilypond](https://lists.gnu.org/mailman/listinfo/bug-lilypond) lists may also be appropriate.
+
+#### “Community Mentors”
+
+For 2018 we create the new inofficial “GSoC role” *Community Mentor*. Community mentors are power users who may or may not be programmers. They do not have to be able to implement the project in question or to review the code, but they are experts in the *use case* of the planned functionality. In a way their role is vaguely similar to that of a “product owner” in agile development.
+
+The Community Mentors' primary task is *communication*. They are are responsible for keeping student and mentor talking, to each other but also to the user and developoer community. They are there to discuss the design of the features, to practically test the intermediate results and to ensure this discussion isn't buried in-between the student and the mentor.
+
+Having Community Mentors is an experiment through which we hope
+
+* to keep communication between student and mentor active
+* to prevent projects to get out of track
+* to ensure the projects are closely related to the needs of the user community
+* to intensify the engagement of the user/developer community with GSoC
+* lower the bar for power users to volunteer as mentors
 
 ## Bonding Period
 
 #### Community Integration
 
-GSoC is about getting students to become familiar with open source development, for which it is crucial 
-to become a member of the user and developer community. The past has shown that this is not possible without 
+GSoC is about getting students to become familiar with open source development, for which it is crucial
+to become a member of the user and developer community. The past has shown that this is not possible without
 regular public communication. So apart from what is said in the previous section we expect the student to do
 the following during the Bonding Period before coding actually starts:
 
 * Write a proper introduction on the project's mailing list (doesn't have to be extremely long but should
   give the audience a good idea about the student and the project).
 * By the end of the bonding period the student should have completed a post on
-  [Scores of Beauty](http://lilypondblog.org) (or another blog) introducing the project. In order to be 
+  [Scores of Beauty](http://lilypondblog.org) (or another blog) introducing the project. In order to be
   successful this does not have to be published by the end of the bonding period. Of course the student
   will get any necessary technical support and stylistical review.
 * Engage in public discussion on the project's mailing list. This can include questions about the student's
   own GSoC project but should definitely include unrelated topics as well, i.e. commenting on other users'
-  questions. It is not necessary to be able to *answer* such questions, engaging in the discussion is 
+  questions. It is not necessary to be able to *answer* such questions, engaging in the discussion is
   sufficient.
 
 The last item can't be evaluated in numbers but we expect to see the activity. The community should have become familiar with reading posts from the student by the end of the bonding period.
