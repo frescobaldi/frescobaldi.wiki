@@ -91,6 +91,7 @@ The project is fairly complex and has many more aspects than could be listed on 
     - LilyPond/Scheme
     - possibly C++ if it's necessary to modify LilyPond itself
 * *Mentors:* **NN** (, Urs Liska)
+* *Community Mentor:* Kieren MacMillan
 
 ---
 
