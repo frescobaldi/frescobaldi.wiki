@@ -1,7 +1,7 @@
 - [Frescobaldi Home Page](http://www.frescobaldi.org)
 - Installation instructions (different OSes and languages)
   - [Installation on Mac OS X via Homebrew or MacPorts](How-to-install-Frescobaldi-on-Mac-OS-X) ([français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X))
-  - [Installation on Linux (General)](installation-on-linux)
+  - [Installation on Linux (General)](Installation-on-Linux-(General))
     - [Frescobaldi 2](Run-Frescobaldi-2-on-Linux)
     - [Frescobaldi 3](Run-Frescobaldi-3-on-Linux)
   - MIDI Playback
