@@ -1,30 +1,52 @@
-Frescobaldi 3 switched its underlying infrastructure from Python 2 to Python 3 and from PyQt4 to PyQt5, so installing it after Frescobaldi 2 basically means installing everything from scratch. This page gives detailed instructions on how to run Frescobaldi either from the distribution packages or “from source”.  
-*(Last update: January 2018)*
-
-## Installing From Distribution Packages
-
-If Frescobaldi 3 is included in the distribution's packages it can be obtained by simply installing the package `frescobaldi` using the distribution's package manager. This is known to be the case for
-
-* Ubuntu 17.10 artful (3.0.0)
-* Debian 9 stretch / 10 buster / sid (3.0.0)
-* (Debian releases 7 and 8 do include Frescobaldi, but in version 2)
-
-
 ## Installing “From Source”
 
-If the `frescobaldi` package of version 3 is *not* included in a distribution Frescobaldi can be “installed from source” as described below. This *should* be a painless process, and actually all Linux users are encouraged to do so because it will allow them to use the latest features and to easily test new features, helping the developers improve the program. “Installing from source” refers to running both the *Frescobaldi* application and the *python-ly* core module from the code in their Github repositories, while dependencies are installed independently.
+If the `frescobaldi` package of version 3 is *not* included in a distribution Frescobaldi can be “installed from source” as described below. This is a painless process if all directions are followed carefully (especially regarding versions), and actually all Linux users are encouraged to do so. It will allow them to use the latest features and to easily test new features, helping the developers improve the program.
 
-The explanations on this page are rather verbose to investigate some of the possible installation pitfalls. Therefore towards the [bottom of this page](https://github.com/wbsoft/frescobaldi/wiki/Installing-Frescobaldi-3-on-Linux-%28Package-or-Source%29/_edit#step-by-step-instructions) there is a condensed set of instructions that has worked on a number of computers and that can be tried out (before or after reading the explanations).
+“Installing from source” refers to
 
-The instructions are known to work on the following Linux distributions (the choice of desktop should actually be irrelevant). Please help us by letting us know about successes or problems on these and especially other systems.
+* running both the *Frescobaldi* application and the *python-ly* core module from the code in their Github repositories
+* installing dependencies from the distribution packages
 
-| Distribution | Version    | Desktop  | Comments |
----------------|------------|----------|----------|
-| Ubuntu       | 16.04      | Mate     | Should work as described. The “SIP incompatibility workaround” at the bottom of this page has originally been written for this version, but it seems it is no longer applicable. |
-| Ubuntu       | 17.10      | Mate     |  |
-| Debian       | 9/Stretch  | Cinnamon |  |
-| Debian       | 10/Buster  | LxQt     |  |
-| Mint         | 18.3       | Cinnamon |  |
+The instructions are known to work on the following Linux distributions. Please help us by letting us know about successes or problems on these and especially other systems.
+
+| Distribution | Version    |
+---------------|------------|
+| Ubuntu       | 16.04 (- 17.04, not tested) |
+| Ubuntu       | 17.10      |
+| Debian       | 9/Stretch  |
+| Debian       | 10/Buster  |
+| Mint         | 18.3       |
+
+
+## Step-by-step Instructions
+
+The following sequence has worked on a number of computers with pristine installations of Ubuntu 17.10, Debian 9/10 and Linux Mint 18.3 (= Ubuntu 16.04). A base directory `$HOME/git` is assumed. For distributions that don't use `apt` you have to adapt the commands, and it can't be guaranteed that the packages have the same names.
+
+More in-depth explanations follow below, also covering the topic of desktop integration.
+
+```
+# make sure everything is up-to-date
+sudo apt update && sudo apt upgrade
+
+# install dependencies
+sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-poppler-qt5 git
+
+# clone repositories
+mkdir ~/git
+cd ~/git
+git clone https://github.com/wbsoft/frescobaldi
+git clone https://github.com/wbsoft/python-ly
+
+# create wrapper script
+# (make sure ~/bin exists and is in the search path (or adapt))
+echo "#!/bin/bash" > ~/bin/frescobaldi
+echo "PYTHONPATH=~/git/python-ly:$PYTHONPATH python3 ~/git/frescobaldi/frescobaldi $@" >> ~/bin/frescobaldi
+chmod +x ~/bin/frescobaldi
+
+# check invocation through command line (from any working directory)
+frescobaldi
+
+```
 
 
 ## Dependencies
@@ -129,46 +151,6 @@ Finally copy the icon file from source directory to the correct path:
 
 Now Frescobaldi should be present in your applications menu in a range of categories (which you can edit in the `.desktop` file if you want.)
 
-## Step-by-step Instructions
-
-The following sequence has worked on a number of computers with pristine installations of Ubuntu 17.10, Debian 9/10 and Linux Mint 18.3 (= Ubuntu 16.04). A base directory `$HOME/git` is assumed. For distributions that don't use `apt` you have to adapt the commands.
-
-```
-# make sure everything is up-to-date
-sudo apt update && sudo apt upgrade
-
-# install dependencies
-sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-poppler-qt5 git
-
-# ensure Git is available
-sudo apt install git
-
-# clone repositories
-mkdir ~/git
-cd ~/git
-git clone https://github.com/wbsoft/frescobaldi.git frescobaldi
-git clone https://github.com/wbsoft/python-ly.git python-ly
-
-# create wrapper script
-# (make sure ~/bin exists and is in the search path (or adapt))
-echo "#!/bin/bash" > ~/bin/frescobaldi
-echo "PYTHONPATH=~/git/python-ly:$PYTHONPATH python3 ~/git/frescobaldi/frescobaldi $@" >> ~/bin/frescobaldi
-chmod +x ~/bin/frescobaldi
-
-# check invocation through command line
-frescobaldi
-
-# copy desktop starter files
-cp ~/git/frescobaldi/frescobaldi.desktop ~/.local/share/applications
-cp ~/git/frescobaldi/frescobaldi_app/icons/frescobaldi.svg ~/.local/share/icons
-
-# edit the "Exec" line in ~/.local/share/applications/frescobaldi.desktop
-# to Exec=/home/USER/bin/frescobaldi
-# (replace USER with your actual username)
-
-# check invocation through desktop menu
-
-```
 
 ## Workaround: Building python-poppler-qt5 From Source
 
