@@ -23,8 +23,8 @@ sudo apt update && sudo apt upgrade
 # install *either* of the following sets of dependencies
 # python2
 sudo apt install python-qt4 python-poppler-qt4
+# python3
 sudo apt install python3-pyqt4 python3-poppler-qt4
-
 
 # clone repositories
 mkdir ~/git
