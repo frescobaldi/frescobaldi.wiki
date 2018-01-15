@@ -32,7 +32,7 @@ cd ~/git
 git clone https://github.com/wbsoft/frescobaldi
 git clone https://github.com/wbsoft/python-ly
 
-# checkout major release 3
+# checkout major release 2
 cd frescobaldi
 git checkout v2.x
 
