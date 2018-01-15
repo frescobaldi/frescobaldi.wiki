@@ -1,45 +1,56 @@
-As Frescobaldi is written in Python (an [interpreted programming language](https://en.wikipedia.org/wiki/Interpreted_language)), you don't need to compile and install it in order to run it. You can just run it from source. This can be useful not only for developers but also for users, who can easily update to a new version or checkout a specific branch to test a new upcoming feature.
+Manual installation of Frescobaldi 2 is only recommended if for some reason Frescobaldi 3 does *not* run on a given distribution. From the Debian line of distributions this is only known for Debian <= 8 (oldstable), Ubuntu < 16.04, Mint < 18, so it should be a rare case. Even on these distributions it should be possible to install Frescobaldi 3 by manually compiling a dependency package.
 
-Install the system dependencies listed in [INSTALL](https://github.com/wbsoft/frescobaldi/blob/master/INSTALL). Git is optional: you can use the Github web interface or install git and work on the command line.
+The following is a short list of commands that should install Frescobaldi 2 below a directory `$HOME/git`. For further explanations and desktop integration please refer to the [Frescobaldi 3 guide](Run-Frescobaldi-3-on-Linux).
 
-You must get the sources of both [python-ly](https://github.com/wbsoft/python-ly) and Frescobaldi, either by donwloading the zip archive through the Github interface or using `git clone`:
+Frescobaldi 2 runs with Python 2 or Python 3, depending on the availability of dependencies in a given distribution. To determine the options run the following commands:
 
-    git clone git@github.com:wbsoft/python-ly.git
-    git clone git@github.com:wbsoft/frescobaldi.git
+```
+# python2 dependencies
+apt-cache policy python-qt4 python-poppler-qt4
 
-Then you must let your system know the paths to these sources. In Linux and Mac you should add these lines in your `~/.bashrc` (replace `/path/to/` with the actual path you chose):
+# python3 dependencies
+apt-cache policy python3-pyqt4 python3-poppler-qt4
 
-    export PYTHONPATH=/path/to/python-ly
-    export PATH=/path/to/frescobaldi:$PATH
+```
 
-Now you can start Frescobaldi from the command line by typing `frescobaldi`.
+If any of these complains about a package that can't be found the option is ruled out on your distribution. If you have chosen a Python version for your installation please only use the appropriate commands from the following listing
 
-Finally, you may want to add this application to the system menu. In Linux desktop environments which follow the Freedesktop standard this can be achieved by copying the desktop file to a proper location, e.g.:
 
-    cp /path/to/frescobaldi/frescobaldi.desktop ~/.local/share/applications/
+```
+# make sure everything is up-to-date
+sudo apt update && sudo apt upgrade
 
-When you want to upgrade you enter frescobaldi source directory and pull the latest changes:
+# install *either* of the following sets of dependencies
+# python2
+sudo apt install python-qt4 python-poppler-qt4
+sudo apt install python3-pyqt4 python3-poppler-qt4
 
-    cd /path/to/frescobaldi
-    git pull
 
-If Frescobaldi refuses to launch after this and complains about the `python-ly` version you
-have to update that as well:
+# clone repositories
+mkdir ~/git
+cd ~/git
+git clone https://github.com/wbsoft/frescobaldi
+git clone https://github.com/wbsoft/python-ly
 
-    cd /path/to/python-ly
-    git pull
+# checkout major release 3
+cd frescobaldi
+git checkout v2.x
 
-If you want to test a new feature, you must checkout the relevant branch, e.g.:
+# create wrapper script
+# (make sure ~/bin exists and is in the search path (or adapt))
+#
+# python2 version
+echo "#!/bin/bash" > ~/bin/frescobaldi
+echo "PYTHONPATH=~/git/python-ly:$PYTHONPATH python ~/git/frescobaldi/frescobaldi $@" >> ~/bin/frescobaldi
+#
+# python3 version
+echo "#!/bin/bash" > ~/bin/frescobaldi
+echo "PYTHONPATH=~/git/python-ly:$PYTHONPATH python3 ~/git/frescobaldi/frescobaldi $@" >> ~/bin/frescobaldi
 
-    cd /path/to/frescobaldi
-    git branch -a
-    git checkout manuscript-viewer
+# make wrapper script executable
+chmod +x ~/bin/frescobaldi
 
-Alternatively you can open the `Git` menu in Frescobaldi (which is only available if you
-run it from the Git repository). This lists all branches that are available locally, and
-you can select one to restart Frescobaldi from that branch.
+# check invocation through command line (from any working directory)
+frescobaldi
 
-If you are a translator, you can see the changes made after running these commands:
-
-    cd frescobaldi_app/po
-    make
+```
