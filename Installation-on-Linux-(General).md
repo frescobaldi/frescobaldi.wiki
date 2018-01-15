@@ -16,6 +16,6 @@ Any information about availability on other distributions is highly welcome!
 
 There is no more development on the “2” major release, and we recommend using Fresocbaldi 3 whenever possible. On all distributions/releases where the dependencies are available (Ubuntu >=16.04, Debian >= 9) running Frescobaldi “from source” is very easy and is actually recommended, even over available package from the distribution repositories. Not only will this give access to the latest state of development, it will also allow you to help us through a simple way of testing new features.
 
-Manual installation of Frescobaldi 3 is described on [this subpage](Run-Frescobaldi-3-on-Linux.html).
+Manual installation of Frescobaldi 3 is described on [this subpage](Run-Frescobaldi-3-on-Linux).
 
-If for any reason you want to install Fresocbaldi 2 manually there also is an [installation guide](Run-Frescobaldi-2-on-Linux.html) available.
+If for any reason you want to install Fresocbaldi 2 manually there also is an [installation guide](Run-Frescobaldi-2-on-Linux) available.
