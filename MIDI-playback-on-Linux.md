@@ -1,69 +1,58 @@
-## Synthesizers
+Frescobaldi MIDI playback requires a MIDI synthesizer. The most used software synthesizers in Linux are [TiMidity] (http://timidity.sourceforge.net/) and [FluidSynth](http://www.fluidsynth.org/). We recommend the latter, as it's actively developed and can be managed via a GUI tool called [Qsynth](https://qsynth.sourceforge.io/).
 
-Install one of the following synthesizers using your preferred package manager:
+Use your package manager to install FluidSynth, Qsynth and some soundfonts to use.
+In Fedora you can use the following command:
 
-- [FluidSynth](http://www.fluidsynth.org/)
-- [TiMidity](http://timidity.sourceforge.net/)
+    sudo dnf install fluidsynth qsynth fluid-soundfont-gm
 
-You'll need also the soundfonts (in Fedora you can install the package `fluid-soundfont-gm`).
-The synth should be run before Frescobaldi.
+There are basically two ways to start the synth:
 
-Example of TiMidity run via the ALSA sequencer interface:
+* Qsynth, a graphical application which you can launch when you need it.
+* a systemd service, installed at user level, which will start every time you log in your desktop environment.
 
-    timidity -iA
+## Qsynth, FluidSynth GUI
 
-Example of FluidSynth run in server mode:
+If you launch Qsynth before launching Frescobaldi, Fresco will automatically set up the right port for the MIDI player output.
 
-    fluidsynth -a pulseaudio -m alsa_seq -i -l -s -p FluidSynth /usr/share/soundfonts/default.sf2
+Open Qsynth Setup:
 
-## Autostart synth
+- *Audio* tab: select the proper audio driver (Pulseaudio, Alsa or Jack). If you use a modern Linux distro, there's a good chance you want to select Pulseaudio.
+- *Soundfonts* tab: click on Open to add a Soundfont file, if not listed already there.
 
-You may want to avoid the command line and start the MIDI synth automatically when you log in. There are at least two options.
+Start Qsynth, then launch Frescobaldi.
 
-### Desktop autostart
 
-Add a .desktop file to `~/.config/autostart`.
-Here's an example of `~/.config/autostart/fluidsynth.desktop` (adjust the Exec value to your needs):
+## systemd FluidSynth service
 
-```
-[Desktop Entry]
-Comment=FluidSynth MIDI Synthesizer
-Exec=fluidsynth -a pulseaudio -m alsa_seq -i -l -s -p FluidSynth -R 0 -C 0 -c 2 -z 512 -r 48000 /usr/share/soundfonts/default.sf2
-GenericName=MIDI Synth
-Icon=system-run
-Name=FluidSynth
-StartupNotify=true
-Terminal=false
-Type=Application
-```
+You may want to start the MIDI synth automatically when you log in your desktop, so you can launch Frescobaldi right away. If your distro is using systemd, you may set up a service file for your user only.
 
-### Systemd service
-
-If your distro is using systemd, you may set up a service file for your user only. This will work **only if you don't have PulseAudio installed** (see [this explanation](http://lists.linuxaudio.org/pipermail/linux-audio-user/2014-October/099439.html)).
-
-Create the file in the proper location:
-
-    mkdir -p ~/.config/systemd/user
-    touch ~/.config/systemd/user/timidity.service
-
-Now edit that file with your favorite editor and add these lines:
+Create the file in your home directory, in this exact location: `~/.config/systemd/user/fluidsynth.service`.
+The file should contain these lines:
 
 ```
 [Unit]
-Description=TiMidity++ Daemon
+Description=FluidSynth launched in server mode
 After=sound.target
 
 [Service]
-ExecStart=/usr/bin/timidity -iA
+ExecStart=fluidsynth -a pulseaudio -m alsa_seq -i -l -s -p FluidSynth /usr/share/soundfonts/default.sf2
 
 [Install]
 WantedBy=default.target
 ```
 
+This command will start fluidsynth as a server process, using pulseaudio as audio driver and a port named FluidSynth.
+You may have to adapt above command to your system.
+
 Start the service and see if it works correctly:
 
-    systemctl --user start timidity.service
+    systemctl --user start fluidsynth.service
 
 Then enable the service to let it start at login:
 
-    systemctl --user enable timidity.service
+    systemctl --user enable fluidsynth.service
+
+You can then stop it or disable it at any time with the following commands:
+
+    systemctl --user stop fluidsynth.service
+    systemctl --user disable fluidsynth.service
