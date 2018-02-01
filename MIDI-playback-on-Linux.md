@@ -35,7 +35,7 @@ Description=FluidSynth launched in server mode
 After=sound.target
 
 [Service]
-ExecStart=fluidsynth -a pulseaudio -m alsa_seq -i -l -s -p FluidSynth /usr/share/soundfonts/default.sf2
+ExecStart=/usr/bin/fluidsynth -a pulseaudio -m alsa_seq -i -l -s -p FluidSynth /usr/share/soundfonts/default.sf2
 
 [Install]
 WantedBy=default.target
