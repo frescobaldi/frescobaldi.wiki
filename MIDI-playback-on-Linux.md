@@ -12,14 +12,11 @@ There are basically two ways to start the synth:
 
 ## Qsynth, FluidSynth GUI
 
-If you launch Qsynth before launching Frescobaldi, Fresco will automatically set up the right port for the MIDI player output.
+Open Qsynth Setup to edit the basic settings:
 
-Open Qsynth Setup:
-
-- *Audio* tab: select the proper audio driver (Pulseaudio, Alsa or Jack). If you use a modern Linux distro, there's a good chance you want to select Pulseaudio.
-- *Soundfonts* tab: click on Open to add a Soundfont file, if not listed already there.
-
-Start Qsynth, then launch Frescobaldi.
+- **MIDI** tab: for *MIDI Client Name ID* choose a fixed name (such as qsynth) instead of pid, so Frescobaldi will always have the right port/name set up in the preferences, even if you start Qsynth afterwards.
+- **Audio** tab: select the proper audio driver (Pulseaudio, Alsa or Jack). If you use a modern Linux distro, there's a good chance you want to select Pulseaudio.
+- **Soundfonts** tab: click on Open to add a Soundfont file, if not listed already.
 
 
 ## systemd FluidSynth service
