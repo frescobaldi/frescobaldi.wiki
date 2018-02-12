@@ -1,10 +1,12 @@
-**Frescobaldi** is applying as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2018 (GSoC). We'll keep you informed about our success on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi).
+Unfortunately **Frescobaldi** has not been accepted as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2018 (GSoC). We'll keep this page as a future reference and keep you informed about any efforts next year on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi).
+
+---
 
 As a student this is a chance for you to work for three months on a specific task within Frescobaldi, with one dedicated mentor assigned to you and of course the user and developer community of both Frescobaldi and [LilyPond](http://lilypond.org) ready to assist you.
 
 See the section [Student Guidelines](#user-content-student-guidelines) below for specific details about our expectations from students.
 
-## Project Ideas 2018
+## Project Ideas
 
 Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for individual suggestions and discussion.
 
