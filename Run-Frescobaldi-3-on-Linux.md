@@ -149,7 +149,7 @@ Finally copy the icon file from source directory to the correct path:
 
     cp ~/git/frescobaldi/frescobaldi_app/icons/frescobaldi.svg ~/.local/share/icons/
 
-Now Frescobaldi should be present in your applications menu in a range of categories (which you can edit in the `.desktop` file if you want.)
+Now Frescobaldi should be present in your applications menu in a range of categories (which you can edit in the `.desktop` file if you want). Note that it may be necessary to log out and in again of your desktop session for this change to take effect.
 
 
 ## Workaround: Building python-poppler-qt5 From Source
