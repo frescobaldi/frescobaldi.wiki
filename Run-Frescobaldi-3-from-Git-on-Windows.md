@@ -1,0 +1,38 @@
+THe easiest way to run Frescobaldi 3 on Windows is to use the installer from the [Releases page](https://github.com/wbsoft/frescobaldi/releases). However, it may be useful to run Frescobaldi directly from its Git repository in order to test the latest unreleased features or to use a custom version started from an alternative Git branch.
+
+This basically works by using a pre-built installation and replacing the actual Python code with that from the repository, which should work as long as the custom version doesn't rely on any Python modules that are not included in the binary release.
+
+The process is described in the last section of [README-development](https://github.com/wbsoft/frescobaldi/blob/master/README-development) and should work as described. At least I could verify it on Windows 7 with using all the default options the various installers presented me.
+
+1. install a recent version of Frescobaldi, using the Frescobaldi.Setup.exe installer form the release
+2. install Git Bash for Windows from http://msysgit.github.com/ (using the default options or change them
+   if you know what you're doing)
+3. open up the Git Bash command prompt (the installer may do that for you)  
+   you will now be in your usual home directory
+4. make a directory where the Fresocbaldi Git repository will be located:  
+   `mkdir dev`  
+   `cd dev`
+5. download the frescobaldi source code from GitHub:  
+   `git clone https://github.com/wbsoft/frescobaldi.git`  
+   (this will create the directory `frescobaldi` *within* `dev`
+6. Copy all files and directories except the `frescobaldi_app` directory from the *installed* Frescobaldi
+   into the Git repository. This can be done using the Windows Exporer or in the Git bash:
+
+```bash   
+   cd frescobaldi   
+   cp /c/Program\ Files/Frescobaldi/*.pyd .
+   cp /c/Program\ Files/Frescobaldi/frescobaldi.exe .
+   cp /c/Program\ Files/Frescobaldi/*.dll .
+   cp /c/Program\ Files/Frescobaldi/library.zip .
+   cp -r /c/Program\ Files/Frescobaldi/iconengines .
+   cp -r /c/Program\ Files/Frescobaldi/imageformats .
+```
+(replace `/c/Program\ Files/Frescobaldi` with the actual path chosen during installation.)
+
+7. Optionally checkout the Git branch you want to run Frescobaldi on:  
+   `git checkout my-custom-branch`
+8. Now start `frescobaldi.exe` from the Git repository rather than the one installed (so you'll probably want to make sure not to use the Program Menu shortcuts created during installation).
+
+---
+
+*Note:* This guide is intended to explain *running* Frescobaldi from the Git repository, it does not give further advice on *developing*, i.e. how to commit and create pull requests etc.
