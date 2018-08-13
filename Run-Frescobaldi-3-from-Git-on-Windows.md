@@ -4,7 +4,7 @@ This basically works by using a pre-built installation and replacing the actual 
 
 The process is described in the last section of [README-development](https://github.com/wbsoft/frescobaldi/blob/master/README-development) and should work as described. At least I could verify it on Windows 7 with using all the default options the various installers presented me.
 
-1. install a recent version of Frescobaldi, using the Frescobaldi.Setup.exe installer form the release
+1. install a recent version of Frescobaldi, using the Frescobaldi.Setup.exe installer from the [Releases page](https://github.com/wbsoft/frescobaldi/releases).
 2. install Git Bash for Windows from http://msysgit.github.com/ (using the default options or change them
    if you know what you're doing)
 3. open up the Git Bash command prompt (the installer may do that for you)  
