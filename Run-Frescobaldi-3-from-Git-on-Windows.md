@@ -1,4 +1,4 @@
-THe easiest way to run Frescobaldi 3 on Windows is to use the installer from the [Releases page](https://github.com/wbsoft/frescobaldi/releases). However, it may be useful to run Frescobaldi directly from its Git repository in order to test the latest unreleased features or to use a custom version started from an alternative Git branch.
+The easiest way to run Frescobaldi 3 on Windows is to use the installer from the [Releases page](https://github.com/wbsoft/frescobaldi/releases). However, it may be useful to run Frescobaldi directly from its Git repository in order to test the latest unreleased features or to use a custom version started from an alternative Git branch.
 
 This basically works by using a pre-built installation and replacing the actual Python code with that from the repository, which should work as long as the custom version doesn't rely on any Python modules that are not included in the binary release.
 
