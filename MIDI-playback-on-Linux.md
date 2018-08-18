@@ -1,4 +1,7 @@
-Frescobaldi MIDI playback requires a MIDI synthesizer. The most used software synthesizers in Linux are [TiMidity](http://timidity.sourceforge.net/) and [FluidSynth](http://www.fluidsynth.org/). We recommend the latter, as it's actively developed and can be managed via a GUI tool called [Qsynth](https://qsynth.sourceforge.io/).
+Frescobaldi MIDI playback requires:
+
+- The [PortMidi library](http://portmedia.sourceforge.net/portmidi/), which you must install manually only if you are running Frescobaldi from source. Package name depends on Linux distribution: it's called `portmidi` in Fedora and `libportmidi0` in Debian/Ubuntu. If you installed Frescobaldi from a repository, you have it installed already.
+- A MIDI synthesizer. The most used software synthesizers in Linux are [TiMidity](http://timidity.sourceforge.net/) and [FluidSynth](http://www.fluidsynth.org/). We recommend the latter, as it's actively developed and can be managed via a GUI tool called [Qsynth](https://qsynth.sourceforge.io/).
 
 Use your package manager to install FluidSynth, Qsynth and some soundfonts to use.
 In Fedora you can use the following command:
