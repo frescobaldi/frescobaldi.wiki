@@ -8,6 +8,8 @@
   - MIDI Playback
     - [MIDI playback on Mac OS X](MIDI-playback-on-Mac-OS-X) ([français](Playback-MIDI-sous-Mac-OS-X), [italiano](Riproduzione-MIDI-in-Mac-OS-X))
     - [MIDI playback on Linux](MIDI-playback-on-Linux)
+  - MIDI Input
+    - [[MIDI input on Linux|MIDI-input-on-Linux]]
 - [Contributor's Guide](Contributor's-Guide)
   - [Notes on ly.music](https://github.com/wbsoft/frescobaldi/wiki/Notes-about-ly.music)
   - [Creating a dockable panel](https://github.com/wbsoft/frescobaldi/wiki/Create-a-dockable-panel)
