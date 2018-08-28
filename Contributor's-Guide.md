@@ -1,7 +1,6 @@
 Frescobaldi's code is laid out very cleanly, which makes it rather easy to
 add new functionality to it.
-But apart from [this README]
-(https://github.com/wbsoft/frescobaldi/blob/master/README-development)
+But apart from [this README](https://github.com/wbsoft/frescobaldi/blob/master/README-development)
 there isn't an in-depth guide how to approach individual tasks.
 
 That's where this community Contributor's Guide is for.
