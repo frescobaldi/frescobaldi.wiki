@@ -2,9 +2,8 @@ MIDI input allows to enter notes conveniently by using a MIDI instrument (usuall
 
 ## ALSA setup
 
-This guide has been tested on a MIDI keyboard connected via USB. It was automatically recognized, as soon as plugged in, without having to install anything.
-In order to hear the sound produced by the keyboard, you have to connect it to a synthesizer. This guide assumes you've already read [[MIDI playback on Linux|MIDI-playback-on-Linux]] and set up a synthesizer.
-We'll use `aconnect` (ALSA sequencer connection manager) to see all the audio input and output devices, find their IDs and connect them. When we first run it, we see:
+This guide has been tested on a MIDI keyboard connected via USB. It was automatically recognized, as soon as plugged in, without having to install anything.\
+In order to hear the sound produced by the keyboard, you have to connect it to a synthesizer. This guide assumes you've already read [[MIDI playback on Linux|MIDI-playback-on-Linux]] and set up a synthesizer. We'll use `aconnect` (ALSA sequencer connection manager) to see all the audio input and output devices, find their IDs and connect them. When we first run it, we see:
 
 ```
 $ aconnect -l
