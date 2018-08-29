@@ -24,9 +24,7 @@ LPK25 is the name of the keyboard and its ID is `20:0`. The synthesizer is FLUID
 
 Now playing the keyboard will produce sounds.
 
-Recommended reading:
-
-- [Ted's Linux MIDI Guide](http://tedfelix.com/linux/linux-midi.html)
+More information on [Ted's Linux MIDI Guide](http://tedfelix.com/linux/linux-midi.html).
 
 ## Frescobaldi setup
 
