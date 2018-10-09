@@ -18,15 +18,15 @@ The process is described in the last section of [README-development](https://git
 6. Copy all files and directories except the `frescobaldi_app` directory from the *installed* Frescobaldi
    into the Git repository. This can be done using the Windows Exporer or in the Git bash:
 
-```bash   
-   cd frescobaldi   
-   cp /c/Program\ Files/Frescobaldi/*.pyd .
-   cp /c/Program\ Files/Frescobaldi/frescobaldi.exe .
-   cp /c/Program\ Files/Frescobaldi/*.dll .
-   cp /c/Program\ Files/Frescobaldi/library.zip .
-   cp -r /c/Program\ Files/Frescobaldi/iconengines .
-   cp -r /c/Program\ Files/Frescobaldi/imageformats .
-   cp -r /c/Program\ Files/Frescobaldi/platforms .
+```bash
+cd frescobaldi   
+cp /c/Program\ Files/Frescobaldi/*.pyd .
+cp /c/Program\ Files/Frescobaldi/frescobaldi.exe .
+cp /c/Program\ Files/Frescobaldi/*.dll .
+cp /c/Program\ Files/Frescobaldi/library.zip .
+cp -r /c/Program\ Files/Frescobaldi/iconengines .
+cp -r /c/Program\ Files/Frescobaldi/imageformats .
+cp -r /c/Program\ Files/Frescobaldi/platforms .
 ```
 (replace `/c/Program\ Files/Frescobaldi` with the actual path chosen during installation.)
 
