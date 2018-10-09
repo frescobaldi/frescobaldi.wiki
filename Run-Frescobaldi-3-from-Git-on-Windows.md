@@ -26,6 +26,7 @@ The process is described in the last section of [README-development](https://git
    cp /c/Program\ Files/Frescobaldi/library.zip .
    cp -r /c/Program\ Files/Frescobaldi/iconengines .
    cp -r /c/Program\ Files/Frescobaldi/imageformats .
+   cp -r /c/Program\ Files/Frescobaldi/platforms .
 ```
 (replace `/c/Program\ Files/Frescobaldi` with the actual path chosen during installation.)
 
