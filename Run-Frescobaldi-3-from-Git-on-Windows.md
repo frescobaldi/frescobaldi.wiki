@@ -23,7 +23,7 @@ cd frescobaldi
 cp /c/Program\ Files/Frescobaldi/*.pyd .
 cp /c/Program\ Files/Frescobaldi/frescobaldi.exe .
 cp /c/Program\ Files/Frescobaldi/*.dll .
-cp /c/Program\ Files/Frescobaldi/library.zip .
+cp /c/Program\ Files/Frescobaldi/python35.zip .
 cp -r /c/Program\ Files/Frescobaldi/iconengines .
 cp -r /c/Program\ Files/Frescobaldi/imageformats .
 cp -r /c/Program\ Files/Frescobaldi/platforms .
