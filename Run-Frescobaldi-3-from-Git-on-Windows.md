@@ -20,15 +20,16 @@ The process is described in the last section of [README-development](https://git
 
 ```bash
 cd frescobaldi   
-cp /c/Program\ Files/Frescobaldi/*.pyd .
-cp /c/Program\ Files/Frescobaldi/frescobaldi.exe .
-cp /c/Program\ Files/Frescobaldi/*.dll .
-cp /c/Program\ Files/Frescobaldi/python35.zip .
-cp -r /c/Program\ Files/Frescobaldi/iconengines .
-cp -r /c/Program\ Files/Frescobaldi/imageformats .
-cp -r /c/Program\ Files/Frescobaldi/platforms .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/*.pyd .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/frescobaldi.exe .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/*.dll .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/python35.zip .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/iconengines .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/imageformats .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/platforms .
+cp /c/Program\ Files\ \(x86\)/Frescobaldi/printsupport .
 ```
-(replace `/c/Program\ Files/Frescobaldi` with the actual path chosen during installation.)
+(replace `/c/Program\ Files\ \(x86\)/Frescobaldi` with the actual path chosen during installation.)
 
 7. Optionally checkout the Git branch you want to run Frescobaldi on:  
    `git checkout my-custom-branch`
