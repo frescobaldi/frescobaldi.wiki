@@ -8,10 +8,11 @@ In Fedora you can use the following command:
 
     sudo dnf install fluidsynth qsynth fluid-soundfont-gm
 
-There are basically two ways to start the synth:
+There are three ways to start the synth (before Frescobaldi):
 
 * Qsynth, a graphical application which you can launch when you need it.
 * a systemd service, installed at user level, which will start every time you log in your desktop environment.
+* a bash script which will launch fluidsynth and then Frescobaldi.
 
 ## Qsynth, FluidSynth GUI
 
@@ -56,3 +57,14 @@ You can then stop it or disable it at any time with the following commands:
 
     systemctl --user stop fluidsynth.service
     systemctl --user disable fluidsynth.service
+
+
+## Bash script
+
+The systemd service is convenient but it will run fluidsynth every time you log in your computer and it will keep it running and consuming some resources even if you are not using Frescobaldi.
+The best solution would be launching fluidsynth only when you start Frescobaldi and then close it. This can be achieved easily with a simple shell script:
+
+```
+#!/usr/bin/env bash
+/usr/bin/fluidsynth -a pulseaudio -m alsa_seq -i -l -s -p FluidSynth /usr/share/soundfonts/default.sf2 && frescobaldi
+```
