@@ -14,7 +14,7 @@
   - [Notes on ly.music](https://github.com/wbsoft/frescobaldi/wiki/Notes-about-ly.music)
   - [Creating a dockable panel](https://github.com/wbsoft/frescobaldi/wiki/Create-a-dockable-panel)
 - Google Summer of Code
-  - [Introduction 2018](https://github.com/wbsoft/frescobaldi/wiki/Google-Summer-of-Code)
+  - [Introduction 2019](https://github.com/wbsoft/frescobaldi/wiki/Google-Summer-of-Code)
   - [Students/Mentors' Guidelines](https://github.com/wbsoft/frescobaldi/wiki/GSoC-Guidelines)
   - Git Support Project
     - [Original plan](https://github.com/wbsoft/frescobaldi/wiki/GSoC-2017:-Git-Support-(original-project-plan))
