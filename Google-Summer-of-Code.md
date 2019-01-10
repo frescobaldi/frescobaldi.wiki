@@ -97,22 +97,6 @@ The project is fairly complex and has many more aspects than could be listed on 
 
 ---
 
-#### Add a User Interface for (Selected) openLilyLib Tools
-
-[openLilyLIb](https://github.com/openlilylib) is a powerful package infrastructure for extending LilyPond functionality. There is a "snippets" repository but also a number of dedicated packages like [scholarLY](https://github.com/openlilylib/scholarly) (annotating scores), [page-layout](https://github.com/openlilylib/page-layout) (managing alternative line/page breaking) or the [edition-engraver](https://github.com/openlilylib/edition-engraver). More will certainly follow, adding convenient support for e.g. contemporary notation, stylesheet handling and many others.
-
-The project should build on a new Add-on infrastructure in Frescobaldi (**Note:* this is not implemented yet, it's *essential* to check back with us before applying for this project) and add a new tool widget providing access to openLilyLib's functionality: First the package management (installing/updating and making available to LilyPond), then with configuration/editing interfaces for selected packages (e.g. "enabling the edition-engraver and configuring targest", "managing line breaks", "navigating and editing annotations" etc.)
-
-*Other Details:*
-
-* *Difficulty:* medium
-* *Requirements:*
-    - Critical thinking about designing user interfaces
-    - Understanding of how LilyPond and Scheme interact
-* *Mentor:* Urs Liska
-
----
-
 ### Backend Improvements
 
 #### Understanding of the Document Tree
