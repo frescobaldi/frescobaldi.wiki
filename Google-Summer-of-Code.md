@@ -1,4 +1,4 @@
-Unfortunately **Frescobaldi** has not been accepted as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2018 (GSoC). We'll keep this page as a future reference and keep you informed about any efforts next year on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi).
+**Frescobaldi** will apply as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2019 (GSoC). Until the mentoring organizations are announced on Feb 26 this page may hypothetically serve as an inspiration for possible project proposals. We'll keep you informed about any new development on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi).
 
 ---
 
