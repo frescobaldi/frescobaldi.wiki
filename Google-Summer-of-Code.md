@@ -1,4 +1,4 @@
-**Frescobaldi** will apply as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2019 (GSoC). Until the mentoring organizations are announced on Feb 26 this page may hypothetically serve as an inspiration for possible project proposals. We'll keep you informed about any new development on our [users' mailing list](https://groups.google.com/forum/#!forum/frescobaldi).
+**Frescobaldi** has applied as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2019 (GSoC). Until the mentoring organizations are announced on Feb 26 this page may hypothetically serve as an inspiration for possible project proposals. We'll keep you informed about any new development on our [users'](https://groups.google.com/forum/#!forum/frescobaldi) and the [LilyPond](https://lists.gnu.org/mailman/listinfo/lilypond-user) mailing lists.
 
 ---
 
@@ -8,11 +8,20 @@ See the section [Student Guidelines](#user-content-student-guidelines) below for
 
 ## Project Ideas
 
-Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for individual suggestions and discussion.
+Below is a list of project ideas that could be done as a GSoC project, but you are free to suggest other development as well. The projects are not laid out in detail to leave room for individual suggestions and discussion. Some more ideas may be found in the [TODO](https://github.com/frescobaldi/frescobaldi/blob/master/TODO) file within the code itself and the [Issue Tracker](https://github.com/frescobaldi/frescobaldi/issues) where especially the [Wish](https://github.com/frescobaldi/frescobaldi/issues?q=is%3Aopen+is%3Aissue+label%3Awish) label may be relevant.  The [Beginner](https://github.com/frescobaldi/frescobaldi/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner) label may be used to find some “warm-up” tasks to familiarize oneself with the code even before actually submitting an application.
 
-Frescobaldi and its underlying `python-ly` library are written in Python 3, the GUI application being built on PyQt5. So these two tools are the basic requirement for *any* project. More specific requirements are listed with each project.
+Frescobaldi and its underlying `python-ly` library are written in Python 3, the GUI application being built on PyQt5. So these two tools are the basic requirement for *any* project. More specific requirements are listed with each project. Note that Frescobaldi can also pre-process the to-be-compiled LilyPond files by modifying them or injecting LilyPond or Scheme functionality, so this is an option too.
 
 ### New Features / Frontend Improvements
+
+#### Extensions
+
+Recently an Extension API has been added to Frescobaldi (merged to `master` but not in a release yet) that provides a convenient and robust interface to add functionality to Frescobaldi that may be very useful but not completely suitable to be merged into the core application. Possible use cases include repertoire-specific edition tools, project management/statistics. More information about the structure of Frescobaldi extensions can be found in the heavily commented sample extensions at <https://github.com/frescobaldi-extensions/>
+
+Creating one comprehensive extension could be a viable approach to a GSoC project, with the following suggestions being strictly just that: *suggestions*:
+
+* Document statistics and an accounting system for billing-by-token
+* Managing [openLilyLib](https://github.com/openlilylib) installation and packages
 
 #### Graphical Editing Features
 
