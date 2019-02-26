@@ -1,4 +1,8 @@
-**Frescobaldi** has applied as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2019 (GSoC). Until the mentoring organizations are announced on Feb 26 this page may hypothetically serve as an inspiration for possible project proposals. We'll keep you informed about any new development on our [users'](https://groups.google.com/forum/#!forum/frescobaldi) and the [LilyPond](https://lists.gnu.org/mailman/listinfo/lilypond-user) mailing lists.
+**Frescobaldi** has applied as a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2019 (GSoC), but unfortunately we have not been selected.
+Nevertheless, [LilyPond](http://lilypond.org) is allowed to participate as part of the
+[GNU Project](https://summerofcode.withgoogle.com/organizations/5326513753292800/), and some of the project
+ideas below might also be eligible to be realized as LilyPond projects. For other project suggestions please visit
+[LilyPond's GSoC page](http://lilypond.org/website/google-summer-of-code.html).
 
 ---
 
