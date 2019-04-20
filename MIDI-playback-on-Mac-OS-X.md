@@ -10,7 +10,8 @@ A more advanced solution is based on FluidSynth.
 It can be installed on Mac OS X via the package managers [Homebrew](http://brew.sh/) and [MacPorts](https://www.macports.org/): if you haven’t already installed any of them, you should choose one of them and install it.
 
 1. Install FluidSynth by entering in the Terminal `brew install fluid-synth` (Homebrew) or `sudo port install fluidsynth` (MacPorts).
-2. Download and install [Qsynth](http://sourceforge.net/projects/qsynth), a GUI for FluidSynth.
+2. Download and install [Qsynth](http://sourceforge.net/projects/qsynth), a GUI for FluidSynth.**
+**note that as of April 20, 2019, a 64-bit version of Qsynth is available through MacPorts.
 3. Open Qsynth, click on “Setup...” and set the following options:
    * “MIDI” tab: set “MIDI Driver” to “coremidi”,
    * “Audio” tab: set “Audio Driver” to “coreaudio”, “Buffer Size” to “256” and “Audio Device” to “default”,
