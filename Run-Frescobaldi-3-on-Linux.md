@@ -13,6 +13,7 @@ The instructions are known to work on the following Linux distributions. Please 
 ---------------|------------|
 | Ubuntu       | 16.04 (- 17.04, not tested) |
 | Ubuntu       | 17.10      |
+| Ubuntu       | 18.04      |
 | Debian       | 9/Stretch  |
 | Debian       | 10/Buster  |
 | Mint         | 18.3       |
