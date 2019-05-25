@@ -1,9 +1,14 @@
+**WARNING!!** Most of the information on this page is wrong. You can install Frescobaldi with `brew cask install frescobaldi`. It doesn't put fresco in your PATH, it just ends up in the Applications folder. Enjoy.
+
+
 [[English](How-to-install-Frescobaldi-on-Mac-OS-X), [français](Comment-installer-Frescobaldi-sous-Mac-OS-X), [italiano](Come-installare-Frescobaldi-in-Mac-OS-X)]
 
 ---
 
 **IMPORTANT!!!** At the moment Frescobaldi **cannot be installed using Homebrew**, as its formula is unavailable (though it's still available in the unofficial tap as described [below](#advanced-topics)).
 Please use MacPorts or the [prebuilt application bundles](https://github.com/wbsoft/frescobaldi/releases) until the issue is solved.
+
+
 
 ---
 
