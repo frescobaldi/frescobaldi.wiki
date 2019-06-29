@@ -44,11 +44,12 @@ WantedBy=default.target
 This command will start fluidsynth as a server process, using pulseaudio as audio driver and a port named FluidSynth.
 You may have to adapt above command to your system.
 
-Start the service and see if it works correctly:
+Let systemd find the new unit file and start the service:
 
+    systemctl --user daemon-reload
     systemctl --user start fluidsynth.service
 
-Then enable the service to let it start at login:
+If it works correctly, you can enable the service to let it start at login:
 
     systemctl --user enable fluidsynth.service
 
