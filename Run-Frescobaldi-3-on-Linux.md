@@ -6,6 +6,7 @@ If the `frescobaldi` package of version 3 is *not* included in a distribution Fr
 
 * running both the *Frescobaldi* application and the *python-ly* core module from the code in their Github repositories
 * installing dependencies from the distribution packages
+* There is (usually) no compilation involved
 
 The instructions are known to work on the following Linux distributions. Please help us by letting us know about successes or problems on these and especially other systems.
 
