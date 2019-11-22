@@ -32,7 +32,7 @@ More in-depth explanations follow below, also covering the topic of desktop inte
 sudo apt update && sudo apt upgrade
 
 # install dependencies
-sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit python3-poppler-qt5 git
+sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebengine python3-poppler-qt5 git
 
 # clone repositories
 mkdir ~/git
