@@ -18,7 +18,7 @@ The instructions are known to work on the following Linux distributions. Please 
 | Debian       | 9/Stretch  |
 | Debian       | 10/Buster  |
 | Mint         | 18.3       |
-| Mint         | 19.1 (implies that Ubuntu 18.04 should work too) |
+| Mint         | 19.1/19.2 (implies that Ubuntu 18.04 should work too) |
 
 
 ## Step-by-step Instructions
@@ -64,10 +64,10 @@ PyQt5 is the application infrastructure Frescobaldi is built upon, and it has to
 
 * python3-pyqt5
 * python3-pyqt5.qtsvg
-* python3-pyqt5.qtwebkit
+* python3-pyqt5.qtwebengine
 
 On Debian based distributions:  
-`sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebkit`
+`sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebengine`
 
 Frescobaldi requires PyQt >= 5.4, but all distributions listed above work properly.
 
