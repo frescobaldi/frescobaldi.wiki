@@ -4,6 +4,7 @@
   - [Installation on Linux (General)](Installation-on-Linux-(General))
     - [Frescobaldi 2](Run-Frescobaldi-2-on-Linux)
     - [Frescobaldi 3](Run-Frescobaldi-3-on-Linux)
+    - [[Themes on Linux]]
   - [Installation to run from Git on Windows](Run-Frescobaldi-3-from-Git-on-Windows)
   - MIDI Playback
     - [MIDI playback on Mac OS X](MIDI-playback-on-Mac-OS-X) ([français](Playback-MIDI-sous-Mac-OS-X), [italiano](Riproduzione-MIDI-in-Mac-OS-X))
