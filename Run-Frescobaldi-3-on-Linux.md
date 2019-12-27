@@ -17,6 +17,7 @@ The instructions are known to work on the following Linux distributions. Please 
 | Ubuntu       | 18.04      |
 | Debian       | 9/Stretch  |
 | Debian       | 10/Buster  |
+| Debian       | 11/bullseye (10 Testing) |
 | Mint         | 18.3       |
 | Mint         | 19.1/19.2 (implies that Ubuntu 18.04 should work too) |
 
