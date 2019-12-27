@@ -22,6 +22,8 @@ Linux distributions typically include a package `qt5-style-plugins` which provid
 
 **NOTE:** There is a style `gtk2` that is known to crash Frescobaldi on many or all platforms, preventing it from restarting. If you are hit by this issue you have to manually edit Frescobaldi's configuration file `$HOME/.config/frescobaldi/frescobaldi.conf`, search for the entry `guistyle=gtk2`, and change the value to e.g. `cleanlooks` to make Frescobaldi start again.
 
+Two more themes are available through the `adwaita-qt` package that implements a *copy* of GTK3's default theme (in a regular and a dark variant). Note that these are native Qt themes that *mimick* the appearance of the GTK3 themes, they do not *use* the models.
+
 ## Desktop Integration
 
 To be continued
