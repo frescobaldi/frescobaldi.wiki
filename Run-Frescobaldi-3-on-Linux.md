@@ -38,8 +38,8 @@ sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebengine pyt
 # clone repositories
 mkdir ~/git
 cd ~/git
-git clone https://github.com/wbsoft/frescobaldi
-git clone https://github.com/wbsoft/python-ly
+git clone https://github.com/frescobaldi/frescobaldi
+git clone https://github.com/frescobaldi/python-ly
 
 # create wrapper script
 # (make sure ~/bin exists and is in the search path (or adapt))
