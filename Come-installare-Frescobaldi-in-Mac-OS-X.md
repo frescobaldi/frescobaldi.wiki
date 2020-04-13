@@ -7,7 +7,7 @@ A partire dalla versione 2.17.1 sono disponibili nella pagina [Releases](https:/
 _A causa di un problema nella compilazione della versione corrente, l’applicazione precompilata non include il Navigatore della documentazione e l’Anteprima SVG.
 L’applicazione attualmente disponibile in Homebrew è la versione 3.1.1, che è malfunzionante; quando sarà aggiornata alla versione 3.1.2 sarà identica alla nostra applicazione precompilata (essendo un cask, vedi [sotto](#homebrew)), con la stessa limitazione.
 La versione di MacPorts è pienamente funzionante.
-Vedi #1244 per maggiori dettagli._
+Vedi [#1244](https://github.com/frescobaldi/frescobaldi/issues/1244) per maggiori dettagli._
 
 
 # Prerequisiti
