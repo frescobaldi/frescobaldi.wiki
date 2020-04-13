@@ -4,9 +4,10 @@ Queste istruzioni spiegano come installare Frescobaldi su Mac OS X usando MacPor
 A partire dalla versione 2.17.1 sono disponibili nella pagina [Releases](https://github.com/wbsoft/frescobaldi/releases) anche le applicazioni precompilate.
 
 **ATTENZIONE!**
-_A causa di un problema nella compilazione della versione corrente, l’applicazione precompilata e quella disponibile in Homebrew (essendo un cask, vedi [sotto](#homebrew)) sono attualmente malfunzionanti.
-Con la prossima versione dovrebbero ricominciare a funzionare correttamente (si spera), ma non includeranno il Navigatore della documentazione e l’Anteprima SVG.
-La versione di MacPorts non soffre di questo problema._
+_A causa di un problema nella compilazione della versione corrente, l’applicazione precompilata non include il Navigatore della documentazione e l’Anteprima SVG.
+L’applicazione attualmente disponibile in Homebrew è la versione 3.1.1, che è malfunzionante; quando sarà aggiornata alla versione 3.1.2 sarà identica alla nostra applicazione precompilata (essendo un cask, vedi [sotto](#homebrew)), con la stessa limitazione.
+La versione di MacPorts è pienamente funzionante.
+Vedi #1244 per maggiori dettagli._
 
 
 # Prerequisiti
