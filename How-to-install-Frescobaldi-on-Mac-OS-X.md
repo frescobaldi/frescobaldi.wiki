@@ -4,8 +4,7 @@ These instructions explain how to install Frescobaldi on Mac OS X using [MacPort
 Starting with version 2.17.1, prebuilt application bundles are also provided in the [Releases page](https://github.com/wbsoft/frescobaldi/releases).
 
 **WARNING!**
-_Due to a packaging problem in the current release, the prebuilt application bundle does not include the Documentation Browser and the SVG View.
-The application bundle currently available in Homebrew is version 3.1.1, which is broken; as soon as it is updated to 3.1.2 it will be the same as our prebuilt application bundle (being it a cask, see [below](#homebrew)), with the same limitation.
+_Due to a packaging problem in the current release, our prebuilt application bundle and the one available in Homebrew (being it a cask, see [below](#homebrew)) do not include the Documentation Browser and the SVG View.
 The MacPorts version is fully functional.
 See [#1244](https://github.com/frescobaldi/frescobaldi/issues/1244) for more details._
 
