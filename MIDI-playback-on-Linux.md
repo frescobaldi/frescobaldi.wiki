@@ -57,3 +57,30 @@ You can then stop it or disable it at any time with the following commands:
 
     systemctl --user stop fluidsynth.service
     systemctl --user disable fluidsynth.service
+
+If MIDI playback is not working in Frescobaldi, first check if service active and if there's any error:
+
+    systemctl --user status fluidsynth
+
+
+## Troubleshooting
+
+If you find in the logs an error like:
+
+    ALSA lib seq_hw.c:466:(snd_seq_hw_open) open /dev/snd/seq failed: Permission denied
+
+check the permissions required to access that device:
+
+```
+$ ls -l /dev/snd/seq
+crw-rw----+ 1 root audio 116, 1 28 apr 21.57 /dev/snd/seq
+```
+
+This device can be accessed by root user and any user who is part of the audio group.
+If the command `groups` does not return the audio group, add your user to it:
+
+    sudo usermod -a -G audio $USER
+
+and reload the settings with:
+
+    newgrp audio
