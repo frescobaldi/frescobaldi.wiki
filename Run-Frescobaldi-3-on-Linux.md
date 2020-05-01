@@ -4,9 +4,11 @@ If the `frescobaldi` package of version 3 is *not* included in a distribution Fr
 
 “Installing from source” refers to
 
-* running both the *Frescobaldi* application and the *python-ly* core module from the code in their Github repositories
-* installing dependencies from the distribution packages
-* There is (usually) no compilation involved
+* installing dependencies from the distribution packages,
+* running both the *Frescobaldi* application and the *python-ly* core module from the code in their Github repositories, and
+* building and installing *qpageview*.
+
+There is (usually) no compilation involved, except for *qpageview*.
 
 The instructions are known to work on the following Linux distributions. Please help us by letting us know about successes or problems on these and especially other systems.
 
@@ -19,7 +21,7 @@ The instructions are known to work on the following Linux distributions. Please 
 | Debian       | 10/Buster  |
 | Debian       | 11/bullseye (10 Testing) |
 | Mint         | 18.3       |
-| Mint         | 19.1/19.2 (implies that Ubuntu 18.04 should work too) |
+| Mint         | 19.1/19.2  |
 
 
 ## Step-by-step Instructions
@@ -40,6 +42,12 @@ mkdir ~/git
 cd ~/git
 git clone https://github.com/frescobaldi/frescobaldi
 git clone https://github.com/frescobaldi/python-ly
+git clone https://github.com/frescobaldi/qpageview
+
+# compile qpageview
+cd qpageview
+python3 setup.py build
+sudo python3 setup.py install
 
 # create wrapper script
 # (make sure ~/bin exists and is in the search path (or adapt))
@@ -84,6 +92,10 @@ Or, in a single step together with the other packages:
 
 
 However, there have been reports about problems with this package in some distributions. If you can't find the package or if you experience any errors that resemble those described in [this issue report](https://github.com/wbsoft/frescobaldi/issues/838) please refer to the section for manually rebuilding this package [at the end of this document](#user-content-workaround-building-python-poppler-qt5-from-source).
+
+### qpageview
+
+qpageview has been a part of Frescobaldi until version 3.1.2, but has now been made a project of its own and thus needs to be installed separately.  If you were already running Frescobaldi from source before, you need to either remove the previous installation and reinstall everything as described above, or remove the qpageview folder, which if you followed the instructions above is found at `~/git/frescobaldi/frescobaldi_app/`.
 
 
 ## The Main Code Repositories
