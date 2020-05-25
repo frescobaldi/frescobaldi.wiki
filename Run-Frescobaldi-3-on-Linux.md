@@ -34,35 +34,36 @@ More in-depth explanations follow below, also covering the topic of desktop inte
 # make sure everything is up-to-date
 sudo apt update && sudo apt upgrade
 
-# install dependencies
+# install dependency OS packages
 sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebengine python3-poppler-qt5 git
 
-# clone repositories
+# clone repositories (application and our own depencencies)
 mkdir -p ~/git/frescobaldi # if it doesn't exist
 cd ~/git/frescobaldi
 git clone https://github.com/frescobaldi/frescobaldi
 git clone https://github.com/frescobaldi/python-ly
 git clone https://github.com/frescobaldi/qpageview
 
-# install dependencies as editable packages
-pip install -e qpageview
-pip install -e qpageview
+# install local dependencies as editable packages
+pip install -e ./qpageview
+pip install -e ./python-ly
 
-# create wrapper script
-# (make sure ~/bin exists and is in the search path (or adapt))
-echo "#!/bin/bash" > ~/bin/frescobaldi
-echo "PYTHONPATH=~/git/python-ly:$PYTHONPATH python3 ~/git/frescobaldi/frescobaldi $@" >> ~/bin/frescobaldi
-chmod +x ~/bin/frescobaldi
+# create link to starter
+# this assumes you have `~/bin` in your `$PATH`, otherwise adapt to your system
+cd ~/bin
+ln -s ~/git/frescobaldi/frescobaldi/frescobaldi
+# (first "frescobaldi" is our base directory, 
+#  second the Frescobaldi Git repository,
+#  third the actual starter script)
 
 # check invocation through command line (from any working directory)
 frescobaldi
 
 ```
 
-
 ## Dependencies
 
-Frescobaldi requires several packages/modules to be present on the machine, which can be installed in several ways: through the distribution's package manager, from PyPi, or directly from source. However, as there is an ongoing discussion about problems with running Frescobaldi 3 on different systems we **strongly recommend using the distribution's package manager** for installing the dependencies, and only this approach is described here.
+Frescobaldi requires several packages/modules to be present on the machine, which can be installed in several ways: through the distribution's package manager, from PyPi, or directly from source. However, we **strongly recommend using the distribution's package manager** for installing the dependencies, and only this approach is described here.
 
 *Note:* If your distribution's package repository contains a `frescobaldi` package `>= 3.0` you can install this and have all the dependencies set up. With that in place you can skip the following sections and still run Frescobaldi from source (in parallel).
 
@@ -94,7 +95,7 @@ However, there have been reports about problems with this package in some distri
 
 ### qpageview
 
-qpageview has been a part of Frescobaldi until version 3.1.2, but has now been made a project of its own and thus needs to be installed separately.  If you were already running Frescobaldi from source before, you need to either remove the previous installation and reinstall everything as described above, or remove the qpageview folder, which if you followed the instructions above is found at `~/git/frescobaldi/frescobaldi_app/`.
+qpageview has been a part of Frescobaldi until version 3.1.2, but has now been made a project of its own and thus needs to be installed separately.  If you were already running Frescobaldi from source before, you need to either remove the previous installation and reinstall everything as described above, or remove the qpageview folder, which if you followed the instructions above is found at `~/git/frescobaldi/frescobaldi/frescobaldi_app/qpageview`.
 
 
 ## The Main Code Repositories
@@ -103,14 +104,15 @@ Running Frescobaldi “from source” means that both the [Frescobaldi](https://
 
 On the Github project pages links are provided to download the repositories as ZIP files, but it is *strongly* recommended not to do that but to *clone* them using Git. This will not only give you the easiest way to keep the repositories up-to-date and to easily test new features - actually it is even simpler than downloading and extracting an archive.
 
-Example for cloning with Git through HTTPS (for this guide we assume a common base directory `$HOME/git`.):
+Example for cloning with Git through HTTPS (for this guide we assume a common base directory `$HOME/git/frescobaldi`.):
 
 ```
 sudo apt install git # or the corresponding command on other distributions
-mkdir ~/git
-cd ~/git
+mkdir -p ~/git/frescobaldi
+cd ~/git/frescobaldi
 git clone https://github.com/wbsoft/frescobaldi.git frescobaldi
 git clone https://github.com/wbsoft/python-ly.git python-ly
+git clone https://github.com/wbsoft/qpgeview.git qpageview
 ```
 
 
