@@ -26,7 +26,7 @@ The instructions are known to work on the following Linux distributions. Please 
 
 ## Step-by-step Instructions
 
-The following sequence has worked on a number of computers with pristine installations of Ubuntu 17.10, Debian 9/10 and Linux Mint 18.3 (= Ubuntu 16.04). A base directory `$HOME/git` is assumed. For distributions that don't use `apt` you have to adapt the commands, and it can't be guaranteed that the packages have the same names.
+The following sequence has worked on a number of computers with pristine installations of Ubuntu 17.10, Debian 9/10 and Linux Mint 18.3 (= Ubuntu 16.04). A base directory `$HOME/git/frescobaldi` is assumed. For distributions that don't use `apt` you have to adapt the commands, and it can't be guaranteed that the packages have the same names.
 
 More in-depth explanations follow below, also covering the topic of desktop integration.
 
@@ -38,16 +38,15 @@ sudo apt update && sudo apt upgrade
 sudo apt install python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebengine python3-poppler-qt5 git
 
 # clone repositories
-mkdir ~/git
-cd ~/git
+mkdir -p ~/git/frescobaldi # if it doesn't exist
+cd ~/git/frescobaldi
 git clone https://github.com/frescobaldi/frescobaldi
 git clone https://github.com/frescobaldi/python-ly
 git clone https://github.com/frescobaldi/qpageview
 
-# compile qpageview
-cd qpageview
-python3 setup.py build
-sudo python3 setup.py install
+# install dependencies as editable packages
+pip install -e qpageview
+pip install -e qpageview
 
 # create wrapper script
 # (make sure ~/bin exists and is in the search path (or adapt))
