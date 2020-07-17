@@ -1,32 +1,39 @@
 Frescobaldi MIDI playback requires:
 
-- The [PortMidi library](http://portmedia.sourceforge.net/portmidi/), which you must install manually only if you are running Frescobaldi from source. Package name depends on Linux distribution: it's called `portmidi` in Fedora and `libportmidi0` in Debian/Ubuntu. If you installed Frescobaldi from a repository, you have it installed already.
-- A MIDI synthesizer. The most used software synthesizers in Linux are [TiMidity](http://timidity.sourceforge.net/) and [FluidSynth](http://www.fluidsynth.org/). We recommend the latter, as it's actively developed and can be managed via a GUI tool called [Qsynth](https://qsynth.sourceforge.io/).
+- The [PortMidi library](http://portmedia.sourceforge.net/portmidi/). Package name depends on Linux distribution: it's called `portmidi` in Fedora and `libportmidi0` in Debian/Ubuntu. If you installed Frescobaldi from a repository, you have it installed already.
+- A MIDI synthesizer. The most used software synthesizers in Linux are [TiMidity](http://timidity.sourceforge.net/) and [FluidSynth](http://www.fluidsynth.org/). We recommend the latter, as it's actively developed and can be managed via a GUI frontend called [Qsynth](https://qsynth.sourceforge.io/).
 
 Use your package manager to install FluidSynth, Qsynth and some soundfonts to use.
 In Fedora you can use the following command:
 
     sudo dnf install fluidsynth qsynth fluid-soundfont-gm
 
-There are two ways to start the synth (before Frescobaldi):
+There are two ways to start fluidsynth:
 
-* Qsynth, a graphical application which you can launch when you need it.
-* a systemd service, installed at user level, which will start every time you log in your desktop environment.
+* manually by launching Qsynth.
+* automatically via a systemd service.
+
 
 ## Qsynth, FluidSynth GUI
 
-Open Qsynth Setup to edit the basic settings:
+Qsynth is the best option if you often need adjusting the MIDI playback settings.
 
-- **MIDI** tab: for *MIDI Client Name ID* choose a fixed name (such as qsynth) instead of pid, so Frescobaldi will always have the right port/name set up in the preferences, even if you start Qsynth afterwards.
-- **Audio** tab: select the proper audio driver (Pulseaudio, Alsa or Jack). If you use a modern Linux distro, there's a good chance you want to select Pulseaudio.
-- **Soundfonts** tab: click on Open to add a Soundfont file, if not listed already.
+Remember to start it up! Alternatively, you can add it to the list of startup applications with a simple command: `cp /usr/share/applications/qsynth.desktop ~/.config/autostart`.
+
+Click on Setup to edit the basic settings:
+
+- **MIDI** tab: the *MIDI Client Name ID* option should have a *fixed* name (such as qsynth) instead of pid (always changing), so you won't have to choose the right port/name in Frescobaldi preferences each time.
+- **Audio** tab: select the proper audio driver (Pulseaudio, Alsa or Jack). Most users should choose Pulseaudio.
+- **Soundfonts** tab: click on Open to add a Soundfont file, if it's not listed already.
+
+In case of problems, check the logs by clicking on the **Messages** button.
 
 
 ## systemd FluidSynth service
 
-You may want to start the MIDI synth automatically when you log in your desktop, so you can launch Frescobaldi right away. If your distro is using systemd, you may set up a service file for your user only.
+The systemd service is a perfect choice if you don't need to adjust the MIDI settings often.
 
-Create the file in your home directory, in this exact location: `~/.config/systemd/user/fluidsynth.service`.
+Create the service file in your home directory, in this exact location: `~/.config/systemd/user/fluidsynth.service`.
 The file should contain these lines:
 
 ```
@@ -41,8 +48,8 @@ ExecStart=/usr/bin/fluidsynth -a pulseaudio -m alsa_seq -i -l -s -p FluidSynth /
 WantedBy=default.target
 ```
 
-This command will start fluidsynth as a server process, using pulseaudio as audio driver and a port named FluidSynth.
-You may have to adapt above command to your system.
+fluidsynth will be started in server mode, using pulseaudio as audio driver and a port named FluidSynth.
+You may have to adapt above command to your system, especially the path to the soundfonts.
 
 Let systemd find the new unit file and start the service:
 
@@ -53,23 +60,25 @@ If it works correctly, you can enable the service to let it start at login:
 
     systemctl --user enable fluidsynth.service
 
-You can then stop it or disable it at any time with the following commands:
+You can then stop or disable it at any time with the following commands:
 
     systemctl --user stop fluidsynth.service
     systemctl --user disable fluidsynth.service
 
-If MIDI playback is not working in Frescobaldi, first check if service active and if there's any error:
+The **logs** can be viewed with:
 
     systemctl --user status fluidsynth
 
 
-## Troubleshooting
+## Troubleshooting and common errors
 
-If you find in the logs an error like:
+In case of problems, check the fluidsynth logs.
+
+A common error is denied permission to access the soundcard:
 
     ALSA lib seq_hw.c:466:(snd_seq_hw_open) open /dev/snd/seq failed: Permission denied
 
-check the permissions required to access that device:
+Check the permissions required to access that device:
 
 ```
 $ ls -l /dev/snd/seq
