@@ -74,6 +74,8 @@ The **logs** can be viewed with:
 
 In case of problems, check the fluidsynth logs.
 
+### Permission denied
+
 A common error is denied permission to access the soundcard:
 
     ALSA lib seq_hw.c:466:(snd_seq_hw_open) open /dev/snd/seq failed: Permission denied
@@ -93,3 +95,15 @@ If the command `groups` does not return the audio group, add your user to it:
 and reload the settings with:
 
     newgrp audio
+
+### Error writing to PulseAudio connection
+
+When you see the following error in the log:
+
+    fluidsynth: error: Error writing to PulseAudio connection.
+
+you can work around it by changing the audio driver to alsa, so the fluidsynth command in the service file will be:
+
+    ExecStart=/usr/bin/fluidsynth -a alsa -m alsa_seq -i -l -s -p FluidSynth /usr/share/soundfonts/default.sf2
+
+It might be a bug in the Alsa to Pulseaudio backend (alsa-plugins package in Fedora).
