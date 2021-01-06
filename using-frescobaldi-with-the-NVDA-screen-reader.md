@@ -1,0 +1,68 @@
+This article will outline some key issues, considerations and guidelines for working in frescobaldi using a screen reader such as NVDA on Microsoft windows. By doing so perhaps more visually impaired users will consider to give this powerful software a try, or those who already use would learn something new.
+
+## general interface overview
+
+The first thing (assuming you have frescobaldi and lilypond already installed) that you will find when you open frescobaldi is a blank edit text box, just like when you open notepad. From here on, thanks to accessibility improvements in the software since 2017, all menu bars and dialogs are accessible for the most part. This means that NVDA will read everything, but some parts of the screen will be trickier to access than others. For now, feel free to explore the dialogs and menus and discover what is available to you.
+
+## using the widgets from the tools menu
+
+Frescobaldi comes with many useful widgets, such as the quick insert panel, which contains a lot of elements that could be frequently used when creating a score. This is good because there is no need to extensively use the notation reference to look for a very specific thing for example, how a dynamic marking is attached to a note. These are all toggled in the different sub menus using the tools menu. Unfortunately there is no way to know if they are showing other  than browsing the window using object nav, but once you have the ones you like, frescobaldi will remember this in the future, unless a reinstall or a configuration reset is performed. You would access these and all of the other widgets using NVDA object navigation commands. Once you are in the edit box where the code is, you can use the move to next object command. Its possible to use all of the other object navigation commands such as move to the containing object, to explore the content of these widgets.
+
+Here follows a quick description of the objects, then each widget. A more thorough explanation of some of them follows below.  Most of them belong to the viewers, coding, and midi sub menus.
+* the line and column. This is helpful to help you know where exactly the edit cursor is located.
+* An object labelled as "graphic". This is actually the representation of the score, is what frescobaldi calls the music view. Not much can be done here except for scrolling, but you can use this when showing the score to a sighted ally for proofreading. More on this below.
+* The current file name
+* the position of the midi file playback reported as pos: then a number. The visibility of this object might sometimes not be there when there is no midi file yet created.
+* the menu bar. Its exactly the same menu bar you can access by pressing the alt key.
+* the svg viewer: This one has controls for zooming, reloading and saving an svg image.
+* manuscript viewer: This allows a person to open a secondary pdf document, helpful when copying from an already existing sheet music, for lilypond conversion. There is a control grouping with a quick explanation of the widget and inside that there are two toolbars with buttons for resizing or changing the zooming of the music being displayed, to choose the files and to display more help.
+* processing options: this widget contains additional settings that could aid when visually troubleshooting scores such as displaying the grob of a selected object, or color notes assigned to a particular voice. Normally you would just use the processing dialog when compiling files.
+* Lilypond log. This child window contains the log with any errors and compilation progress. Move inside this object and then use the object navigation review commands (such as move revision cursor to next or previous line) to read the content of the log. Currently, there is no other known available method for reviewing the content other than opening the generated log file in the current directory using a separate text editor.
+* Quick insert: Once you move inside this window, you will find a control grouping and two buttons, one that closes the widget (removes it off the screen) and another to float it (move it to wherever you want). Same is true for most of the other widgets. Closing a widget will uncheck it off the tools menu so you must use the menu again to make them come back. More detailed explanation for quick insert below.
+* midi: This is frescobaldi's somewhat rudimentary but helpful midi player. There are controls for choosing a midi file generated in the same directory, playing, pausing stopping and move the position of the playback and setting the tempo.
+* midi input: Various settings and controls to start and stop note input from a midi device, including: the midi channel to use, the key signature, whether played simultaneous  notes should be interpreted as chords and so on.
+* Documentation viewer: This is not accessible. You would normally use the documentation online for lilypond.
+* Main toolbar: this has buttons such as new file, open, save, undo, the score wizard and the process button. Though all of these functions are of course more easily accessed through the file menu and the lilypond menu, or using the dedicated shortcuts for processing.
+* Finally, a secondary toolbar that controls the zoom for the music view, lets you print the music and change the pages.
+
+## usage tips and tips for navigating the interface
+
+* Routing the keyboard focus to the current object nav can allow you to manipulate most of these widgets with the standard controls: space for checkboxes, tab and shift tab to move between controls, and arrow keys for combo boxes. However, if tabbing around passes the first or last control of a widget, it will lose focus and perhaps move to another widget or to the music view or any other window and thus the cursor will be inoperable. You need then to use object nav and route the cursor to the main edit box to have control again. With all of this in mind, you can better decide whether to use object nav to use some widgets or routing the cursor for using others. Unfortunately, there is no keystroke that will restore focus to the main edit box.
+* you can assign many keyboard shortcuts to most of the widget controls, or take advantage of those already assigned. This is useful, for example when playing and stopping midi or inserting code snippets. The procedure for assigning or changing shortcuts is intuitive and you can do so within the program configuration options by going to edit, preferences.
+* control tab or control shift tab has unreliable behavior and its advised to use the window item in the menu bar for switching between multiple documents. The title bar will reflect the currently open document.
+
+### using the music view
+
+This view displays the score in its current state of compilation. Whenever you process a file by using the shortcut control shift m, assuming that there are no programming errors and the music can be rendered, a pdf file is generated and frescobaldi will display the music. If there are changes in the code and the file is processed again, the displayed music  will refresh and update accordingly. Its possible that whenever you open a score that already has a corresponding pdf file (usually with the same name as the source .ly file) frescobaldi will display it as well without needing to compile the file.
+There are three ways to get to this view
+* activating the  graphic described above in the previous section.
+* When the edit box with the code has focus, moving three times to the previous nav object and then routing the focus to the object navigator.
+* Left clicking the actual music once. A sighted peer could do this or it can also be done if the mouse is left in that position.
+
+Once inside the music view, the displayed music will take most of the screen and up and down arrow keys can scroll the score up or down. This is helpful when working with a sighted peer either in person or by using a video conferencing platform such as google meets and screen sharing in order to proofread scores and tweak their visual appearance, if needed.
+If the music is not moving when the arrow keys are pressed, you can go inside the music view window with object nav and you will find a scroll bar, reported by NVDA followed by a number that represents the percentage of the document. Left clicking this or activating it with NVDA plus enter will bring it into focus, and then moving the music should scroll the view and report the percentages as they change. Right clicking this or any part of the music view will do absolutely nothing.
+
+### using the quick insert panel
+
+If you go to quick insert, then use object nav to go inside, you will find  the control grouping that has a quick explanation of what the quick insert panel does. Going inside that, You will also find a help button, a combo box that specifies the direction of the articulations or other elements, and then the categories of all the elements you can insert as collapsible buttons. These include slurs, dynamics, 
+types of bar lines, breathing signs, ETC. You use the command NVDA plus enter on these and other buttons to activate them and toggle between expanded and collapsed. When a button is active nothing will happen or be reported, but if you use the object nav commands to move to next or previous elements you will hear the category, followed by the word grouping, and then you can navigate inside that group to find more buttons to insert these at the location of the cursor.
+
+## other considerations for coding workflows
+
+Some of the functions provided by frescobaldi can speed up entry, here are some considerations when using each one.
+* the midi entry is helpful when writing melodies as you would play the notes and write the rhythms later either manually or using the rhythm tools, but particularly handy when there are many successive intervals. However, many sometimes unecessary and irksome octave checks are introduced when playing notes on a midi instrument, which makes code more difficult to navigate and read, though the played pitches remain faithful in the notation.
+* Frescobaldi in most cases will try to autocomplete longer text instructions, which could be helpful. However, because the autocomplete dialog is presented as an onscreen overlay, its impossible to manipulate without losing focus of the edit cursor. It is better to use the automatically autocomplete option in the tools menu. In this case when the program fills the remainder of an instruction NVDA will report the remaining part as highlighted text. You may type a space to interrupt this, or use the left or right arrow keys once to accept the suggestion.
+* For blind users its better to disable automatic indenting in the tools menu and stick to one bar per line or one phrase per line, depending on musical complexity and understanding of the code as this makes searching for musical mistakes and proofreading code easier. Remember that comments can always be used to separate sections of a longer melody.
+* The integrated midi player is helpful to a certain degree. However, its better to use other more blind friendly midi editors for now, such as quick windows sequencer or even reaper which handles much better music with more complex compound meters. These external programs are also helpful because they have the option of playing a click track along with the generated midi file. However if a file does start with a pick up measure you will need to shift or move the contents  to accurately hear it.
+* when processing documents with small changes that need to be applied, its helpful to turn automatic processing on, which waits for user input to stop for a few seconds and compiles the file automatically. Unfortunately as of version 3.1.2 this feature is broken.
+* accessing the help for frescobaldi is quite tedious from within the program, so its better to use git for this. Though hopefully this article gives you a good quickstart.
+* The code snipets found in the insert menu (alt plus I) are very useful and some of these will even place the cursor right where you woul need to type notes or values, allowing you to focus better on the music, such as pressing control plus 3 (in the upper numeric row) to enter a triplet. To that end, the author of this article has created a [personal collection of code fragments](https://github.com/ultraleetj/lilypond-frescobaldi-fragmentos-snipets) which could be helpful when troubleshooting visual aspects and some common practices for scores mostly used in leadsheets, popular music and jazz. These can be imported directly into the frescobaldi snipets manager. As this is a work in progress suggestions or questions are welcome
+
+## NVDA key command references
+
+For your convenience some NVDA key commands are listed here in version 2020.3, but it is best to consult them directly into its documentation in case they are updated or changed in later versions. 
+
+* Move to next object: default assignment desktops: NVDA plus numpad 6, laptops: NVDA plus shift plus right arrow, touchscreens: two finger swipe to the right in object mode
+* Move to previous object: default assignment desktops: NVDA plus numpad 4, laptops: NVDA plus shift plus left arrow, touchscreens: two finger swipe to the left in object mode.
+* move inside an object or to a child object,: default assignment desktops: NVDA plus numpad 8, laptops: NVDA plus shift plus down arrow, touchscreens: swipe down in object mode.
+* route the keyboard focus to the current navigator object: Default assignment: desktops: NVda plus enter of the numeric pad, laptops: Nvda plus enter, touchscreens: double tap in object mode.
