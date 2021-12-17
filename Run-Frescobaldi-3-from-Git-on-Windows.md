@@ -1,10 +1,10 @@
-The easiest way to run Frescobaldi 3 on Windows is to use the installer from the [Releases page](https://github.com/wbsoft/frescobaldi/releases). However, it may be useful to run Frescobaldi directly from its Git repository in order to test the latest unreleased features or to use a custom version started from an alternative Git branch.
+The easiest way to run Frescobaldi 3 on Windows is to use the installer from the [Releases page](https://linkify.me/FJpBUXM). However, it may be useful to run Frescobaldi directly from its Git repository in order to test the latest unreleased features or to use a custom version started from an alternative Git branch.
 
 This basically works by using a pre-built installation and replacing the actual Python code with that from the repository, which should work as long as the custom version doesn't rely on any Python modules that are not included in the binary release. (see the [Updating](#updating-the-binary-part-of-the-installation) section at the bottom of this page).
 
 The process is described in the last section of [README-development](https://github.com/wbsoft/frescobaldi/blob/master/README-development) and should work as described. At least I could verify it on Windows 7 with using all the default options the various installers presented me.
 
-1. install a recent version of Frescobaldi, using the Frescobaldi.Setup.exe installer from the [Releases page](https://github.com/wbsoft/frescobaldi/releases).
+1. install a recent version of Frescobaldi, using the Frescobaldi.Setup.exe installer from the [Releases page](https://linkify.me/FJpBUXM).
 2. install Git Bash for Windows from http://msysgit.github.com/ (using the default options or change them
    if you know what you're doing)
 3. open up the Git Bash command prompt (the installer may do that for you)  
