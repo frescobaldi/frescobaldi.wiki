@@ -1,4 +1,4 @@
-### Frescobaldi 3.1.3 (Stable Version)
+### Frescobaldi wiki
 
 - [Frescobaldi Home Page](http://www.frescobaldi.org)
 - [Releases Page](https://github.com/frescobaldi/frescobaldi/releases)
